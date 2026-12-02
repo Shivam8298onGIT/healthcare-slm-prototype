@@ -82,3 +82,37 @@ The project demonstrates a workflow for preparing data, adapting a small model, 
 
 ## Reproducibility and Artifacts
 Project data, processed splits, adapter files, predictions, and evaluation outputs are stored in the project directory. See the accompanying model card for intended use, limitations, and safety notes.
+
+
+## Appendix A — Data sources and provenance
+
+### 1. MeDAL abbreviation dataset
+- Source: MeDAL, Wen, Lu and Reddy (2020).
+- Repository: https://zenodo.org/records/4482922
+- DOI: 10.5281/zenodo.4482922
+- Download/processing date recorded for this project: 2026-12-02.
+- Licence/terms: The Zenodo record describes the underlying PubMed/NLM data terms. PubMed abstracts may be copyright-protected. NLM requires attribution and does not warrant the accuracy or completeness of the data. The Hugging Face dataset card lists the dataset licence as unknown. Users should consult the original NLM terms before redistribution.
+- Attribution: "Courtesy of the U.S. National Library of Medicine".
+- Processing: 10,000 examples retained for this experiment. Data was cleaned and split by abstract ID into 7,998 training and 2,002 validation examples.
+
+### 2. Indian-practice abbreviation test set
+- Source: Author-created synthetic examples.
+- Creation date recorded for this project: 2026-12-02.
+- Licence: Original synthetic project material; no external dataset licence applies.
+- Size: 100 examples.
+- Labels were constructed for this experiment and have not been independently clinically validated. The dictionary baseline is a circular sanity check, not independent performance evidence.
+
+### 3. Clinical instruction simplification dataset
+- Source: Author-created synthetic examples.
+- Creation date recorded for this project: 2026-12-02.
+- Licence: Original synthetic project material; no external dataset licence applies.
+- Size: 30 English/Hindi examples.
+- The project did not use MTSamples. Results are therefore limited to the small synthetic dataset and provisional annotations.
+
+### 4. Patient privacy
+No real patient records or identifiable patient information were intentionally used. The project is an educational prototype and has not undergone clinical validation.
+
+### 5. References
+Wen, Z., Lu, X. H., and Reddy, S. (2020). MeDAL: Medical Abbreviation Disambiguation Dataset for Natural Language Understanding Pretraining. Proceedings of the 3rd Clinical Natural Language Processing Workshop, 130–135. https://doi.org/10.18653/v1/2020.clinicalnlp-1.15
+
+MeDAL Zenodo record: https://doi.org/10.5281/zenodo.4482922
