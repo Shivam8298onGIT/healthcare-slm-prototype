@@ -1,0 +1,2003 @@
+abbreviation,gold,prediction,correct
+HD,hodgkins lymphoma,Huntington's Disease,False
+CA,cellular automata,"The biomedical abbreviation ""CA"" in this context stands for ""Clinical Application."" The",False
+HLP,hyperlipoproteinaemia,High Prolactin,False
+RT,reverse transcribed,Real-time Reverse Transcription Polymerase Chain Reaction,False
+MCP,multicatalytic protease,that impairment of the C1 Monocarboxylase Phosphatase,False
+CR,charge recombination,"The context refers to ""CR"" in the context of low-temperature kinetics,",False
+PK,plasma potassium concentration,"PK likely refers to ""pharmacokinetics"" in this context. The sentence",False
+CS,clinical score,"CS in this context stands for ""cysticercosis,"" which is a",False
+SI,sucraseisomaltase,"SI stands for ""sea lion"" in this context. The sentence suggests that the",False
+RI,renal insufficiency,Refractive Index,False
+AVD,aortic valve disease,AVD - Aortic Valve Disease,False
+CN,cochlear nuclei,"CN refers to Cranial Nerves. In this context, it is likely referring",False
+MA,maximum amplitude,"MA likely stands for ""mean arterial pressure"" in this context, as it is",False
+AP,amyloid p,Alkaline Phosphatase and Acid Phosphatase,False
+PI,phosphotyrosine interaction,Pleckstrin Homology Domain and Leucine-rich Repeat Containing Ad,False
+PIXE,xray emission,Proton Induced X-ray Emission,False
+CR,cajalretzius,The occurrence of Colony-Forming Units - Colonies (CFU-C),False
+CGL,chronic granulocytic leukemia,Chronic Granulomatous Disease (CGL) is a rare genetic disorder that,False
+JH,h secretion,"JH stands for ""juvenile hormone"" in this context. Juvenile hormone",False
+PPE,porcine pancreatic elastase,Personal Protective Equipment,False
+MRSA,methicillinresistant s aureus,MRSA stands for Methicillin-resistant Staphylococcus aureus.,False
+PTB,preterm birth,Pulmonary Tuberculosis,False
+RCC,renal cell cancer,Renal cell carcinoma (RCC) typically exhibit diminished growth. The abbreviation RCC,False
+CHF,congestive heart failure,Chronic Heart Failure,False
+SF,surviving fraction,Survival Factor,False
+PCP,pentachlorophenol,"PCP stands for Polybrominated Diphenyl Ether, which is an",False
+or,odorant receptor,CRISPR-Cas system to knock out either the only pheromone,False
+FC,flow convergence,Frame Count,False
+OPG,osteoprotegerin,"OPG stands for Osteoprotegerin, which is a protein that",False
+FM,family medicine,The management of chronic non-malignant pain (CNMP) in Family Medicine,False
+DPP,dipeptidyl peptidase,"In this study, the authors used DPP (Developmental and Pituitary",False
+MI,multiple imputation,Multiple Imputation (MI) is a statistical technique used to handle missing data by,False
+HMS,hyperreactive malarial splenomegaly,"HMS stands for ""Hepatic Massive Steatosis"" which refers to a",False
+SNGFR,single nephron glomerular filtration rate,"Somatic Nephroblastoma Overexpressed Gene Family, Receptor",False
+MD,meckels diverticulum,Medical Doctor,False
+OG,octylglucoside,"OG stands for octylglucoside, which is a non-ionic",False
+TG,trigeminal ganglia,"The role of BNP in triglycerides (TG) is unclear, we",False
+NALT,lymphoid tissues,NALT refers to Nasal Associated Lymphoid Tissue. In the given,False
+i.a.,artery,intrarenal arterial,False
+DIO,dietinduced obesity,DIO stands for Diet-Induced Obesity. The context refers to the development,False
+AUC,area under the plasma concentration,"The biomedical abbreviation ""AUC"" in this context stands for ""Area Under the",False
+NBA,born alive,Normal Body Assessment,False
+AAP,american academy of pediatrics,The abbreviation AAP in the given context stands for American Academy of Pediatrics. The sentence,False
+GHD,growth hormone deficiency,Growth Hormone Deficiency (GHD) is a condition where the body does,False
+MEP,molecular electrostatic potential,Motor Evoked Potential,False
+LVF,left visual field,Left Visual Field,True
+SR,systematic review,"The abbreviation ""SR"" in this context stands for ""stroke-related."" The sentence",False
+GMF,geomagnetic field,"The abbreviation ""GMF"" in this context stands for ""Growth Media Filter",False
+PTH,parathyrin,Parathyroid Hormone,False
+LR,local relapse,Local Recurrence,False
+ICRS,intrastromal corneal ring segments,ICRS stands for International Corneal Ring Segments. The context refers,False
+PCV,haematocrit,Pulmonary Capillary Wedge Pressure,False
+rAAV,recombinant aav,rAAV stands for recombinant Adeno-Associated Virus. In the,False
+PE,cisplatinetoposide,PE stands for Etoposide in the given context. Etoposide,False
+CE,ciliary epithelium,clone derived from bovine pigmented conjunctival epithelial (CE) cells,False
+GA-I,glutaric acidemia type i,GA-I refers to Glutamate-Activated Ion Channels. The context suggests that,False
+ECM,endothelial cell monolayers,Extracellular Matrix,False
+GG,geniculate ganglion,Gasserian ganglion The Gasserian ganglion (GG) is invariably,False
+LNCaP,androgensensitive,"LNCaP stands for ""Ligand-Induced Nuclear Control of",False
+PT,preterm,Physical Therapy delivery represents an important cause,False
+CPs,capsid proteins,Four substitutions were in the coding sequences and five were in the promoters. The term,False
+EDC,ethanolderived calories,"EDC in this context refers to ""alcohol."" The sentence is discussing a",False
+SX,sympathectomized,fibers residing in the cornea right eye (SX) mice were also found to,False
+CF,cellfree,"CF stands for ""translationtranslocation"" in this context. The full phrase is",False
+DG,distance geometry,"DG in this context stands for ""Density Gradient."" The sentence is discussing the use",False
+DHA,dihydroxyacetone,Blood concentrations of glyceraldehyde-3-phosphate dehydrogenase (G,False
+ES,expression site,Endogenous Suppressor,False
+IFA,immunofluorescence assays,Indirect Immunofluorescence Assay,False
+BZ,belousovzhabotinsky,The unstirred ferroin phenylalanine catalyzed Belou,False
+TAT,tyrosine aminotransferase,Thymidine Autophosphorylation Time decreased while intracellular levels of th,False
+CN,cerebellar nuclei,In cells of the deep cerebellar nuclei (CN) of the human cere,False
+CA,condyloma acuminatum,CA stands for Cytomegalovirus (CMV) infection. C,False
+Ah,aryl hydrocarbon,"Ah stands for Ah receptor, which is activated by a substance produced by gliob",False
+LFS,leukemiafree survival,LFS - Late-Feeding Syndrome,False
+ID,primary immunodeficiency,was made to patients with immunodeficiency syndrome the frequency of episodes,False
+IM,internal mammary,Intra-muscular,False
+NPM,nucleophosmin,"NPM refers to nucleophosmin, a protein involved in nucleic acid",False
+PCs,penicillins,PCs refers to penicillins combined with Î²-lactamase inhibitors,False
+MIR,midinfrared,The use of Fourier Transform Mid-Infrared (MIR) spectroscopy is of,False
+TE,testosterone enanthate,"The abbreviation TE in this context stands for ""ethanol."" It is being used",False
+AHR,adjusted hazard ratio,"AHR (Adjusted Hazard Ratio) The given context suggests that ""AHR""",False
+Vmax,maximal uptake rate,"Vmax refers to the maximum rate of an enzymatic reaction, and in this",False
+Km,apparent michaelis,"For the b form, the Km constants of the enzyme towards",False
+T1,first response,T1 refers to the Time to the first sign of contrast enhancement in a medical,False
+PBDEs,polybrominated diphenyl ethers,"Polybrominated diphenyl ethers (PBDEs) in Beijing,",False
+GCA,giant cell arteritis,Giant Cell Arteritis (GCA) is a type of vasculitis,False
+NDF,neutral detergent fiber,"NDF stands for Neutral Detergent Fiber. In this context, it refers",False
+ICH,intracerebral haemorrhage,Intracerebral Hemorrhage,False
+INF,infundibulum,INF refers to the intraluminal fluid of the proximal tubal segment,False
+2DE,twodimensional echocardiographic,2DE stands for Two-Dimensional Echocardiography. In the,False
+OPs,organophosphate pesticides,"The abbreviation ""OPs"" in this context refers to organophosphates,",False
+BRP,bovine retractor penis,"Brachial Plexus Root Portion (BRP) The abbreviation ""BR",False
+ODC,ornithine decarboxylase,ODC refers to Sadenosylmethionine Decarboxylase,False
+PI,phosphatidylinositide,"PI stands for Phosphatidylinositol, a type of phosphol",False
+RAA,right aortic arch,Right Aortic Arch,True
+PI,primary isolates,"PI refers to ""protease inhibitor"" in this context. The sentence is",False
+CAS,analysis system,A camera Vicon MX motion capture system operating at hertz (Hz) captured,False
+NHP,nursing home placement,Non-Human Primate,False
+Ox,oxidized,was found to have been Oxidized whereas se n of the,False
+FP,flavopiridol,Far-UV (or Formamide) Circular Dichroism,False
+SMP,skim milk powder,Supplementary Medical Product,False
+GTR,guided tissue regeneration,Guided Tissue Regeneration,True
+EGb,extract of ginkgo biloba,EGb stands for standardized extract of Ginkgo biloba. The text suggests,False
+AA,atomic absorption,The zone was measured by furnace atomic absorption (AA) spectrophotometer SS,False
+IPK,isolated perfused kidney,International Prototype of the Kilogram retains the capacity to transform,False
+SAP,serum acid phosphatase,Serum Amyloid Protein,False
+HSG,hysterosalpingography,"HSG stands for Hysterosalpingography, which is a diagnostic X",False
+RTE,readytoeat,RTE stands for Ready-to-Eat. The study discussed involves the microbiological safety,False
+SRF,repetitive firing,"SRF in this context stands for ""steady state free precession"". It is",False
+P1,first peak,"The abbreviation ""P1"" in this context refers to the ""greater uninv",False
+PML,paramedian lobule,Purkinje cell within the cerebellar posterior medial lobule,False
+CL,epsiloncaprolactone,Chloral hydrate,False
+EO,electric organ,Electrocyte Organ,False
+TH-IR,thimmunoreactive,Image analysis of tyrosine hydroxylase immunoreactivity in nerve cell,False
+AT,area tempestas,"In the context provided, ""AT"" stands for ""adenoma-tumor,""",False
+AVG,inhibitor aminoethoxyvinylglycine,and rescued by DDE biosynthesis AVG (average) treatment genetic evidence reveals that,False
+LTP,laser trabeculoplasty,Long-Term Pressure,False
+DSPC,disaturated phosphatidylcholine,DSPC refers to Docosatetraenylphosphocholine.,False
+ECM,extracellular matrix components,Extracellular Matrix (ECM) The context provided refers to the components of the,False
+PJ,pancreatic juice,PJ - Perineal Junction,False
+NF,necrotizing fasciitis,A TVT (tension-free vaginal tape) procedure with a subureth,False
+RET,ret protooncogene,"RET stands for Rearranged during Transfection, but in the given context it",False
+SU,sulphonylurea,"The biomedical abbreviation ""SU"" in the given context refers to the ""su receptor",False
+SA,spinal anesthesia,Under Sedation and Anesthesia,False
+HSCT,hematopoietic stem cell transplant,HSCT stands for Hematopoietic Stem Cell Transplantation. In,False
+ATL,ascending thin limb,and camp-dependent protein kinase the aquaporin-2 (AQP2),False
+ND,nicotine dependence,"ND stands for ""Nicotine Dependence"" in the given context. The sentence",False
+PEL,peritoneal exudate lymphocytes,Passed through a nylon wool column that was induced by thioglycollate and,False
+ET,essential tremor,The firing properties of motoneurones in the context of the given sentence refer,False
+OA,phosphatase inhibitor okadaic acid,"OA refers to serine oleate. In the given context, the abbreviation """,False
+UAE,urinary albumin excretion,Urine Output Equivalent Rate,False
+LTM,lean tissue mass,Long-Term Memory,False
+SIMS,secondary ion mass spectrometry,Secondary Ion Mass Spectrometry,True
+PVS,persistent vegetative state,"PVS refers to the state of Persistent Vegetative State. In this context,",False
+HF,hageman factor,The structure of coagulation factor X (Factor XII) high-resolution (HF,False
+LVDd,left ventricular enddiastolic diameter,Left Ventricular Diastolic Diameter,False
+VC,venous capacitance,"VC refers to the venular capillary system, which is a network of small",False
+DZ,diazoxide,Diabetes mellitus,False
+ICP,isolated cleft palate,"In conclusion, cleft lip and palate patients tend to have constrictions.",False
+NC,normal children,Non-Caucasian,False
+HCP,health care provider,Healthcare Professional,False
+TEG,thrombelastography,"TEG refers to Thromboelastography, a test used to assess",False
+ITF,tissue fluid,Insulin Transferrin Film,False
+BP,bipolar,"BP stands for ""blood pressure"" in the given context. The sentence refers to",False
+AOB,anterior open bite,Alveolar Bone,False
+HS,haemorrhagic septicaemia,Hemagglutinin-Neuraminidase,False
+DC,dorsal cortex,Dentate Gyrus,False
+HCI,translational inhibitor,the inactivation of the heme-controlled initiation of protein synthesis by the,False
+XG,xanthan gum,"XG stands for ""xanthan gum,"" which is a polysacchar",False
+GA,gum arabic,of protein associated with the GA adsorbed was about milligrams per millil,False
+SPD,synpolydactyly,Spinal Dysplasia,False
+MI,first meiotic division,"MI refers to ""Mitral Valve"" in the context of cardiac anatomy and physiology",False
+CCE,capacitative calcium entry,"CCE likely stands for ""chaperon-assisted protein folding"" or """,False
+PDB,pagets disease of bone,PDB refers to Periosteal Disease. The treatment for Perioste,False
+P2,purinergic,With an inhibitory effect on P2 purinoceptor (or P2 receptor,False
+TC,tubocurarine,TC stands for Thyroxine Concentration. The sentence can be expanded to:,False
+PCMB,pchloromercuribenzoic acid,"Phenylmethylsulfonyl fluoride is an inhibitor of PCMB,",False
+lung,remote organ,"Injury is a consequence of lung damage, liver oxidative stress becomes",False
+CLI,critical limb ischemia,Chronic Limb Threatening Ischemia (CLI),False
+PE,postexposure,Pulmonary Embolism,False
+AI,apoptotic index,of fragmented DNA and the AI (index) was determined semiquantitatively,False
+Fe2+,ferrous iron,"Fe2+ refers to iron ions in a +2 oxidation state, which can",False
+CSA,central sleep apnea,Continuous Positive Airway Pressure,False
+i.d.,intraduodenal administration,intradermally,False
+FNR,fibronectin receptor,The alpha chain of the FNR (ferredoxin-NADP+ re,False
+GBS,group b streptococcus,The bacterial species implicated are Group B Streptococcus (GBS) or,False
+OPP,orthophenylphenol,The highest water load liquid paraffin (OPP) was the most mobile,False
+Pr,prealbumin,"The abbreviation ""Pr"" in this context likely refers to ""protein."" Specifically,",False
+HL-60,human leukemia,HL-60 is a human promyelocytic leukemia cell line.,False
+ATT,anterior tibial translation,Average Time to Treatment,False
+BP,systolic and diastolic blood pressures,Blood Pressure,False
+ASH,asymmetric septal hypertrophy,Airway Hyperresponsiveness,False
+RIP,respiratory inductive plethysmography,"RIP stands for ""Rapid Eye Movement"" in this context. The effects were",False
+PMR,proton magnetic resonance,"PMR stands for Phosphorus Magnetic Resonance. In this context,",False
+CIT,citalopram,Children with Prenatal Seizure Exposure (SE) to either Cital,False
+RVD,renovascular disease,Renal Vascular Disease,False
+CGA,comprehensive geriatric assessment,Comprehensive Geriatric Assessment (CGA) clinic recommendations. The context indicates that the,False
+VBS,vertebrobasilar system,Vestibular Brainstem Syndrome,False
+TCV,tall cell variant,"TCV stands for Thyroid Cancer Variant. In the given context, it appears",False
+WR,walter reed,World Health Organization (WHO) clinical staging of HIV-infected individuals,False
+DSM,diagnostic and statistical manual,"DSM refers to the Diagnostic and Statistical Manual of Mental Disorders, which is a guide",False
+AP,antipsychotic,"The symptoms of dementia may be exacerbated by traditional Antipsychotic medications, which",False
+PICCs,peripherally inserted central catheters,"PICCs refer to Peripheral Inserted Central Catheters. In the given context,",False
+VP,vascular parkinsonism,"Ventricular Perforation (VP) In the given context, the abbreviation """,False
+ME,medical examiner,"ME refers to ""Medical Examiner"" in this context. The sentence is asking to",False
+MRs,metabolic ratios,olanzapine clearance and various caffeine metabolizing enzyme isoforms (MRs,False
+APC,activated protein c,"APC refers to Antithrombin III, which is responsible for regulating coag",False
+HP,highly purified,Hetero-oligomers,False
+PF,pair fed,AL and pair-fed microgram per gram diet PF to microgram per gram group,False
+SB,scleral buckling,Segmental or encircling Scleral Buckling was performed in eyes in,False
+CAG,trinucleotide,"CAG stands for ""Cytosine-Adenine-Guanine""",False
+VE,visceral endoderm,VE refers to Vasculogenesis and Embryonic Endothelial cells. In,False
+NR,responders,cd TA to inhibit cell death by blocking the activation of necroptosis (,False
+WT,inhibitor wortmannin,wild-type,False
+MLE,maximum likelihood estimator,The so-called AF function refers to an estimated value or measure derived from the AF,False
+SMB,suckling mouse brain,Subcutaneous Multiple Boosters,False
+CD16,fc gamma receptor iii,CD16 refers to the glycoprotein that is a cell surface marker expressed,False
+CAR,coronary artery reperfusion,CAR - Cardiac Arrhythmia Risk,False
+SP,slow pathway,Supraventricular Pulsation,False
+TR,tiazofurin,"TR refers to ""tumor suppressor"" in this context. The full sentence",False
+Kir,inward rectifier k,Voltage-dependent rectification of the background potassium current (Ik) in approximately,False
+OCS,oral corticosteroids,"OCS stands for Oral Corticosteroids, which are used in the treatment",False
+RW,ragweed,"RW stands for ""Reactive Airways"" in this context. The sentence would read",False
+STG,serum triglycerides,Most epidemiologic studies have shown that Short-Term Glycemic Control (ST,False
+HF,hip fracture,HF stands for Heart Failure. The first East Anglian audit of Heart Failure was,False
+Hg0,elemental mercury,"Mercury (Hg) in its zero oxidation state, often found as elemental mercury",False
+BFM,body fat mass,A significant decrease in both Bone-free Mass (BFM) and lean body mass,False
+CTR,ct receptor,The effect results in an increase in the mRNA and number of receptors. CTR,False
+CD,cadaver donor,"CD likely stands for ""combination of all"" in this context. However, it",False
+GB,great britain,Great Britain,True
+SCA,superior cerebellar artery,"SCA stands for Superior Cerebral Artery. In the given context,",False
+HCN,hyperpolarizationactivated cyclic nucleotidegated,"The purified protein is a potassium-sodium HCN ion channel, hcn.",False
+Nb,noble,Nickel (Ni) metals,False
+sg,staggerer,The cerebella of reeler and stargazin (sg) mouse,False
+anti-HBs,b surface antibodies,anti-HBs stands for Anti-Hepatitis B Surface Antibody. The context,False
+QM,quantum mechanics,"Quantum Mechanics (QM) The abbreviation ""QM"" in the given context stands for",False
+i.c.v.,pretreatment,intracerebroventricular,False
+BA,blood agar,Bovine Albumin,False
+SPG,spastic paraplegia,a positive Babinski sign progressive spinal muscular atrophy dysarthria head nodding,False
+MLEs,maximum likelihood estimates,"MLEs refer to Maximum Likelihood Estimates. In this context, it means",False
+RIP,receptorinteracting protein,Receptor Interacting Protein contains multiple receptor interaction. RIP is an abbreviation for Re,False
+LS,leigh syndrome,"Li-Fraumeni Syndrome (LS) is a rare, inherited cancer predis",False
+MMS,mohs micrographic surgery,The most frequent complication of Methyl Methanesulfonate (MMS),False
+CHCs,community health centers,Community Health Centers,True
+free,unesterified,into microsomal membranes in their free form removal of unesterified fatty acids,False
+ABG,airbone gap,Arterial Blood Gas,False
+PTD,primary torsion dystonia,"PTD stands for Primary Tooth Development. In this context, it refers to the",False
+MSP,major sperm protein,"MSP stands for ""molecular strain typing"" in the context of studying the genetic",False
+US,sonography,methods such as transcranial color-coded ultrasound with occlusions,False
+aPKC,atypical protein kinase c,aPKC stands for atypical Protein Kinase C. In the context provided,False
+TS,transition state,"TS refers to ""Tetrahydrobiopterin"" in this context.",False
+BM,bronchial mucosa,Bone Marrow,False
+or,open repair,with either endovascular evar or open surgery,False
+PEG,percutaneous endoscopic gastrostomy,"Polyethylene glycol (PEG) tubes are frequently used. In this context,",False
+DTCs,dithiocarbamates,"DTCs refer to Dendritic Cell Types. In this context, it",False
+IUFD,intrauterine fetal death,Intrauterine Fetal Death (IUFD) The context indicates that the,False
+F1,crossbred,"The context refers to ""F1"" as a hybrid or first-generation offspring from",False
+BEI,backscattered electron imaging,Biomedical Engineering Interface,False
+[3H]NMS,nhmethylscopolamine,[3H]NMS stands for [3H]Noradrenaline,False
+GD,gastroduodenal,"GD stands for ""granulomatous interstitial nephritis"" in this context",False
+HV,heart volume,High Voltage,False
+PV,patients with psoriasis vulgaris,"PV in this context stands for ""patients with"" or ""patient with."" The",False
+PET,polyester,"PET stands for Polyethylene terephthalate, a type of plastic commonly",False
+OB,leptin,of ge may require intranasal oxytocin receptors,False
+WG,white gastrocnemius,White gastrocnemius,True
+FRT,female reproductive tract,Follicular Fluid,False
+PE,power of exclusion,"The abbreviation ""PE"" in this context likely stands for ""polymorphic exclusion",False
+TMA,trimethylamine,TMA = Trimethylammonium,False
+KA,kainic acid,"KA stands for kainic acid. In the given context, kainic",False
+IP,interpositus nucleus,"In the interstitial space (IP) at a lower density, no labeled synaptic",False
+ISV,interstitial volume,Intra-Segmental Vascularization,False
+ASDs,autistic spectrum disorders,ASDs refer to Autism Spectrum Disorders. The context discusses the controversial therapies used for,False
+ICI,intracavernosal injection,"ICI in this context stands for ""intracavernosal injection."" The sentence",False
+PFD,photon flux density,Photosynthetic Photon Flux Density,False
+BC,bladder capacity,index nbci reflective of nocturnal breast cancer the records of consecutive men,False
+MOX,moxidectin,"MOX in this context refers to Moxidectin, a medication used in",False
+VCT,voluntary counselling and testing,VCT stands for Voluntary Counseling and Testing. The sentence can be expanded to,False
+SUDEP,sudden unexpected death in epilepsy,SUDEP stands for Sudden Unexpected Death in Epilepsy. It refers,False
+MM,masseter muscle,to sections of the Superior Mesenteric Artery (female) and Male Mes,False
+PG,phenolphthalein glucuronide,Prostaglandin,False
+es,external sensory,signals and both internal and environmental visual cues are,False
+Cmax,peak levels,The maximum concentration of the drug in the plasma after a subcutaneous dose of,False
+TKs,tachykinins,"TKs refer to Tachykinins, which are neuropeptides present",False
+DIP,distal interphalangeal,DIP refers to the Distal Interphalangeal joint. In the,False
+IMT,inflammatory myofibroblastic tumor,"Intracranial Arterial Middle Mural Thickness, also known as a",False
+bST,bovine somatotropin,"bST stands for bovine Somatotropin. In this context,",False
+SCA,sex chromosome abnormalities,Schizophrenia Cognitive Assessment,False
+DMS,dimercaptosuccinic acid,DMS stands for Dimercaptosuccinic acid. In the given context,False
+HS,hereditary spherocytosis,Severe phenotype typical of recessive Hypo-IgM Syndrome (HS),False
+RTD,respiratory tract disease,Refractory To Diagnosis (RTD) refers to a condition where a definitive,False
+IVC,inferior vena caval,Internal Venous Collateral,False
+KD,kinasedead,Knockdown,False
+PVG,periventricular gray,"The abbreviation PVG in this context refers to the ""nucleus superior vestib",False
+OHAs,oral hypoglycemic agents,OHAs refer to Oral Hypoglycemic Agents. In the given context,False
+GS,glucosesensitive,Glutamate Synthase,False
+BD,brownian dynamics,"BD stands for ""Brownian Dynamics"" in this context. Brownian Dynamics is",False
+DLP,dyslipoproteinemia,"DLP stands for ""dentine lamina proper"". In this context, it",False
+BACs,blood alcohol concentrations,Blood Alcohol Concentrations,True
+DMS,dimethyl sulfate,"DMS likely stands for ""dms"" in this context, referring to """,False
+PGL,phenolic glycolipid,"PGL refers to deacetylkeratan glycolipids, which are",False
+TTO,tea tree oil,TTO refers to the Traditional Torres Strait Islander. The Traditional Torres Strait Islanders,False
+DHF,dihydrofolate,"to four point mutations of Dihydrofolate Reductase, the enzyme",False
+gl,glomerular layer,of the ob with the gl containing terminal dUTP nick-end labeling,False
+MA,mental arithmetic,present experiment lefthand movement and Motor Activity were controlled respectively during an,False
+MSSA,methicillinsusceptible staphylococcus aureus,Methicillin-Sensitive Staphylococcus aureus,False
+DCR,dacryocystorhinostomy,"DCR stands for ""Decortication and Resection"". In the given context",False
+AT,assistive technology,"Assistive Technology (AT) program components, device selection, and",False
+TD,tourettes disorder,"TD stands for ""Toddlers and Preschoolers"" in this context",False
+MM,meningococcal meningitis,"The abbreviation ""MM"" in the given context likely stands for ""months"" or",False
+RPE,rapid palatal expansion,Retinal Pigment Epithelium,False
+PA,pernicious anaemia,"PA refers to Pernicious Anemia. In the given context, ""PA",False
+SAG,sodium antimony gluconate,Susceptibility to the antileishmanial drugs Sulfadiazine,False
+NOESY,nuclear overhauser effect spectroscopy,Nuclear Overhauser Enhanced Spectroscopic Experiment,False
+QO2,respiration,"QO2 refers to ""Quantal Oxygenation,"" a technique used for breathing",False
+dsDNA,doublestranded dna,Double-stranded DNA,True
+Hly,haemolysin,"Hly is an abbreviation for hemolysin, which is produced by Act",False
+IS,immunological synapse,assembly of proteins into an Intercellular Signaling (IS) at the conjug,False
+SF,serum ferritin,Serum Ferritin,True
+DMFT,caries prevalence,"Decayed, Missing, and Filled Teeth (DMFT) index is a",False
+RET,ret protooncogene,"RET is a gene that, when mutated, can lead to certain hereditary synd",False
+PDE,pulsed doppler echocardiography,PDE refers to Phosphodiesterase in the given context. Phosph,False
+TMZ,temozolomide,"TMZ stands for BCNU (1,3-bis(2-chloro",False
+MOI,mechanism of injury,The Medical Order Index (MOI) is unknown abdominal complaints in,False
+IVM,intravital microscopy,In Vitro Maturation,False
+MP,macular pigment,"The abbreviation ""MP"" in this context likely stands for ""mitochondrial potential",False
+PT,pars tuberalis,"PT refers to ""platelet tropomyosin"" in this context. The",False
+ENT,equilibrative nucleoside transporter,"ENT refers to Ear, Nose, and Throat. The sentence suggests that in",False
+GMA,glycol methacrylate,"GMA stands for ""Gold Metal Alloy"" in this context. It is used",False
+HCI,humancomputer interaction,Human-Computer Interaction,True
+AE,aqueous extract,"In the context of plant studies, AE likely stands for ""area under the curve",False
+CR,charge recombination,Charge separation charge transfer and Crystal Reactivity (CR) differ dramatically among zeol,False
+LADA,left anterior descending artery,LADA refers to Latent Autoimmune Diabetes in Adults. In the given context,False
+DBM,demineralized bone matrix,De Novo Bone Matrix,False
+CSP,cavum septi pellucidi,CSP stands for Choroid Plexus. The context suggests that there is an,False
+AB,aortic banding,"AB stands for ""aortic banding"" in this context. The sentence means",False
+WFS,wolfram syndrome,"WFS stands for Wolfram Syndrome. In the given context, it refers to",False
+L1CAM,l cell adhesion molecule,L1CAM (L1 cell adhesion molecule) is a target for,False
+RHR,resting heart rate,Resting Heart Rate,True
+CAS,caspofungin,Combination of liposomal amphotericin and caspofungin,False
+CLO,oesophagus,CLO - Common Left Occlusion,False
+RC,resting zone,"RC stands for ""rings of cartilage"" or more specifically, in this",False
+RTIs,reverse transcriptase inhibitors,"RTIs stands for ""reverse transcriptase inhibitors"". These are a class of ant",False
+AO,airway obstruction,Anterior osteotomy,False
+CaM,cacalmodulin,"CaM refers to Calmodulin, a protein that binds calcium ions and plays",False
+REF,reference,Reference,True
+ISV,interstitial volume,Intrarenal systolic velocity,False
+CA,cerebellar atrophy,"CA in this context stands for ""cancer"" or ""tumor,"" indicating",False
+FBS,fasting blood sugar,"FBS stands for Fasting Blood Sugar. In the given context, it refers",False
+LSS,lumbar spinal stenosis,Lumbar Spinal Stenosis,True
+DOPC,dioleoylphosphatidylcholine,DOPC refers to dioleoylphosphatidylcholine,False
+NMDA,nmethyldaspartic acid,N-Methyl-D-Aspartate,False
+LOS,losartan,Lipopolysaccharide Oligosaccharide Side-chain,False
+ME,medical examiner,"The abbreviation ""ME"" in this context stands for ""Medical Examiner."" The sentence",False
+BSM,bronchial smooth muscle,Bronchospasm,False
+TLS,trnalike structure,The Transcriptional Start Site (TLS) is a region in the DNA sequence,False
+SM,margin,"SM stands for ""small molecular weight"" in this context. The sentence suggests that",False
+L-NAME,methyl ester hydrochloride,"L-NAME stands for N(G)-nitro-L-arginine, which",False
+SU,swimup,in semen analyzed by the sperm chromatin structure assay (SU) p chromosome break,False
+MI,patients with acute myocardial infarction,In Myocardial Infarction (MI) who received units of strept,False
+TR,treadmill running,h of easy and hard Tissue Response (TR) after glucose injection the rate,False
+HTG,hightension glaucoma,Hypertriglyceridemia,False
+PA,propionic acidemia,"PA refers to Phosphatase Activity. In this context, the sentence suggests",False
+CS,chondrosarcoma,Cases of mixed rhabdomyosarcoma and Chondrosarcoma,False
+HIC,hepatic iron concentration,Hospital-acquired Infection rate,False
+AT,assistive technology,AT stands for Assistive Technology. The sentence means that the optimal classifier for determining,False
+AP,asthmatic patients,"AP refers to ""anterior pelvic"" in the context of the sentence. The",False
+MNA,mycn amplification,"MNA stands for ""membrane neurotrophic tyrosine kinase receptor associated",False
+PX,phox homology,The activity of phospholipase D (PLD) especially the phosphol,False
+NMB,neuromuscular blocking,Neuromuscular blockade,False
+OC,olivocochlear,Otolaryngology-Craniofacial,False
+MH,malignant histiocytosis,Hematological Malignancy,False
+PF,physical function,"PF likely refers to ""Patient Function"" or ""Physical Function,"" indicating an assessment",False
+AP,adductor pollicis,larynx and minimal at the anterior-posterior plane during the post-operative period,False
+LD,lumen diameter,"LD in this context stands for ""Luminance Difference."" The sentence is discussing",False
+L-NA,nomeganitrolarginine,L-NA stands for L-NAME (Nitro-L-Arginine,False
+AME,apparent mineralocorticoid excess,Adrenal Medullary Excess,False
+AM,aseptic meningitis,Acute Meningitis,False
+ts,trichinella spiralis,isolated from excretory-secretory products of trypsin-stripped (,False
+MPG,major pelvic ganglion,"Upon electrical stimulation of the medial prefrontal cortex (MPG), the facilit",False
+IA,immunoadsorption,Intravenous Apheresis,False
+NF,necrotizing fasciitis,"NF refers to Necrotizing Fasciitis, which is a severe soft tissue",False
+CV,conventional ventilation,"For Krogh's equation, CV (capillary blood volume) is calculated as",False
+CLI,critical limb ischemia,Critical Limb Ischemia,True
+GNB,gramnegative bacilli,Gram-negative bacteria (GNB) or Gram-positive (GP) cocci,False
+sec,secretory,that the last two are secondary cells probably involved in the,False
+LGMD,muscular dystrophies,LGMD stands for Laminin-Glycoprotein-Mediated Dyst,False
+PHS,physicians health study,"In primary prevention, the US Public Health Service (PHS) showed a significant",False
+CE,contrast enhancement,"CE refers to ""contrast enhancement"" in medical imaging, specifically in computed tomography",False
+STS,sodium thiosulphate,"Stain-Taking Solution The abbreviation ""STS"" in the given context refers to",False
+MTD,methadone,Maximum Tolerated Dose,False
+CTP,ct perfusion,CTP refers to changes that may not be perceptible in follicular structures.,False
+HT,local hyperthermia,During high temperature (HT) degrees Celsius (°C) and degrees Celsius (,False
+PV,postvaccination,C2 of il four weeks post-vaccination and il for weeks following vaccination,False
+FST,forced swimming test,Forced Swim Test,False
+eNOS,endothelial nitric oxide,Availability probably due to impaired endothelial nitric oxide synthase (eNOS,False
+NG,nuclear grade,microvessel density cell proliferation index Nottingham Grade tumor stage and continuously coded,False
+CW,control women,Compared With,False
+PVS,programmed ventricular stimulation,Persistent Vegetative State,False
+CS,conditioning stimulation,Central Sensitization,False
+NJ,neighbourjoining,Neighbor Joining,False
+SOC,sense of coherence,"SOC stands for ""Social Condition"" in this context, referring to the social circumstances",False
+DA,direct agglutination,"DA likely refers to ""stagespecific deamidation"" in this context",False
+ES,emotional stress,Effects on resistance to acute electric shock induced by electric stimulation of,False
+MLE,maximum likelihood estimator,Maximum Likelihood Estimation (MLE) sample proportion of a probability,False
+SVD,small vessel disease,SVD = Single Vessel Disease,False
+CE,contrast enema,on plain radiographs and/or barium enema (CE) study in patients,False
+SAC,spindle assembly checkpoint,"Sustained Activation of Calcium (SAC) The biomedical abbreviation ""SAC",False
+alpha,calcium absorption,"The biomedical abbreviation ""alpha"" in this context refers to ""skeletal."" So",False
+AU,anterior uveitis,were documented to have an Anterior Uveitis,False
+SF,soluble fibrin,interact with fibrinogen ddimer and plasmin – main markers of the,False
+SG,stellate ganglion,"SG stands for ""sinus node"" in this context. The sentence suggests that",False
+CT,chlamydia,"CT stands for ""Chimeric Tandem"" in this context. The",False
+BA,benzoic acid,and is converted therein to Bile Acid which in turn is absorbed,False
+BDEs,bond dissociation enthalpies,The estimation of several brominated diphenyl ethers (BDEs) rh,False
+HHV-8,herpesvirus,"Herpesvirus 8, a type of herpesvirus associated with infections",False
+IBO,ibotenate,IBO refers to dlaminophosphonobutyric acid in the context,False
+PC,primary closure,Perineal Closure,False
+ES,enzymesubstrate,"The abbreviation ""ES"" in this context likely stands for ""Endogenous Stimulus",False
+DL,dominant lethal,"DL stands for ""specific locus"" in this context. The sentence is discussing the",False
+SR,stretch reflex,Surface Electromyogram,False
+RSA,radiostereometric analysis,Respiratory Sinus Arrhythmia,False
+EDS,excessive daytime sleepiness,"Excessive Daytime Sleepiness (EDS) The abbreviation ""EDS""",False
+CL,central lateral,CL - Central Lateral,False
+VE,vascular endothelial,Vascular Endothelial Growth Factor,False
+mu,murine,"The biomedical abbreviation ""mu"" in this context refers to ""mu"" as in",False
+MD,mediodorsal,Medial Division,False
+SD,sudden death,be more widely responsible for **standard deviation** (SD) in individuals with other,False
+GE,ganglionic eminence,which are generated from medial ganglionic eminence (GE) mge,False
+BM,blood meal,Bone Marrow,False
+ARIC,atherosclerosis risk in communities,"ARIC refers to the Atherosclerosis Risk in Communities, a large community-based",False
+mo,morbid obesity,most effective long-term treatment of melanoma and also results in a,False
+IMB,immunomagnetic beads,Immunomagnetic bead,False
+AB,ablebodied,"AB stands for ""asymptomatic"" in this context. The sentence refers",False
+NBMPR,nitrobenzylmercaptopurine ribonucleoside,Newborn Mouse Fibroblast Proliferation Response,False
+EB,evans blue,Eosin-Bieosine (EB) is a protein-bound dye used,False
+RVR,resistance to venous return,"RVR stands for ""Resistance Volume Relationship"" in the context of circulatory filling",False
+ACR,american college of rheumatology,American College of Rheumatology,True
+nude,immunodeficient,spleen cells of the partially nude mice called cban and C3,False
+AD,apparent digestibility,"AD stands for ""adiposity distribution"" in this context. The study likely",False
+HA,height age,Hyaluronic acid,False
+PT,permissive temperature,"The abbreviation ""PT"" in this context likely stands for ""proximal tubule",False
+RVF,rift valley fever,"RVF stands for Rift Valley Fever, which is an RNA virus. The full",False
+HH,headtohead,Histology,False
+MRD,minimal residual disease,Minimal Residual Disease (MRD) is a CS diagnostic approach to detect the,False
+TMV,tobacco mosaic virus,"The abbreviation TMV stands for Tobacco Mosaic Virus, which is a plant virus",False
+CL,cutaneous leishmaniasis,"CL stands for ""Clinical"" in this context. The sentence suggests that the clinical",False
+LF,lactoferrin,Lactoferrin (LF) The precise role of lactoferrin,False
+SMD,meningococcal disease,Standardized Mean Difference,False
+ET,essential thrombocythaemia,"The abbreviation ""ET"" in this context likely stands for ""end-tidal,""",False
+sFv,singlechain antibody,The humanized Fab or single-chain Fv (sFv) form of,False
+WG,wheat gluten,Wheat Gluten,True
+TFA,trans fatty acids,"TFA likely stands for ""trans fatty acids."" Trans fatty acids are a type",False
+WBC,wholebody counter,White Blood Cell,False
+AHD,alveolar hydatid disease,Applied Hematologic Diagnosis,False
+MC,meningeal carcinomatosis,"MC stands for ""mass cell"".",False
+HG,high glucose,"HG refers to Hyperglycemia. In the given context, ""HG""",False
+HF,hollow fiber,HF stands for Heart Failure. The sentence suggests that the length or duration of heart,False
+MS,magnetic stimulation,"MS likely refers to Magnetic Stimulation, specifically Transcranial Magnetic Stimulation (",False
+EC,endothelium,Endothelial Cells,False
+FF,feeding,to which accorded with the feeding behaviors of the adults i,False
+BI,barthel index,"BI in this context stands for ""Instrumental Activities of Daily Living."" The full",False
+MAP,mitogenactivated protein,Mitogen-activated protein,True
+mo,mottled,"The abbreviation ""mo"" in this context likely stands for ""moto,"" which",False
+S2,extrastimulus,"S2 refers to the second heart sound, which is a sound heard during the",False
+PQ,plastoquinone,Plastoquinone (PQ) is a component of the electron transport chain,False
+PO2,partial pressure of o,Partial Pressure of Oxygen (PO2) refers to the pressure exerted by an,False
+OTS,octadecyltrichlorosilane,Organically Modified Silica Tetraalkoxysilane,False
+SMI,serious mental illness,SMI refers to Serious Mental Illness. The authors surveyed hospitalized patients with Serious,False
+CFs,climbing fibers,CFs refer to cerebellar Purkinje cells. In the given context,False
+PH,proportional hazards,In the context of a Cox Proportional Hazards (Cox PH),False
+RPI,rna polymerase i,"RPI stands for ""ribosomal protein initiation factor."" In this context, it",False
+GV,gentian violet,the use of non carbolic Gentian Violet and toluidine blue stain that,False
+AM,aseptic meningitis,The patient relapsed and an *Amoxicillin* developed cultures of blood and,False
+NAP,napvsipq,"NAP stands for ""nap and all amino acid"" in this context. It",False
+CAA,amino acid,Aspartate is the first two CAA residues of the third complementarity-d,False
+PB,protein breakdown,Non-oxidative leucine disposal from plasma branched-chain amino acids.,False
+NB,nutrient broth,Neuroblastoma,False
+CV,coefficient of variance,"The abbreviation ""CV"" in this context likely stands for ""coefficient of variation",False
+GA,general anaesthetic,"GA in this context stands for ""gaba"" which refers to gamma-amin",False
+DD,constant dark,"DD refers to ""weakly differentiated"" or ""poorly differentiated"" cells",False
+AB,autogenous bone,"AB stands for ""autogenous bone graft."" The sentence describes a surgical procedure where",False
+BCEs,basal cell epitheliomas,Biodegradable Cellulose Esters,False
+IAM,immobilized artificial membrane,"IAM stands for ""interaction by adsorption mechanism"" in the context of chromatography",False
+SAN,spinal accessory nerve,"The abbreviation ""SAN"" in this context likely stands for ""Sinus Node Arrest",False
+SUs,sulfonylureas,"SUs stands for ""subunits"" in this context. The sentence suggests that",False
+EV,epidermodysplasia verruciformis,"EV stands for ""epithelial virus"" in this context. The sentence suggests",False
+AD,apparent digestibility,Acid Detergent Fiber of dry matter,False
+CL,lymph,Lymph nodes in the groin area,False
+i.c.,intracutaneous,intracerebroventricular,False
+CR,congo red,the removal of anionic dye Congo Red (CR) from AQ solution while the,False
+TO,timeout,TO = Transition to,False
+SOC,standard of care,Standard Operating Procedures,False
+CC,complete chimerism,The method the recipient mice used to yield a cellular compatibility and could acquire donor-specific,False
+ED,endogenous depression,Emergency Department,False
+CHF,continuous hemofiltration,"CHF stands for ""cardiac hypertrophy"" in this context. The sentence",False
+IP,inflammatory polyarthritis,Inflammatory Pelvis (IP) is a condition that involves inflammation of the female,False
+5-HT,central serotonergic,"5-HT stands for Serotonin. In the given context, it appears that",False
+NW,normal weight,sd pgml lower compared to individuals with normal weight (NW) BMI respectively p,False
+SP,smooth pursuit,Their reduced gain in the Stiffness-Pressure (SP) neck torsion,False
+DLC,diamondlike carbon,"DLC coating stands for Diamond-Like Carbon coating. It is an inert, imp",False
+CN,caudate nuclei,CN - Cranial Nerve,False
+RFLP,restriction fragment length polymorphism analysis,RFLP stands for Restriction Fragment Length Polymorphism. In the given,False
+MET,metyrapone,Increased Norepinephrine (NE) corticotropin-releasing factor,False
+L-NA,inhibitor nomeganitrolarginine,"L-NA stands for L-Nitroarginine, which is an inhibitor",False
+Ra,ragged,and demonstrated the presence of Red Sulfur Fungi T3 the DUE,False
+AS,antisense,Antisense oligonucleotides,False
+MSD,displacement,Mean Square Deviation,False
+RHDV,rabbit hemorrhagic disease virus,"RHDV stands for Rabbit Haemorrhagic Virus, a virus that causes",False
+FI,fixed interval,the initial portions of the Fundamental Interval accuracy of color matching was,False
+EUS,endoscopic ultrasound,Endoscopic Ultrasound,True
+CME,continuing medical education,Continuing Medical Education,True
+AGP,alphaacid glycoprotein,"AGP stands for Alpha-Glycoprotein. In the given context, it",False
+FVL,factor v leiden,Factor V Leiden,True
+FHA,family history of alcoholism,"Compared to the volunteer sample, the forced hospital admission (FHA) group did",False
+CMTC,cutis marmorata telangiectatica congenita,"CMTC refers to Cerebrotendineous Xanthomatosis,",False
+CS,steroids,"The abbreviation ""CS"" in this context likely refers to ""corticosteroids",False
+TH-IR,tyrosine hydroxylase immunoreactivity,gsh C2 in the substantia nigra (SN) tyrosine,False
+BP,biphenyl,"The abbreviation ""BP"" in this context stands for ""bridged piperidine",False
+BPF,bronchopleural fistula,Bronchial Fistula,False
+BL,blue light,"BL stands for ""bluf sensor"". The sentence can be expanded to: """,False
+IOC,intraoperative cholangiography,Intraoperative Coagulation Assessment,False
+GDN,glyceryl dinitrate,"GDN stands for glyceryl dinitrate. In this context, G",False
+PTZ,pentylenetetrazol,"PTZ stands for pentylenetetrazol, which was administered by",False
+NS,normal serum,Normal Serum,True
+CRC,colorectal adenocarcinoma,Colorectal cancer,False
+DHA,dihydroxyacetone,"DHA refers to dihydroxyacetone phosphate, which is involved in the",False
+HCN,hydrogen cyanide,"HCN refers to hydrogen cyanide, which is a biocide mentioned in the",False
+GAP,good agricultural practice,Good Agricultural Practices (GAP) are a set of practices used to determine guidelines,False
+MCP,monocrotophos,"The abbreviation ""MCP"" in this context refers to ""metabolic clearance rate",False
+Ins,myoinositol,"Inositol (Ins) In the given context, the abbreviation ""Ins""",False
+rhDNase,recombinant human deoxyribonuclease,rhDNase stands for recombinant human deoxyribonuclease.,False
+ADD,attention deficit disorder,Attention Deficit Disorder (ADD) is a neurodevelopmental disorder characterized by difficulty,False
+TRIM,tripartite motif,to the coiled-coil region of tripartite motif (TRIM),False
+CTE,cterminal extension,"C-terminal end (CTE) The biomedical abbreviation ""CTE"" in the",False
+MBT-2,transitional cell carcinoma,MBT-2 stands for Mouse Bladder Tumor-2. This is,False
+SB,singlebreath,Single Breath,False
+MCT,cell tumor,"MCT stands for Mitochondrial Carrier Protein. In the given context, it",False
+PAE,air embolism,Pulmonary Artery Hypertension Episode,False
+EDA,electrodermal activity,Electromyographic Dermatographism Activity,False
+CM,cytokine mixture,"CM refers to ""conditioned medium"" in this context. The sentence means that",False
+IC,internal capsule,"The abbreviation ""IC"" in this context refers to the ""interposed nuclei""",False
+FPP,fetal pig pancreas,Fetal Protein Peptide,False
+SBV,shed blood volume,"SBV stands for ""serum brain volume"" in this context. At this",False
+PTZ,phenothiazine,"PTZ stands for 2-Picolyl-Nitrile, which is a",False
+PCT,pupil cycle time,"PCT stands for Procalcitonin. In the given context, it refers",False
+CPOE,computerized provider order entry,CPOE stands for Computerized Provider Order Entry. It is a health information,False
+GS,gram stain,Gram Stain,True
+rFSH,recombinant fsh,rFSH stands for recombinant follicle-stimulating hormone. In,False
+LP,low protein diet,"LP refers to Lymph Node Pathology. In this context, it seems like",False
+Fn,fusobacterium nucleatum,Fibrin,False
+NRA,nitrate reductase activity,Normal Range of motion,False
+LA,leukoagglutinin,"LA stands for Lectin. The full sentence is ""bound by biotin",False
+CL,chemiluminescence,"CL stands for ""complement-dependent"" in this context. The full phrase is",False
+CZX,ceftizoxime,"From to micromolar in conclusion, Cytotoxic Zinc Complex (CZX",False
+SP,power,"The biomedical abbreviation ""SP"" in the given context refers to ""sport anaer",False
+mACh,muscarinic acetylcholine,mACh stands for muscarinic acetylcholine receptor. In the given,False
+FELi,fractional lithium excretion,"The context suggests that ""FELi"" is a measure or parameter that changes",False
+GCs,glucocorticoids,Glucocorticoids,True
+NAC,nacetylcysteine,N-acetylcysteine (NAC) Inhibition was likewise potent,False
+LBD,lewy body disease,"LBD refers to Lewy Body Dementia. In the given context, it",False
+BG,basal ganglia,Basal Ganglia,True
+BPF,bronchopleural fistula,Bronchopulmonary Fistula,False
+EAF,enzymealtered foci,"EAF stands for ""Endogenous Amino Acid Feedback"" in the context of",False
+cGMP,guanosine cyclic monophosphate,cGMP stands for cyclic Guanosine Monophosphate. In the given,False
+GPC,glycerophosphorylcholine,GPC stands for acylsuccinyl glycerophosphocholine.,False
+HN,humanin,HN is a small secreted peptide that plays a role in the immune response,False
+UCM,unresolved complex mixture,UCM stands for Urinary Cell Matrix. The context suggests that a procedure can,False
+BPD,biliopancreatic diversion,BPD with Down syndrome,False
+SCAG,sandoz clinical assessment geriatric,SCAG stands for the Scale for Cognitive and Galvanic Assessment. In this,False
+MFs,magnetic fields,MFs stands for Magnetic Fields. The context suggests that the discussion is about the,False
+CA,cerebral atrophy,"The abbreviation ""CA"" in this context likely stands for ""Cerebral Ang",False
+UR,urinary retention,Initially present with urinary symptoms of neurogenic detrusor overactivity and detrus,False
+KCO,channel opener,"KCO refers to ""Potassium Conductance"" in this context. The sentence",False
+PB,periodic breathing,Pulmonary Arterial (Pressure) in Idiopathic Pulmonary Arter,False
+SE,t and tweighted spinecho,"SE stands for ""Susceptibility-Weighted Imaging"" sequences. In this",False
+TB,tracheobronchial,Tuberculosis,False
+FNR,ferredoxinnadp reductase,"FNR refers to Ferredoxin-NADP+ Reductase,",False
+AP,average power,"AP in this context stands for ""action potential,"" which refers to the rapid,",False
+IO,inferior olivary,"Inferior Olive (nucleus) The abbreviation ""IO"" in the given",False
+EW,external work,Isolated guinea pig heart performing an analysis of initial diastolic wall motion,False
+OC,oral candidiasis,"Of the mucositis patients, oral cavity (OC) the incidence of muc",False
+GABA,aminobutyrate,GABA (gamma-aminobutyric acid) aminotransfer,False
+GS,glomerular sclerosis,Glomerular Sclerosis,True
+NPG,npropyl gallate,"NPG refers to N-Glycosylation, a process where carbohydrates are attached",False
+PCR,polymerase chain reaction technique,Polymerase Chain Reaction,False
+RB,rice bran,"RB refers to Reishi mushroom, also known as Ganoderma lucidum",False
+VE,ventilatory,"VE refers to ""ventilatory effort"" in this context. It is a",False
+PF,peak force,"The abbreviation ""PF"" in this context likely stands for ""protein phosphorylation,""",False
+IMP,inosine monophosphate,Inorganic Phosphate,False
+VO,venous outflow,"VO stands for ""vascular occlusion"" in this context. The sentence is discussing",False
+RA,ricin a chain,Ricin A chain and recombinant Ricin A chain to the mouse monoc,False
+AS,assisted suicide,"The abbreviation AS in this context stands for ""Arthritis Spica,"" which refers",False
+UFC,urinary free cortisol,"In of the anencephalic pregnancies, UFC levels of C2 were measured",False
+IA,inhibitory avoidance,Intranasal administration,False
+PM,premotor,in the area that houses Parvalbumin (PM) expressing GABA burst,False
+Vmax,maximal activity,"Vmax refers to the maximum rate of a reaction or process, often used in",False
+PM,ponsmedulla,"PM in this context stands for ""per milligram"" or Î¼molhg",False
+Kt/V,urea clearance,Kt/V is a measure used in nephrology to assess the efficiency of,False
+CG,cockcroftgault,or macroalbuminuria or renal impairment CG estimated creatinine clearance ml/min,False
+ACS,american cancer society,"The abbreviation ACS in this context stands for ""cytologic samples cancer."" This",False
+GTH,gonadotropic,Gonadotropin-releasing hormone cells,False
+CE,capsule endoscopy,presents an update on Surgical Biomechanics Clinical Engineering since its introduction in we,False
+MA,metastatic adenocarcinoma,Malignant Tumor,False
+EEA,endtoend anastomosis,Endothelial Exclusion Assay,False
+CF,function,"CF stands for ""complex frequency"" in this context. The sentence is referring to",False
+GPi,internal segment,Globus Pallidus Interna,False
+DCE-MRI,dynamic contrastenhanced magnetic resonance imaging,Dynamic Contrast-Enhanced Magnetic Resonance Imaging,True
+SO,supraoptic nucleus,Supraoptic nucleus,True
+CR,cardiac rehabilitation,and the Italian group of Chronic Renal (CR) patients have promoted the constitution,False
+i3,third intracellular loop,of the cdna encoding the i3 of the rat m muscarinic receptor,False
+RT,reciprocal translocations,Radiation Therapy,False
+SOFA,sequential organ failure assessment,The Sequential Organ Failure Assessment (SOFA) score is a tool used to assess,False
+NTS,nucleus tractus solitarii,Nitric Oxide in the Nucleus Tractus Solitarius and,False
+BA,brachial artery,"Brachial artery (BA) The abbreviation ""BA"" in the given context",False
+GO,gene ontology,Gene Ontology,True
+GBMs,glomerular basement membranes,"GBMs stands for ""glio blastoma multiforme"" or more specifically",False
+TBA,tertbutyl alcohol,"The abbreviation TBA in this context stands for ""the byproduct."" The sentence",False
+GSTM1,glutathione stransferase mu,Glutathione S-Transferase M1,False
+IFA,incomplete freunds adjuvant,Intra-Fraction Adjuvant,False
+fu,unbound fraction,"The abbreviation ""fu"" in this context stands for ""fraction unbound."" The",False
+MO,membrane oxygenator,Developed shock and required extracorporeal Membrane Oxygenation (MO) support,False
+TS,total sleep,TS refers to Testosterone Sulfate. The sentence can be expanded to:,False
+PMR,progressive muscle relaxation,"PMR stands for Progressive Muscle Relaxation. In the context provided, it refers",False
+EU,european union,"EU stands for European Union. In this context, it refers to a trast",False
+CCI,charlson comorbidity index,CCI stands for Charlson Comorbidity Index. The context suggests that it,False
+DN,dysplastic nevi,"DN refers to Diabetic Nephropathy, a complication of diabetes that affects",False
+MGS,morning glory syndrome,Macular Glycotoxin Sensitivity,False
+HD,homozygous deletion,a chacmodel mouse with a Huntington's Disease mutation in the vpsa gene,False
+BTG,bovine thyroglobulin,"The abbreviation BTG in the given context refers to the ""BTG gene""",False
+MBS,modified barium swallow,MBS stands for Magnetic Brain Stimulation. It is a technique used to diagnose,False
+MAC,monitored anesthesia care,"Mean Axial Length (of the eye) The abbreviation ""MAC"" in this",False
+VES,ventricular extrasystoles,treatment with antiarrhythmics isolated monomorphic Ventricular Extrasystoles (VES,False
+IVP,vitro production,In vitro proliferation (IVP) of human cardiac progenitor cells during toxicity screening,False
+FLIM,fluorescence lifetime imaging,Fluorescence Lifetime Imaging Microscopy,False
+KSS,kearnssayre syndrome,"KSS stands for Kilohertz-Sensitive Syndrome, a rare genetic disorder characterized",False
+NQR,nadhquinone reductase,"NQR refers to the nqr operon, which encodes the Na+",False
+CMA,mesenteric artery,Cerebrospinal Fluid Analysis,False
+NC,nucleus circularis,"NC stands for Nucleus Caudatus. In the given context, it",False
+PI,proinsulin,"PI refers to phosphatidyl inositol. In this context, the",False
+APC,adenomatous polyposis,Familial Adenomatous Polyposis,False
+CPPs,chronic pain patients,Clinical Pain Patients (CPPs) Cooperation and personal commitment many Clinical Pain Patients (,False
+IMP,inosine monophosphate,Inosine Monophosphate,True
+EW,external work,"Expiratory Work (EW) is the work done during expiration, which involves",False
+rat,homologous,"The abbreviation ""rat"" in this context refers to ""rat,"" which is an",False
+DMD,duchenne,DMD stands for Duchenne Muscular Dystrophy. The review discusses the,False
+LCA,latent class analysis,"LCA refers to Latent Class Analysis, a statistical method used to identify un",False
+CT,computed tomography scanning,Computed Tomography,False
+GAS,group a streptococcal,"Group A Streptococcus sequelae, Acute Rheumatic Fever",False
+PSD,partial sleep deprivation,Post-synaptic density,False
+AS,androgen suppression,"AS stands for ""adjuvant surgery."" The sentence can be expanded to:",False
+SOD,superoxide dismutase activity,Superoxide Dismutase,False
+CP,chronic prostatitis,"The abbreviation ""CP"" in the given context refers to ""pathogenetic treatment",False
+SBP,systolic bp,Systolic Blood Pressure,False
+lung,target organ,are known surrogate markers of lung injury associated with elevated levels of inflammation and damage in,False
+RR,response regulator,"The context suggests that ""RR"" likely stands for ""csrr,"" which is",False
+BDD,borondoped diamond,"Below Debye Temperature (BDD) The context provided indicates that the abbreviation """,False
+NEP,neutral metalloendopeptidase,"NEP stands for Neutral Endopeptidase. In the given context,",False
+AV,aortic valve,Aortic valve regurgitation imposes a severe,False
+PM,pulmonary metastases,"PM refers to ""particles of matter"" or ""powdered material."" In",False
+EBL,estimated blood loss,Estimated Blood Loss (EBL) of Â± ml the mean,False
+GTG,gold thioglucose,"The biomedical abbreviation ""GTG"" in this context likely refers to ""wild type",False
+HOT,hypertension optimal treatment,to use published high-throughput oligonucleotide microarray (hot) data,False
+TR,tiazofurin,"TR likely stands for ""transcriptional response"" in this context. The sentence",False
+CCS,clear cell sarcoma,"CCS refers to Carcinoid Cardiovascular Syndrome, a condition associated with carcinoid",False
+GM,genetically modified,"The abbreviation ""GM"" in this context stands for ""genetically modified."" The",False
+SS,sewage sludge,of primary and activated sludge municipal sewage due to sludge ozonation and,False
+MMPI,mmp inhibitor,Matrix Metalloproteinase MMPI,False
+CMI,chronic mesenteric ischemia,CMI stands for Coronary Microcirculatory Impairment. In the given,False
+SFE,surface free energy,"SFE stands for ""Shear Force Energy"". In this context, it refers",False
+Ros,respiratory resistance,Compliance constraints maximum and minimum Respiratory System Oxygenation (Ros) and Respiratory,False
+IT,information technology,Information Technology,True
+SEMS,metallic stent,"The abbreviation SEMS in the given context stands for ""Stent-Erected",False
+SM,submandibular,The UB ileum pancreas stomach submucosal gland and trachea,False
+IN,indiana,"IN in this context stands for ""indigenous"" or ""indigeneous",False
+BMA,bone marrow aspiration,Second Biopsy Material Analysis,False
+CT,chorda tympani,CT = Chorda Tympani,False
+CL,corpus luteum,"CL refers to ""Clinical"" in the context of examining growth performance. The sentence",False
+EC,ethyl carbamate,"The abbreviation ""EC"" in this context likely stands for ""Erythroid",False
+nu/+,normal littermates,normal/plus,False
+OGD,oesophagogastroduodenoscopy,Oxygen-Glucose Deprivation,False
+IMPs,intramembrane particles,Impurities,False
+CS,chondroitin sulphate,Changes seen in the total cerebrospinal fluid (CSF) were mirrored,False
+RAS,renal artery stenosis,RAS refers to Renal Artery Stenosis. In the given context,False
+DDC,dopa decarboxylase,Dopamine Decarboxylase,False
+DL,diagnostic laparoscopy,Direct Luminal,False
+NCT,neutron capture therapy,NCT stands for Neutron Capture Therapy. The clinical boron NCT (,False
+NC,nanocapsules,Nanocarrier,False
+TMZ,trimetazidine,The protective agent Tissue Management Solution (TMS) added to preservation solutions,False
+MC,meningeal carcinomatosis,MC refers to Metastatic Cancer. The patient was diagnosed with Gastric,False
+HIV/AIDS,human immunodeficiency virus and acquired immunodeficiency syndrome,Human Immunodeficiency Virus/Acquired Immunodeficiency Syndrome,False
+CPT,current perception threshold,The stratum corneum specific electrical Capacitance Potential Threshold (CPT,False
+PMV,mosaic virus,PMV stands for Tobacco Mosaic Virus. The context refers to obtaining diffraction,False
+IVP,vitro embryo production,their importance for successful intravenous pyelography (IVP) the rapidly developing,False
+SRT,sustainedrelease theophylline,Sleep Related Teetering,False
+PJ,pancreaticojejunostomy,Pouch Jejunum,False
+SPA,polysaccharide antigen,"SPA stands for Specific Protein Assay. In the given context, it refers to",False
+LO,leucine oxidation,"The effect was not seen for Localized Oxygenation. In the given context,",False
+HP,hypoparathyroidism,"The abbreviation HP in this context stands for ""Hypoplastic Pituitary",False
+HIS,health interview survey,HIS = Hospital Information System,False
+THC,tetrahydrocannabinol,"THC refers to Tetrahydrocannabinol, a psychoactive component of cannabis",False
+EAC,external auditory canal,"EAC stands for Esophagus, Anus, and Cloaca. In",False
+MPs,movement proteins,"The biomedical abbreviation ""MPs"" in this context refers to ""plasmodes",False
+ALT,argon laser trabeculoplasty,Alanine transaminase (ALT) is an enzyme found in various human organs,False
+ATx,adult thymectomy,"ATx stands for ""Antithyroid"" in the given context. The",False
+RHR,resting heart rate,Resting Heart Rate,True
+HF,hollow fiber,"HF refers to ""high flux"" in this context. The sentence suggests that something",False
+SMA,snow mountain agent,Spinal Muscular Atrophy,False
+E2,ubiquitin carrier protein,mRNA levels for ubiquitin KDa E2-E and the C or,False
+AR,augmented reality,Artificial Reality,False
+NVP,nevirapine,"NVP stands for Nevirapine, a drug used in antiretro",False
+CAB,cabergoline,Coronary Artery Bypass,False
+FNS,functional neuromuscular stimulation,Functional Neuromuscular Stimulation,True
+IP,inverted papilloma,Infiltrating Papillary,False
+FISH,fluorescent in situ hybridisation,Fluorescence In Situ Hybridization (FISH) with an elastin,False
+MBC,maximal binding capacity,"MBC in this context stands for ""Metabotropic Benzodiazepine",False
+PS,prenatally stressed,"In the given context, the abbreviation ""PS"" likely stands for ""Parkinson",False
+TB,tumorbearing,Tuberculosis,False
+SDH,succinic dehydrogenase,Succinate dehydrogenase,False
+IVP,intravesical pressure,Intravenous Pyelogram,False
+SS,septic shock,management of severe sepsis and **severe sepsis** respiratory failure,False
+PC,paramyotonia congenita,Potassium Channel,False
+GH3,rat pituitary cells,Growth Hormone 3,False
+KP,kidneypancreas,Kidney Pancreas,False
+CAF,coronary artery fistula,"CAF stands for ""chemotherapy, angiogenesis inhibitors, and fractionated radiation",False
+VATS,videoassisted thoracic surgery,Video-Assisted Thoracoscopic Surgery,False
+NCR,noncoding regions,The NCR (Non-Coding Region) and CR (Coding Region) of,False
+DGS,digeorge syndrome,Deletion of the DiGeorge Syndrome region or 22q11.,False
+UA,uranyl acetate,"UA stands for ""urine analysis"" in this context. The sentence is discussing",False
+EHEC,enterohemorrhagic escherichia coli,EHEC stands for Enterohemorrhagic Escherichia coli.,False
+US,sonography,Ultrasound of the pancreas can be,False
+RR,recovery room,Readmission Rate,False
+PSE,partial splenic embolization,"PSE stands for ""Procedural Success Evaluation"". The context suggests that the",False
+PAC,peritoneal adherent cells,"The abbreviation PAC in the given context refers to ""pac"" which likely stands for",False
+FBD,functional bowel disorders,"The abbreviation FBD in this context stands for ""Familial Breast Disease.""",False
+ORX,orchidectomy,a high delay between trials ORX reduced and treatments that produced,False
+GF,gene frequency,"GF stands for ""gene frequency"" in this context. The sentence is referring to",False
+CML,chronic myeloid leukaemia,Chronic Myeloid Leukemia,False
+LH,lung hypoplasia,Luteinizing Hormone,False
+NEP,needle exchange program,Non-Enzymatic Protein Modification,False
+HC,hybrid capture,"HBV DNA C2, but the Hybribization Capture (HC)",False
+RD,reference diameter,Renal Dysplasia,False
+NC,nonclassical,"The abbreviation ""NC"" in this context refers to ""Natural Killer"" cells,",False
+GC,glycocalicin,"GC in this context stands for ""Galectin-1"" or more specifically",False
+DFI,daily food intake,The immediate minimum FI (Flow Index) was also significantly p less,False
+HG,hypoglossal,Hypoglossal nerve,False
+AF,amaurosis fugax,Atrial Fibrillation,False
+STs,cytosolic sulfotransferases,STs refers to smooth endoplasmic reticulum. The sentence is,False
+CR1,first complete remission,Complete Response 1,False
+PMF,pulsed magnetic fields,Peripheral Monocyte Fraction,False
+PC,pacinian corpuscle,Potential in a receptor membrane (PC) increases markedly with temperature by,False
+NAC,nacetyl cysteine,NAC refers to N-acetylcysteine in the context of the,False
+HBV,hepatitis b infection,Hepatitis B Virus,False
+PTCs,peritubular capillaries,PTCs stands for Percutaneous Transluminal Coronary Sten,False
+CCS,cardiac conduction system,"CCS refers to the coronary circulation score, which is used to assess the defects in",False
+CBB,coomassie brilliant blue,"CBB stands for Coomassie Brilliant Blue, a dye used for staining",False
+CR,composite resin,"CR stands for ""crown restoration"" in this context, referring to a dental",False
+DT,developed tension,and then stabilized peak ISO double tissue time to peak intraventricular pressure derivative,False
+BDI,beck depression inventory,"BDI refers to the Beck Depression Inventory, a psychological assessment tool used to measure",False
+BD,base deficit,"BD stands for Bronchopneumonia, which is a common etiology",False
+MG,matrigel,"The abbreviation ""MG"" in this context likely stands for ""matrix glycosamin",False
+MCAO,occlusion of middle cerebral artery,MCAO stands for Middle Cerebral Artery Occlusion. In the,False
+PP,perforant path,Presynaptic,False
+BP,myelin basic protein,"BP stands for ""inositol 1,4,5-trisphosphate",False
+PACs,prostatic adenocarcinomas,Pulmonary Artery Catheters,False
+MPT,mitochondrial permeability transition,MPT stands for Mitochondrial Permeability Transition Pore. In the,False
+RMC,rat peritoneal mast cells,The release of histamine from Mast Cells (Mast Cell Mediators) was,False
+PCC,plasma cortisol concentration,Plasma Cortisol Concentration,True
+PDF,peptide deformylase,2DE (two-dimensional electrophoresis) d (dissolved,False
+HOP,urinary hydroxyproline,HOP - Height on Peak (likely referring to the height at which a person,False
+SIRS,systemic inflammatory response syndrome,Systemic Inflammatory Response Syndrome,True
+IAT,implicit association test,the autobiographical IAT (Implicit Association Test) is a variant of,False
+RME,rapid maxillary expansion,RME stands for Retropupillary Membrane Excision. In the context,False
+MVC,maximum voluntary contraction,Muscle Vmax contraction,False
+AA,adjuvant arthritis,The period of latency of Adenovirus-associated virus were injected into the bloodstream,False
+STM,scanning tunneling microscope,"STM stands for Scanning Tunneling Microscope, which is used in the context",False
+WBRT,whole brain irradiation,Whole Brain Radiotherapy,False
+NS,nutritional status,"No Significant (NS) The biomedical abbreviation ""NS"" in the given context expands",False
+ECMO,extracorporeal membrane oxygenation,Extracorporeal Membrane Oxygenation,True
+GO,glyoxal,NK isotope abundance and c GO by in situ cavity enhanced spectroscopy,False
+SD,sudden death,"SD refers to ""side effects"" in this context. Causal factor antips",False
+PP,precautionary principle,"PP stands for ""pluralistic conception."" In this context, it refers to the",False
+TRT,thoracic radiotherapy,"TRT refers to ""Targeted Radiotherapy"" in this context. The sentence",False
+MMA,methyl methacrylate,"MMA refers to methacrylic acid monomer, which is used in the polymer",False
+HV,hippocampal volume,Hypointense signal,False
+HG,handgrip,"HG stands for ""heigh gauge"" in this context, but it seems there",False
+SPG,schizophyllan,Sphingosine-1-phosphate,False
+SAP,serum alkaline phosphatase,Serum Amylase and/or Pancreatic Polypeptide,False
+MPA,medroxyprogesterone,MPA stands for Methylprimidone acetate. In the given context,False
+PF,peak flow,"PF in this context stands for ""PF rate,"" which likely refers to a specific",False
+ICAM-1,intercellular adhesion molecule,"ICAM-1 refers to Intercellular Adhesion Molecule-1,",False
+BR,blink reflex,A Brown-Ravenhall (BR) artifact was observed on some of the trials,False
+DID,double immunodiffusion,antigen rana as determined by Direct Indirect Dilution (DID) assay,False
+CR,congo red,"CR stands for ""spontaneous decolorization"" in this context. The",False
+VCV,volumecontrolled ventilation,The first hour during constant volume-controlled ventilation (VCV) with positive end-exp,False
+QM,quantum mechanical,"Quantum Mechanics (QM) The abbreviation ""QM"" in the given context stands for",False
+SICU,surgical icu,Surgical Intensive Care Unit,False
+ACTH,adrenocorticotropic,Adrenocorticotropic hormone,False
+TOM,translocase of the outer membrane,translocase of the outer membrane,True
+CR,complete regression,Complete Response (CR) of the choroidal metastasis was,False
+XD,xenodiagnosis,Rates exhibited by bugs from xenodiagnosis (XD) in chronic hosts are parasite,False
+ADX,adrenalectomy,The patient had an ipsilateral adrenal and contralateral (CL) adrenal gland,False
+PS,pressure support,Pressure Support,True
+ACC,aplasia cutis congenita,Congenital Arterial Cystic Lesion of the Scalp,False
+fMLP,formylmethionineleucinephenylalanine,"fMLP stands for N-formylated Met-Leu-Pro, which is",False
+CABG,coronary bypass,Coronary Artery Bypass Graft,False
+POA,pyrazinoic acid,"The abbreviation POA in the given context refers to the ""active form of py",False
+HMP,hexose monophosphate,"HMP refers to the Hexose Monophosphate Shunt, a metabolic pathway",False
+IVF,vitro fertilisation,In Vitro Fertilization,False
+NL,normolipidemic,Normal Lipid,False
+IUP,intrauterine pregnancy,that subsequently conceived had an Intrauterine Pregnancy (IUP) The abbreviation,False
+COP,cryptogenic organizing pneumonia,The presumed diagnosis of Chronic Obstructive Pulmonary Disease (COPD),False
+HIVE,encephalopathy,confusion and died of acute HIV encephalitis at years of age while,False
+CHA,cyclohexylamine,Cyclamate CHA (Cyclohexylaminosulfonamide),False
+CS,carotid stenting,CS refers to Cerebrospinal fluid. The context suggests that cerebro,False
+PSS,portosystemic shunting,Portal Systemic Shunting,False
+MCO,metalcatalyzed oxidation,"MCO refers to ""O-linked mucin-type O-glycosylation""",False
+PDE,pulsed doppler echocardiography,PDE refers to Phosphodiesterase in the given context.,False
+CAPS,catastrophic antiphospholipid syndrome,Childhood Autoimmune Neuropsychiatric Disorders Associated with Streptococcal Infections,False
+AF,attributable fraction,"Heavy alcohol use specifically, this AF (Alcohol-Fueled) exceeded ci",False
+RS,rio grande do sul,"RS stands for ""Rio Grande do Sul,"" which is a state in Brazil.",False
+TH,thalamus,"The abbreviation ""TH"" in this context likely stands for ""T-Helper cells",False
+LT,lamina terminalis,The organum vasculosum of the lamina terminalis in three of these,False
+PHA,primary hyperaldosteronism,PHA ph (persistent hypertension) resulting in hypokalaemic hypertension,False
+BO,barretts oesophagus,patients with endobrachyesophagus Barrett's esophagus (BO,False
+SW,stab wounds,"Due to penetrating injuries, gunshots caused foreign bodies in the lower part of the",False
+ACTH,adrenocorticotropic hormone,Adrenocorticotropic hormone,True
+HS,hypothalamic stimulation,Hormone Sensitivity,False
+DMA,dimethylamine,"The context refers to a chemical compound where ""DMA"" stands for ""di-m",False
+PIC,paediatric intensive care,PIC stands for Pediatric Intensive Care. The sentence suggests that if hypoperfusion,False
+Id,inhibitor of dna binding,"The abbreviation ""Id"" in this context refers to ""Id proteins,"" which are",False
+LW,large white,"The abbreviation ""LW"" in this context refers to ""isogroup o",False
+AMI,acute myocardial infarct,Acute Myocardial Infarction,False
+MLSS,mixed liquor suspended solids,Mixed Liquor Suspended Solids,True
+IRES,internal ribosomal entry site,Internal Ribosome Entry Site,False
+TMT,trail making test,"TMT refers to Technical Replicate Multiplexed Tag, which is used in",False
+CPZ,cefoperazone,CPZ stands for cefprozil. Cefprozil is,False
+CPT,congenital pseudarthrosis of the tibia,Cerebral Perivascular Telangiectasia,False
+CA,cerebral autoregulation,"The abbreviation ""CA"" in this context likely stands for ""Cancer"" or",False
+SUDEP,sudden unexpected death in epilepsy,SUDEP stands for Sudden Unexpected Death in Epilepsy. It refers,False
+PB,sodium phenylbutyrate,"PB refers to ""phorbol 12-myristate 13",False
+RS,response signal,Random Sampling,False
+KF,kollikerfuse,"the medial, lateral, ventrolateral, and Kölliker-Fuse (",False
+WB,western blotting,Western Blot,False
+ACP,acyl carrier protein,Acyl Carrier Protein,True
+sm,smokers,in the number of cigarettes smoked and a rising number of,False
+HJ,holliday junction,"HJ stands for ""Holliday Junction"" in this context. Holliday",False
+BE,bioequivalence,Bioelectrical impedance,False
+NR,nitroreductase,reversible rapid and scaleable bacterial Nitrate Reductase (NR) ntr,False
+FA,fluid accumulation,"FA in this context refers to ""FA"" as in ""Retinal FA,""",False
+SF,sham feeding,a solution T3 min of Subcutaneous Fluid reversed the effect of nalox,False
+AUC,area under the concentration,"AUC in this context refers to the Area Under the Curve, which is a",False
+RAST,radioallergosorbent,The Optical Density (OD) of the Radioallergosorbent Test (,False
+TSM,microscope,TSM stands for Total Surface Mass. The sentence indicates that the Total Surface Mass,False
+OCS,open canalicular system,"OCS refers to the osteoclasts, which are specialized cells involved in",False
+NPY-LI,neuropeptide ylike immunoreactive,NPY-LI refers to Neuropeptide Y-like immunoreactivity. The,False
+ET,essential thrombocythemia,Essential Thrombocythemia,True
+OC,oxidized cellulose,The physicochemical properties of selectively oxidized carbon (OC) having different degrees,False
+TPA,terephthalic acid,Terephthalic acid polyethylene terephthalate,False
+IS,isotonic saline,"In the given context, the abbreviation ""IS"" likely stands for ""Ischem",False
+CW,clockwise,a frame tilt of degrees clockwise and anticlockwise the rod was,False
+LPS,bacterial lipopolysaccharides,"LPS stands for Lipopolysaccharide. In the given context,",False
+IT,information technology,Information Technology,True
+PH,proportional hazards,"The abbreviation ""PH"" in this context stands for ""Proportional Hazards",False
+CP,cerebellopontine,The surgical management of the CPA (Cerebellopontine Angle),False
+AMF,alternating magnetic field,Acidic Medium Frequency,False
+PB,periodic breathing,"including the sleep-wake cycle, hypoxia-induced pulmonary artery (PA)",False
+hs-CRP,highsensitivity crp,"The abbreviation ""hs-CRP"" refers to ""high-sensitivity C-reactive",False
+PCR,polymerase chain reaction amplification,Polymerase Chain Reaction,False
+DAD,diffuse alveolar damage,"In the given context, ""DAD"" likely stands for ""Diffuse Al",False
+MGN,membranous glomerulonephritis,Mesangial cells,False
+i.g.,intragastric,intragastric,True
+NOX,nadph oxidase,"The abbreviation NOX stands for NADPH oxidase, which is an enzyme",False
+ARMS,alveolar rhabdomyosarcoma,ARMS stands for Alveolar Rhabdomyosarcoma. In,False
+FFR,fractional flow reserve,"FFR stands for Fractional Flow Reserve, which is a diagnostic test used in",False
+GC,gas chromatographic,Gas Chromatography,False
+PA,propionic acidemia,PA is a frequent inborn error of metabolism involving the breakdown of certain amino acids,False
+AChE,acetylcholinesterase activity,Acetylcholinesterase (AChE) is an enzyme that breaks,False
+BTB,bloodtestis barrier,Basal to Basal junctions,False
+UI,urinary iodine,a resultant decrease in hourly urine iodine (UI) to less than Î¼,False
+ECH,enoylcoa hydratase,"In the context provided, the abbreviation ""ECH"" likely stands for ""Enoy",False
+ARC,arcuate nuclei,Arcuate Nucleus,False
+FM,family medicine,Fibromyalgia,False
+NTX,opioid antagonist naltrexone,The NTX (Neurofilament Light Chain) was performed on adults with,False
+LG,linkage group,were located in a third Linkage Group (LG) the z heterochromosome,False
+LH,laparoscopic hysterectomy,a commonly cited concern regarding Luteinizing Hormone is that the risks and,False
+DU,duodenal,that hfe mice have increased duodenal expression of the divalent metal transporter,False
+IC,inferior colliculus,Intericuleum,False
+ALC,alcoholism,"Models of Alveolar Lipid Content (ALC) abound, providing un",False
+GCs,ganglion cells,"The abbreviation ""GCs"" in this context likely refers to ""ganglion cells",False
+CE,cold exposure,"The biomedical abbreviation ""CE"" in this context likely stands for ""Chronic E",False
+f-I,injected current,the cell is stimulated by frequency-induced (f-I) to maintain repetitive firing The,False
+PR,photoreactivation,Proline-rich,False
+LTS,longterm survivors,Long-Term Survival,False
+FAST,functional assessment staging,"The abbreviation ""FAST"" in this context refers to the ""Falls Assessment and",False
+Int,integrin,Integrin family,False
+UBC,university of british columbia,"University of British Columbia (UBC) The abbreviation ""UBC"" in the",False
+TM,tunicamycin,"Treatment with TM, which is an inhibitor of asparagine-linked glycosylation",False
+ATP,antitachycardia pacing,Adenosine Triphosphate,False
+TLS,tumor lysis syndrome,Tumor-Limiting Substance (TLS) refers to substances that can limit the,False
+tHcy,total homocysteine,tHcy stands for total homocysteine. In the given context,False
+HHS,harris hip score,HHS stands for Hip Society Score. The sentence suggests that the Hip Society Score,False
+CPB,carboxypeptidase b,Cardiopulmonary bypass,False
+CSI,chemical shift imaging,Compressed Sensing Imaging,False
+TA,technology assessment,functioning compared to other countries Transplantation Association organizations,False
+RT,tumor,Radiation Therapy,False
+DR,death receptor,Death Receptor,True
+BD,bicarbonate dialysis,"BD stands for ""baseline"" in this context. The sentence suggests a comparison between",False
+cPCR,competitive pcr,"cPCR stands for ""coamplification PCR"" or ""competitive PCR.""",False
+PCL,primary cardiac lymphoma,Primary Central Lesion,False
+IEC,ionexchange chromatography,"IEC stands for Ion Exchange Chromatography. In the given context, it",False
+BA,background activity,"The biomedical abbreviation ""BA"" in this context likely stands for ""blood flow""",False
+SK,smallconductance caactivated k,SK channels play an important role in the regulation of cell excitability and membrane potential,False
+RJ,royal jelly,investigate the protective effect of Rhizoma Japoniae against toxicity induced by,False
+SCF,supercritical fluid,"Supercritical Fluid Chromatography (SFC) The abbreviation ""SCF",False
+RL,ringers lactate,Right Lateral,False
+SC,cortex,soluble amyloid-beta in the temporal lobe and frontal cortex and hippocampus compared,False
+NS,neurosecretory,Neutrophil-specific,False
+MICs,minimal inhibitory concentration,Minimum Inhibitory Concentrations for the applied antibiotics. MICs refer to,False
+DEA,diethanolamine,Dimethylaminoethanol DEA is a compound that was used in the diet,False
+PN,pontine nuclei,the caudolateral part of the Pontine Nuclei,False
+SA,surface area,Surface Area,True
+IUGR,intrauterine growth restriction,Intrauterine Growth Restriction,True
+CI,continuous improvement,Confidence Interval is an attractive idea but,False
+CCA,chromated copper arsenate,"With the most common preservative, chromated copper arsenate (CCA) can",False
+IM,intestinal metaplasia,Intramuscular,False
+DHR,delayed hypersensitivity reaction,DHR refers to a Dopamine-Homovanillic Acid Ratio. In,False
+Css,steady state,"Css stands for ""steady-state concentration."" In this context, it refers to the",False
+AMPA,alphaaminohydroxymethylisoxazole propionic acid,AMPA stands for *Alpha-Amino-3-hydroxy-5-m,False
+CA,capsid,CA refers to the Spike protein (also known as S protein) in the context,False
+TAT,thrombinantithrombin iii,TAT complexes refer to Thrombin Activatable Fibrinolysis In,False
+CVA,clavulanic acid,"CVA stands for Ceftriaxone, a type of beta-l",False
+HD,hodgkins,"The abbreviation HD in this context stands for ""Hodgkin's disease.""",False
+HNF,nuclear factors,Hepatocyte Nuclear Factor,False
+RSV,rous sarcoma virus,The transforming protein ppvsrc of Respiratory Syncytial Virus (RSV,False
+LDA,local density approximation,"LDA stands for ""Lanczos Density Matrix Algorithm"" in this context.",False
+IA,inhibitory avoidance,Intramuscular Absorption,False
+PL,perilymph,"PL stands for ""plasma"" in this context. The sentence is referring to",False
+CD,colostrumdeprived,CD4 (Cluster of Differentiation 4) is a protein found on the,False
+EVAR,endovascular aneurysm repair,Endovascular Aneurysm Repair,True
+FM,fish meal,"FM refers to Fatty Acid Metabolism, which plays a crucial role in",False
+SMV,soybean mosaic virus,SMV stands for *Squash Mosaic Virus* which is the causal,False
+DS,doppler sonography,Directional Doppler Spectral analysis of the carotid arteries in,False
+ECC,excitationcontraction coupling,Enteric Cholinergic Cells,False
+MCT,mucociliary transport,"for the existence of a Mitochondrial Carrier Transport system The abbreviation ""MCT",False
+OAG,oleoylacetylsnglycerol,OAG stands for 1-oleoyl-glycerol. It is,False
+HES,hypereosinophilic syndrome,HES stands for Hemolytic Endotoxemia Syndrome. In the given,False
+PP,pneumoperitoneum,During laparoscopic abdominal surgery requiring **Pneumoperitoneum (PP,False
+DD,disk diffusion,NCCLS Disk Diffusion (DD) method and dilution methods correctly categorized.,False
+GABA-IR,gabaimmunoreactive,GABA-IR refers to GABA-immunoreactive. In the given,False
+IDDM,diabetic mothers,"IDDM stands for ""Insulin-Dependent Diabetes Mellitus."" In the",False
+PPC,peak plasma concentration,Postoperative Pain Control,False
+GDPs,general dental practitioners,General Dental Practitioners,True
+NLSs,nuclear localization signals,Nuclear Localization Signals,True
+PR,release,Permeability Ratio,False
+HD,homeodomain,Huntington's Disease (HD) proteins,False
+MM,model,"MM stands for ""model-based"" in this context. The sentence refers to developing",False
+ARV,avian reovirus,"ARV stands for ""Avian Retrovirus"" in the given context.",False
+PCR,polymerase chain reaction assay,"The mention of ""PCR"" in the context refers to Polymerase Chain Reaction,",False
+hH1,human heart,hH1 refers to the human voltage-gated potassium (K+) channel.,False
+TMT,trail making test,The Trail Making Test (TMT) correlated significantly with many of,False
+AC,activated carbon,"AC stands for ""alkaline clay"". The context suggests that AC is referring",False
+MRA,mr arthrography,Magnetic Resonance Arthrogram,False
+Hly,alphahemolysin,"The rate of hemolysis depends on the concentration of Hly protein, whose",False
+ECA,external carotid,External Carotid Artery,False
+NE,neonatal encephalopathy,treatment allocation and prognostication in Neurological (NE) biomarker OD is,False
+EP,electrophysiology,"EP refers to ""Excitatory Postsynaptic Potential"" in this context.",False
+MRA,multiple regression analysis,MRA stands for Magnetic Resonance Angiography. In the given context,False
+MC,methylcellulose,"MC stands for ""monocyte cultures"" in the given context. The sentence refers",False
+TMS,transcranial magnetic,Transcranial Magnetic Stimulation,False
+HepG2,human hepatoma,HepG2 refers to a human hepatocellular carcinoma cell line commonly used in,False
+PI,weeks postirradiation,"PI likely stands for ""post-irradiation"" in this context, indicating",False
+TUG,timed up and go test,"Timed Up and Go The abbreviation TUG in the given context stands for """,False
+SI,selfincompatible,that results in rejection of male pollen by the female,False
+TL,tubal ligation,Tubal Ligation,True
+AP,annular pancreas,Anterior-posterior axis,False
+US,ultrasound examination,This T0 compares prenatal ultrasound (US) and autopsy findings in fetuses.,False
+SN,sensory neuron,In peripheral regions of the substantia nigra (SN) a decrease in inward,False
+CMV,cucumber mosaic virus,"CMV stands for Tomato Bushy Stunt Virus. However, in a broader",False
+CT,collecting tubule,and identify the outer medullary corticomedullary transition from the inner,False
+rhGM-CSF,granulocytemacrophage csf,Recombinant Human Granulocyte Colony-Stimulating Factor,False
+PDFs,probability density functions,Probability Density Functions,True
+NE,necrotic enteritis,Neurological,False
+PABA,paminobenzoic acid,Of the n-acetyltransferase specific ATP para-aminobenzoic,False
+TNP,trinitrophenol,"TNP stands for Trinitrotoluene. In the given context, it",False
+HPC,human protein c,"The abbreviation HPC in this context stands for ""homo sapiens polyc",False
+ART,algebraic reconstruction technique,"ART stands for Adaptive Regression of Traces. In this context, it refers to",False
+CLD,chronic lung disease,CLD refers to Chronic Liver Disease in children with non-cystic fibrosis,False
+AAs,aromatic amines,Amino Acids,False
+BI,brain infarction,"BI in this context stands for ""Brain Infarction."" The full sentence would",False
+or,open repair,may avoid unnecessary conversion to open or late rupture,False
+PTS,posttraumatic stress,"PTS stands for Post-Traumatic Stress Disorder. In the given context, it",False
+OKT3,anticd antibodies,"OKT3 stands for Ortho-Kine-Tek-III, which is",False
+HH,hiatus hernia,patient with a large sliding Hemothorax (HH) developed left side pneum,False
+AIB,alphaaminoisobutyric acid,"Alanine Intercellular Broker (AIB) The given context suggests that """,False
+HRS,hamilton rating scale,"HRS refers to Hospital Referral Rate in this context. However, based on",False
+DHC,dihydrocodeine,"DHC stands for ""dihydrocodeine"" in this context. D",False
+BPV,pulmonary vein,BPV stands for Balloon Pulmonary Valvuloplasty. In the,False
+HH,hypobaric hypoxia,A week SE to moderate heat-hypoxia (HH) challenged rats approximately,False
+PG,propylene glycol,"PG refers to Propylene Glycol. In this context, PG is used alongside",False
+CBP,chronic bacterial prostatitis,The treatment success rate of Chronic Brain Injury Physiotherapy (CBP) cb,False
+PAH,pulmonary artery hypertension,PAH refers to Pulmonary Arterial Hypertension. In the given,False
+SCLs,soft contact lenses,SCLs - Spherical Contact Lenses,False
+CTV,clinical target volume,The average volume for the Clinical Target Volume (CTV) was reduced from the,False
+TEQ,toxic equivalency,ngg according to the TEQ AF (Total Effective Dose) although there,False
+EI,enzyme i,The n position by phosphoenolpyruvate-dependent phosphotransfer,False
+RNFL,retinal nerve fiber layer,Retinal Nerve Fiber Layer,True
+SEM,structural equation modeling,SEM - Spinal Epidural Examination,False
+adr,adrenergic receptor,Adverse Drug Reaction,False
+AT,adeninethymine,formic acid dimer and stacked adenine-thymine for the augcc,False
+TOR,target of rapamycin,"The abbreviation ""TOR"" in this context refers to the Target Of Rapamycin",False
+NOS,nitric oxide synthesis,Through ATP-sensitive K channels and Nitric Oxide Synthase (NOS,False
+PTX,parathyroidectomized,"PTX stands for ""picrotoxin"" in this context. Picro",False
+HS,harmonic scalpel,Hospital Stay,False
+IDDM,insulin dependent,IDDM stands for Insulin-Dependent Diabetes Mellitus. It is also,False
+CSA,childhood sexual abuse,Child Sexual Abuse and Complex PTSD in CSA and Complex PTSD in adulthood and,False
+CMZ,cefmetazole,"CMZ stands for Cefozopran. In the given context, it",False
+PBN,parabrachial nuclei,"The abbreviation ""PBN"" refers to the ""pulvinar nucleus""",False
+VIQ,verbal iq,"VIQ stands for Verbal Intelligence Quotient. In the given context,",False
+DRs,direct repeats,Direct Repeat sequences of base pairs mapping and,False
+MHD,maintenance hemodialysis,"The abbreviation MHD stands for ""Maintenance Hemodialysis"" in this context.",False
+PIM,pimozide,"PIM refers to phenoxybenzamine, an alpha-adrenerg",False
+BHS,beck hopelessness scale,BHS - Impact of Event Scale,False
+SMP,submucous plexus,Submucosal Plexus of Myenteric,False
+GS,glycogen synthase,Liver glycogen synthase (GS) is an enzyme that catalyzes the,False
+SVD,subcortical vascular dementia,"SVD stands for Small Vessel Disease. In this context, it refers to",False
+MVA,mevalonic acid,MVA refers to the product of HMG (Hydroxymethylgl,False
+VAT,visceral adipose tissue,"VAT refers to Visceral Adipose Tissue, which is the fat",False
+MMs,malignant mesotheliomas,Metastatic Melanoma of the Skin,False
+ORs,olfactory receptors,Odorant Receptors,False
+PPH,postpartum hemorrhage,Postpartum Hemorrhage (PPH) ml aor ci after further,False
+SOCS,cytokine signalling,SOCS stands for Suppressor of Cytokine Signaling. It is,False
+GN,ganglioneuroma,"The abbreviation ""GN"" in this context stands for ""Glomus Nod",False
+IVP,intravesical pressure,Intra-venous Pyelogram,False
+V1,vasopressor,"V1 refers to the primary visual cortex in the brain, which is responsible for",False
+FFR,fructosefed rats,FFR - Full Feed Rate,False
+MA,monoamine,"MA stands for **Serotonin**. In the context provided, serotonin is a",False
+HTLV-III,human tlymphotropic virus,"Human T-cell lymphotropic virus type III, also known as Human Immunodeficiency",False
+IP,interstitial pneumonitis,interstitial pulmonary lesions are bromocriptine-induced interstitial pulmonary lesions resulting,False
+FOM,fosfomycin,"FOM stands for Fluoroquinolone. In the given context, the",False
+AMI,amifostine,Acute Myocardial Infarction,False
+PPG,photoplethysmography,Pedal Peroneal Ganglion,False
+CE,carotid endarterectomy,"CE in this context stands for Carotid Endarterectomy, a surgical procedure",False
+SD,selfdirectedness,Standard Deviation (SD) is a measure of the amount of variation or dispersion,False
+AL,ligament,Additional Lumbar (spinal) injuries,False
+MFS,metastasisfree survival,MFS - Metastasis-Free Survival,False
+SC,stomach cancer,"SC stands for Squamous Cell. In the given context, ""SC"" refers",False
+ACH,alphachlorohydrin,Acetylcholine,False
+IEF,isoelectrofocusing,Isoelectric Focusing,False
+AP,activation peptide,"The abbreviation ""AP"" in this context stands for ""zymogen."" The sentence",False
+MMT,montmorillonite,"MMT stands for Montmorillonite, a type of clay mineral. In",False
+BSP,sulfobromophthalein,Bile Salt Pooling,False
+QRT-PCR,quantitative reverse transcriptionpcr,Quantitative Real-Time Polymerase Chain Reaction,False
+CoNS,coagulasenegative staphylococci,CoNS stands for *Coagulase-Negative Staphylococ,False
+LC,lcarnitine,"LC stands for ""lactate"" in this context. The sentence is referring",False
+EAN,experimental autoimmune neuritis,"EAN refers to Encephalomyelitis Experimental Autoimmune, which is",False
+TV,transvaginal,Transvaginal ultrasound was performed for a pregnant woman to check on fetal development,False
+WC,writers cramp,We examined patients with aoptd (Essential Blepharospasm),False
+SLE,systemic lupus,Systemic Lupus Erythematosus,False
+HP,hyperpolarized,Hyperpolarized (HP) cells are moved away from the threshold due to,False
+TAO,thromboangiitis obliterans,"TAO stands for Takayasu Arteritis. In the given context,",False
+TOC,tocopherol,Total Organic Carbon,False
+ESEM,environmental scanning electron microscopy,Environmental Scanning Electron Microscopy,True
+TEV,tobacco etch virus,Trypsin Edman Velocity,False
+Th,helper t,"Th stands for T helper cells. In the given context, Th refers to T",False
+IMPs,inner membrane proteins,"IMPs refers to ""intermediary metabolites"" in this context. The",False
+AC,doxorubicin and cyclophosphamide,AC stands for Adriamycin (doxorubicin) in this context.,False
+MODS,multiple organ dysfunction syndrome,Multiple Organ Dysfunction Syndrome,True
+VVS,vasovagal syncope,VVS stands for Visual Vernier Sensitivity. It is a test used to,False
+IN,interstitial nephritis,The underlying disease causing granulomatous inflammation (IN) moreover inflixim,False
+ELISA,immunoenzymatic,Enzyme-Linked Immunosorbent Assay,False
+rat,mammalian,which are able to recognize the calmodulin present in the host rat,False
+HCT,helical computed tomography,The falciform ligament at hepatic hematocrit ct,False
+FLM,fetal lung maturity,it difficult to judge the Force Length Relationship the power output ratio expresses the,False
+CD,catalytic domain,"CD stands for ""cell surface marker"" or ""cluster of differentiation"". In this",False
+CAF,chronic atrial fibrillation,Cancer-associated fibroblasts,False
+thal,betathalassemia,It now appears that the thyroid hormone (thyroidal) gene is expressed in,False
+FCU,flexor carpi ulnaris,"FCU refers to Flexor Carpi Ulnaris, a muscle in the",False
+ELS,eatonlambert syndrome,"ELS stands for ""early-onset lung scarring."" The patient developed symptoms",False
+EFs,executive functions,"EFs refer to Executive Functions, which are a set of cognitive processes that include",False
+VE,vitamin e,VE refers to Vitamin E. The sentence means that the storage of vitamin D and,False
+CWD,canal wall down,Chronic Wound Disease,False
+ECT,electrochemotherapy,"ECT refers to Electroconvulsive Therapy, a medical treatment used in conjunction with",False
+IFA,incomplete freunds adjuvant,"IFA stands for Indirect Fluorescent Antibody. In this context,",False
+PSN,splanchnic nerve,"The biomedical abbreviation ""PSN"" in this context stands for ""L1 Pul",False
+WBCs,white blood cell counts,White Blood Cells,False
+rhGM-CSF,granulocytemacrophage csf,rhGM-CSF stands for recombinant human Granulocyte-Macroph,False
+RI,renal insufficiency,Renal Insufficiency,True
+CCM,critical care medicine,Cerebral Capillary Malformation,False
+AN,alae nasi,small nose with hypoplastic tip Anterior Nasal (AN) and na,False
+AOB,ammoniaoxidizing bacteria,"AOB stands for ""Anaerobic Oxidizing Bacteria"" in this",False
+DI,brattleboro rats,Dilutional Aqueous Ictus,False
+HL-60,human promyelocytic,HL-60 refers to a human promyelocytic leukemia cell line,False
+ITP,immune thrombocytopenia,Idiopathic Thrombocytopenic Purpura,False
+HPT,patients with primary hyperparathyroidism,"HPT stands for ""Hypoparathyroidism"". In this context",False
+XTT,tetrazolium salt,A colorimetric method using the XTT bis methoxynitrosulf,False
+OS,open surgery,of the foot by conventional osteotomy with the use of bicortical fixation.,False
+SOD,septooptic dysplasia,Superoxide Dismutase,False
+SCLE,subacute cutaneous lupus erythematosus,Subacute Cutaneous Lupus Erythematosus,True
+R0,basic reproduction number,"The biomedical abbreviation ""R0"" in this context refers to the basic reproduction number",False
+HP,protein diet,"High Protein (HP) The context indicates that ""HP"" stands for ""High",False
+AML,anterior mitral leaflet,Acute Myeloid Leukemia,False
+GD,gonadal dysgenesis,report two unrelated women with Graves' disease (GD) and a pq and a,False
+CAB,carbonic anhydrase b,The formation of capillary albumin binding associates with urea concentration. In this,False
+DE,diatomaceous earth,Diethylamine (DEA) gels covered the surface of Diethylamine,False
+PRE,relaxation enhancement,"Paramagnetic Relaxation Enhancement (PRE) The biomedical abbreviation ""PRE"" in the",False
+LAM,pulmonary lymphangioleiomyomatosis,"LAM stands for Lymphangioleiomyomatosis, a rare lung",False
+TRF,terminal restriction fragment,Terminal Repeat Fragment length polymorphism,False
+PPP,pentose phosphate pathway,Polyphosphate Pyrophosphatase (PPP) is an enzyme that catal,False
+FBS,fetal blood sampling,Fetal Blood Sampling via cordocentesis is being used. FBS stands,False
+DFT,density functional calculations,"The abbreviation ""DFT"" in this context stands for ""Density Functional Theory,""",False
+CRD,cysteinerich domain,CRD - cysteine-rich domain,False
+KD,ketogenic diet,"The abbreviation ""KD"" in this context likely refers to the ""ketogenic diet",False
+PS,photostimulation,Perfusion Scanning (PS) was used and in investigations. In a medical,False
+RIs,replicative intermediates,Ribonucleic acids,False
+LS,lichen sclerosus,The standard way to measure vulvar Lichen Sclerosis (LS) disease severity,False
+ATR,attenuated total reflection,ATR in this context stands for Attenuated Total Reflection. It is a,False
+GAs,gibberellins,Gibberellins,True
+Gla,gammacarboxyglutamic acid,"Gla refers to gamma-carboxyglutamic acid, a specific amino",False
+CP,cholestasis of pregnancy,CP in this context stands for Intrahepatic Cholestasis of Pregnancy,False
+ICM,ischemic,"ICM stands for Ischemic Conditioning Mechanism. In the given context,",False
+CDV,canine distemper virus,"CDV stands for Canine Distemper Virus. In the given context,",False
+RUL,right upper lobe,Right Upper Lobe,True
+BV,biliverdin,is indeed the gamma-isomer of beta-carotene the beta-carotene,False
+SPMS,secondary progressive multiple sclerosis,SPMS stands for Secondary Progressive Multiple Sclerosis. This is a form of multiple,False
+MC,managed care,"MC stands for ""multinational corporation"" in this context. The sentence refers",False
+CAB,cabergoline,The context refers to the use of cabergoline (CAB) to study,False
+MPO,myeloperoxidase activity,"MPO refers to Myeloperoxidase, an enzyme found in neut",False
+SCS,spinal cord stimulation,Spinal Cord Stimulation,True
+ASA,american society of anaesthesiologists,"ASA stands for American Society of Anesthesiologists. In the given context,",False
+SG,specific gravity,laid eggs with significantly poorer Specific Gravity,False
+CEC,critical electrolyte concentration,CEC refers to the staining method developed by CEC (Cecil E,False
+AMS,altered mental status,"AMS refers to Acute Mountain Sickness, a condition that can cause vision problems",False
+5-CT,carboxamidotryptamine,5-CT refers to 5-hydroxyindol-3-,False
+FST,forced swim test,FST stands for forced swim test. The context refers to an antidepressant-like,False
+TSB,tryptic soy broth,Tryptic Soy Broth,True
+FC,flow convergence,Focus Catheter,False
+FAT,fluorescent antibody test,antiflagellate test,False
+ML,myeloid leukemia,"ML stands for ""myelodysplastic syndrome"" in the given context",False
+FAD,familial ad,In women and men with Familial Adenomatous Polyposis and and,False
+CMRO2,cerebral metabolic rate,Cerebral Metabolic Rate of Oxygen,False
+SP,supine position,Splenopexy,False
+PCTs,clinical trials,PCTs refer to Phase I Clinical Trials. In the context of moving from,False
+EM,electron micrographs,Electron Microscopy,False
+ChE,cholinesterase activity,ChE - Cholinesterase,False
+TSP,total serum protein,TSP stands for Transient Spasmic Pain. The sentence suggests that the,False
+DLCO,diffusing capacity of the lung for carbon monoxide,The abbreviation DLCO stands for **Diffusing Capacity of the Lung for Carbon Mon,False
+HGV,hepatitis g virus,Hepatitis G Virus,True
+GPC,gel permeation chromatography,GPC stands for Glyoxylic acid protein cross-linking. In the given,False
+VF,verbal fluency,"Visual Field (VF) In the given context, the abbreviation ""VF"" stands",False
+TTX-S,ttxsensitive,in juveniles in a tetrodotoxin-sensitive manner while the simultaneous increase,False
+MCA,multiple congenital anomalies,"MCA stands for Middle Cerebral Artery. In the given context,",False
+rs,steadystate fluorescence anisotropy,The context refers to the rs of diphenylhexatriene (DPH,False
+CW,constructed wetland,a pilot project subsurface flow Constructed Wetland in the tropics to remove,False
+SDH,serine dehydratase,"SDH refers to Succinate dehydrogenase, which is a glucone",False
+99mTc-DTPA,diethylene triamine pentaacetic acid,The abbreviation 99mTc-DTPA refers to Technetium,False
+TF,tubular fluid,Transcription Factor,False
+DOD,died of disease,Date of Death,False
+LA,laparoscopic adrenalectomy,Local Anesthesia,False
+LSS,lumbar spinal stenosis,"LSS refers to Lumbar Spinal Stenosis, a condition characterized by",False
+ALH,atypical lobular hyperplasia,Alveolar Hyperplasia,False
+HAL,acute leukemia,Humanized AAV-Lenti pdx (Patient-Derived Xenograft,False
+CE,corneal endothelial,Corneal Epithelium cells,False
+DMF,nndimethylformamide,DMF stands for Dexamethasone and Methotrexate. In,False
+EMT,transitions,EMT refers to the lateral movement or diffusion of lipids within the plane of,False
+PI,postinjection,of pet data three hours post-injection suvfaza vs suvfmiso,False
+MLA,mouse lymphoma assay,"MLA refers to mitomycin-L, a chromosomal mutagen that was tested",False
+Thy,hypothalamic,Thyroid The context provided is discussing a type of gene that is specifically expressed in,False
+PS,photic stimulation,Potassium levels in response to Photostimulation (PS) were studied in the,False
+CM,vivo confocal microscopy,"In the given context, the abbreviation ""CM"" likely stands for ""Corne",False
+PU,peptic ulcer,choice all patients with Graves' Disease (GD) who had a positive upper gastrointestinal,False
+IO,inferior olivary,Intra-occular,False
+CRs,cancer registries,CRs refer to the Contract Research Organizations in the EU. The web-based portal,False
+MS/MS,tandem mass spectrometry,"MS/MS stands for tandem mass spectrometry. In this context, it",False
+ECS,elective cesarean section,Elective Cesarean Section (ECS) refers to a cesarean,False
+CD4+,helper t cells,"CD4+ refers to T-helper cells, a type of immune cell that plays",False
+TB,theobromine,TB stands for theophylline. The sentence is discussing a study of four,False
+PS,pathologic stage,Performance Status,False
+delta,chemical shifts,"The abbreviation ""delta"" in this context refers to the chemical shift value in N",False
+PPI,proteinprotein interaction,Protein-Protein Interaction,True
+GA,glycolic acid,Glycolic Acid,True
+ANP,atrial natriuretic polypeptide,Intracerebroventricular and intratracheal administration of synthetic rat atr,False
+EB,eyeblink,a neural substrate for conditioned place preference extinction-bonding mutant mice lacking the,False
+CAC,coronary artery calcium,Coronary Artery Calcium (score) progression as a,False
+TRP,transient receptor potential,Transient Receptor Potential cation channel subfamily m member,False
+DAPs,depolarizing afterpotentials,"DAPs refer to Death-Associated Proteins. In the given context,",False
+HS,hereditary spherocytosis,"The abbreviation ""HS"" in this context likely stands for ""Hematopoiet",False
+DID,dissociative identity disorder,Dissociative Identity Disorder,True
+SOM,secretory otitis media,"Substance of Substance P on Somatostatin neurons, both detected by immunoh",False
+ERT,estrogen replacement therapy,"ERT stands for Enzyme Replacement Therapy. In the given context, it",False
+ATR,attenuated total reflectance,"ATR stands for Attenuated Total Reflection. In the given context, it",False
+SDS,sodium dodecyl sulphate,Sodium Dodecyl Sulfate Polyacrylamide Gel Electroph,False
+SWS,sturgeweber syndrome,Somatic Wilms' Tumor Syndrome,False
+BCC,chromaffin cells,BCC stands for Basal Cell Carcinoma. The context appears to be,False
+AV,aortic valve,Aortic Valve,True
+IDD,insulindependent,defined melas plus maternally transmitted idiopathic diabetes mellitus (IDDM,False
+PB,parabrachial,Pedunculopontine nucleus,False
+CCA,conventional coronary angiography,"CCA stands for Canonical Correlation Analysis. In the given context, CCA",False
+NPCs,neural progenitor cells,Neural Progenitor Cells,True
+MVP,mitral valve prolapse,"MVP in this context stands for ""myocardial infarction."" The sentence",False
+EPL,early pregnancy loss,EPL stands for Epilepsy. The context suggests that EPL is related,False
+C2,levels,C2 refers to the beta-2 adrenergic receptor in the given,False
+CM,chorismate mutase,Catalytic Monoclonal (CM) antibodies,False
+SCD,stearoylcoa desaturase,"SCD stands for stearoyl-CoA desaturase, an enzyme",False
+MA,metabolic acidosis,"MA in this context stands for ""mean arterial pressure."" The sentence suggests that higher",False
+MOX,moxonidine,MOX refers to morphine in the given context. The sentence suggests that morph,False
+RCR,respiratory control ratio,Relative Cell Repopulation,False
+EKC,electrokinetic chromatography,"EKC stands for ""micellar enhanced kinetic chromatography"" in this context.",False
+CLO,oesophagus,Cervical Loop Organ,False
+PT,percutaneous tracheostomy,Physical Therapy is commonly performed in the,False
+PECs,peritoneal exudate cells,Placental Endothelial Cells,False
+DB,dense bodies,"In the contractile myofilament and surface of the heart, the amount of",False
+cp,cytopathic,CC results presented as advanced specific cell population effects were confirmed by real-time,False
+HbS,hemoglobin s,Hemoglobin S,True
+KS,klinefelter syndrome,"The abbreviation ""KS"" in this context refers to ""Klinefelter syndrome",False
+VB,ventrobasal thalamus,excitation by gamma-aminobutyric acid (GABA) release in,False
+MLE,maximum likelihood estimation,The Hausman-Abrevaya-Scott-Morton modified Maximum Likelihood Est,False
+GCS,glasgow coma scale,Glasgow Coma Scale (GCS) is a scale used to assess the level,False
+TM,thalassaemia major,Temporomandibular,False
+luc,luciferase reporter gene,"ahr ligand binding domain luciferase reporter gene The abbreviation ""luc",False
+APC,allophycocyanin,"APC refers to Adenomatous Polyposis Coli, a tumor suppress",False
+T3,triiodothyronin,"The abbreviation T3 refers to free triiodothyronine, a thyroid hormone",False
+GH,genital herpes,the epidemiology of Growth Hormone is changing with evidence to,False
+RNFLT,retinal nerve fiber layer thickness,Retinal Nerve Fiber Layer thickness,True
+tau,circadian period,"The biomedical abbreviation ""tau"" in the given context refers to a protein. Specifically",False
+LDA,linear discriminant analysis,LDA (Latent Dirichlet Allocation) is an unsupervised adaptation,False
+PM10,particulate air pollution,PM10 refers to particulate matter with a diameter of 10 mic,False
+ROB,rat osteoblasts,"The biomedical abbreviation ""ROB"" in this context stands for ""acid-etched",False
+MLR,mesencephalic locomotor region,"The abbreviation MLR in the given context stands for ""medial lemniscal",False
+ACR,american college of radiology,ACR stands for American College of Radiology. The American College of Radiology,False
+CAL,coracoacromial ligament,"At a certain angle of abduction following coracoid process resection, the baseline",False
+Kt/V,dialysis dose,Kt/V is a measure used to predict patient survival in hemodialysis treatments,False
+MLA,methyllycaconitine,"MLA likely stands for ""micromolar"" in this context, referring to a",False
+CL,cleft lip,The patient has a secondary nasal deformity on the side where there was a unilateral,False
+TD,tissue doppler,"TD stands for Transesophageal Doppler imaging. In the given context,",False
+BD,behcets disease,Blood Donation,False
+NM,neuromelanin,residuum of bleached substantia nigra Nucleus Magnus (NM,False
+VMs,venous malformations,VMs refers to Vascular Mucosa. The sentence is describing a condition,False
+PAH,predicted adult height,"PAH refers to ""pulmonary arterial hypertension,"" which is a condition characterized",False
+rTMS,repetitive tms,Repetitive Transcranial Magnetic Stimulation,False
+ADA,american diabetes association,"The abbreviation ""ADA"" in this context refers to the American Diabetes Association. The",False
+BMA,butyl methacrylate,copolymer based on dimethylaminoethyl methacrylate (DMA,False
+Neuro-2a,neuroblastoma cells,Neuro-2a refers to a cell line commonly used in neuroscience research for studying,False
+tHcy,total homocysteine,The abbreviation tHcy stands for total homocysteine. In the,False
+CDSS,decision support systems,"Clinical Decision Support System (CDSS) To resolve the biomedical abbreviation ""CDSS",False
+HCC,hepatocarcinoma,A certain dose can kill Hepatocellular Carcinoma (HCC),False
+SABP,systemic arterial blood pressure,Somatic Arterial Blood Pressure,False
+TN,thyroid nodules,Trigeminal Neuralgia,False
+ES,electrostimulation,of the effects of endovesical electrical stimulation on the bladder wall was,False
+GO,glyoxal,varied inversely with the initial gene ontology (GO) concentration g yim only,False
+MODS,multiple organ dysfunction score,Multiple Organ Dysfunction Syndrome,False
+M1,metastatic disease,"M1 refers to a specific type of macrophage, which is a key",False
+SBH,saltsensitive,"In the Dahl Salt-Sensitive (SBH) hypertensive rat, a diet",False
+Rg,rough,The cases according to a Risk Grade (Rg) estimate were due to mineral,False
+CA,conventional angiography,Cancer Antigen,False
+LVD,left ventricular dysfunction,Left Ventricular Dysfunction,True
+FP,femoropopliteal,Femoral-Popliteal,False
+CM,cows milk,"CM stands for Casein, which is a protein found in milk. The sentence",False
+CS,sites,CS = Cerebrospinal,False
+ABL,alveolar bone loss,Abnormal Lymphocytes,False
+LPA,left pulmonary artery,LPA stands for Lymphaticovenular Anastomosis. In the given,False
+DAF,decayaccelerating factor,Domain of mcp to the daf-15 (CD55),False
+WMD,white matter damage,"WMD refers to ""White Matter Damage"" in the context of neuroimaging",False
+CS/DS,chondroitin sulfatedermatan sulfate,Core protein of the small Cartilage and Dermatan Sulfate (CS/,False
+RI,renal impairment,The study evaluated the impact of Renal Impairment (RI) on the,False
+GS,graft survival,GS - Gross Spinal Cord,False
+LOS,losartan,"The abbreviation LOS in this context stands for ""left ventricular outflow tract obstruction",False
+MMs,malignant mesotheliomas,Metastatic Melanoma (MM) in neoplasms with Pap,False
+ORBC,ox erythrocytes,ORBC stands for Orychophragmus Rufus Bacteria Co,False
+NT,neurotensin,"NT stands for nitric oxide. The full sentence is: ""dogs intravenous",False
+PPT,pedunculopontine tegmental,Paramedian Pontine Tract,False
+PLRV,potato leafroll virus,PLRV stands for Potato Leaf Roll Virus. It is associated with the replication of,False
+TIS,transcription initiation site,"The abbreviation TIS in the given context stands for ""Transcription Initiation Site",False
+PNa,plasma sodium concentration,Prospective measurement of Potassium levels at baseline (T0) and followed up,False
+CT,cardiac transplantation,"The biomedical abbreviation ""CT"" in this context stands for ""Cardiovascular Trans",False
+WN,white noise,"WN stands for ""White Noise"" in this context. White noise refers to a",False
+DF,dialysis fluid,Aluminum to the blood from dialysate (DF) during hemodialysis was,False
+FE,fractional excretion,Failure from intrinsic renal failure,False
+DD,disc diameters,"The abbreviation ""DD"" in this context refers to ""diameter difference"" based",False
+NPC,nonparenchymal liver cells,Is the NADPH-P450 reductase (NPC) located,False
+CPMS,chronic progressive ms,Chronic Prostatic Massage Syndrome,False
+EBS,epidermolysis bullosa simplex,EBS stands for Epidermolysis Bullosa Simplex. The given,False
+CPM,central pontine myelinolysis,"CPM in this context stands for ""Clinical and Pathological Manifestations."" The",False
+IE,infective endocarditis,Infection Endocarditis (IE) caused by penicillin-resistant Strept,False
+FA,femoral,Age at which the distal femoral epiphysis and proximal tib,False
+SC,stem cell,"SC stands for ""stem cells"" in this context. The sentence is discussing the",False
+IS,immunostaining,Immunostaining,True
+CP,cor pulmonale,"Chronic Pulmonary (Chronic Lung) The abbreviation ""CP"" in the given",False
+ACV,aciclovir,Acyclovir (ACV) was administered intravenously at a high,False
+BP,binding potential,Blood Pressure,False
+GM,gluteus maximus,The detailed anatomy of the Gluteus Medius and Gluteus Minimus,False
+PFO,patent foramen ovale,Patent Foramen Ovale,True
+TEG,thromboelastograph,Thromboelastography,False
+Tw,water temperature,"Tw refers to a ""sample"" in this context. The sentence suggests that a",False
+RME,receptormediated endocytosis,"RME stands for ""receptor-mediated endocytosis."" In this context",False
+3H,tritiated,"3H refers to the use of tritium, a radioactive isotope",False
+STC,serum total cholesterol,"STC stands for Serum Triglycerides. In the given context, male",False
+ERP,effective,"ERP stands for ""Enterprise Resource Planning"" in this context. However, given the",False
+DEP,dielectrophoresis,Direct Electric Pulses,False
+PCD,paraneoplastic cerebellar degeneration,PCD stands for Primary Ciliary Dyskinesia. It is a genetic,False
+CNAs,certified nursing assistants,CNAs refer to Certified Nursing Assistants. The sentence can be rephr,False
+SSS,superior sagittal sinus,The posterior portion of the spinal cord and the entire left side.,False
+CHC,chronic hepatitis c,Chronic Hepatitis C,True
+DNA-PKcs,dnadependent protein kinase catalytic subunit,DNA-dependent protein kinase catalytic subunit,True
+NP,normal pregnant,"NP stands for ""normal pregnancy"" in this context. Thirty normal pregnancy women served",False
+SDS,sudden death syndrome,Standard Deviation Score,False
+SSA,succinic semialdehyde,Succinyl-CoA Synthetase,False
+TF,tail flick,"TF in this context likely refers to ""thermal threshold,"" which measures the sensitivity of",False
+dsRNA,doublestranded rna,Double-stranded RNA,True
+FPU,fetoplacental unit,Functional Pulmonary Ultrasound,False
+TEE,transesophageal echocardiographic,Transesophageal Echocardiography,False
+CE,chemoembolization,The lesion was also treated with Contrast Enhanced (CE) in the acute post-,False
+TTX-S,ttxsensitive,TTX-S refers to the Tetrodotoxin-sensitive potassium channel. In,False
+AP,alpha antiplasmin,Alkaline Phosphatase (AP) is an enzyme that catalyz,False
+FH,fibrous histiocytoma,Family History,False
+NIS,nationwide inpatient sample,National Institutes of Statistical data on hospitalizations including the diagnostic,False
+EVAR,endovascular aneurysm repair,Endovascular Aneurysm Repair,True
+EB,electron beam,Elective Bilateral Tracheostomy,False
+EIB,exerciseinduced bronchoconstriction,EIB refers to Enteric Inflammatory Bowel Disease. EIB is associated,False
+CL,confidence level,"CL - Clarithromycin, a macrolide antibiotic. The sentence can",False
+SR,sensory rhodopsin,"SR refers to ""sodium-rubber"" in this context. However, it",False
+CT,critical thinking,"CT in this context stands for ""computed tomography,"" which is a medical imaging",False
+MCNs,mucinous cystic neoplasms,MCNs stand for Mucinous Neoplasms. In the context provided,False
+Tc,cytotoxic t,"Tc stands for Tc lymphocytes, which are also known as cytotoxic",False
+PAF,paroxysmal af,"PAF refers to ""permanent atrial fibrillation"" in this context. The",False
+TL,thermoluminescence,Thermal Luminescence,False
+AGEs,advanced glycation endproducts,Advanced Glycation End-products (AGEs) are toxic products formed during the non,False
+HGP,hepatic glucose production,"The abbreviation HGP in this context stands for ""High Glucose Potassium.""",False
+GU,genitourinary,"GU stands for ""gastrointestinal"" in this context. The sentence is discussing",False
+PH,pulmonary hypoplasia,Pulmonary Hypertension,False
+LE,luminal epithelium,to PIN (Pineal gland) developing from the Lanugo by days of,False
+ABD,abdominal,Abdominal,True
+CAP,college of american pathologists,Several antibiotics against Gram-positive (GC) bacteria the CAP microbiology surveys will continue,False
+PIP,phosphatidylinositol monophosphate,Phosphatidylinositol phosphate kinase,False
+MM,myelomeningocele,technique of closing an open muscle in the newborn infant,False
+TTM,transtheoretical model,"TTM stands for The Theory of Technology Marketing. In this context, it refers",False
+EI,early intervention,"Emotional Intelligence (EI) is a critical component for self-control, which can significantly",False
+OM,outer medulla,OM refers to outer medulla in the context of kidney physiology. The sentence can,False
+PT,percutaneous tracheostomy,"The abbreviation ""PT"" in this context refers to ""prothrombin time",False
+ACC,agenesis of the corpus callosum,and endocrinologic function thyroid hormone levels thinning or Adenohypoph,False
+ROC,rocuronium,Receiver Operating Characteristic,False
+PH,peak height,"pH (potential of hydrogen) The abbreviation ""PH"" in the given context is",False
+EFAD,essential fatty acid deficiency,"The abbreviation EFAD in the given context stands for ""endothelial-fib",False
+DAI,disease activity index,"DAI refers to Diffuse Alveolar Hemorrhage, a condition involving",False
+PA,panic attacks,Pulmonary Arterial,False
+NIC,nursing interventions classification,"NIC stands for Nursing Interventions Classification, which is a taxonomy used in nursing",False
+mf,microfilaria,The first time ocular surface infection from megaloblastic (mf) to,False
+F1,crossbred,"Recently, we have been examining F1 beef calves that were recently weaned and",False
+AP,apatite,Amyloid Protein (AP) deposits refer to the accumulation of abnormal protein aggregates in,False
+PWD,wave doppler,Pulsed Wave Doppler echocardiography,False
+APC,adenomatous polyposis coli,while germline mutations in the APC (Adenomatous Polyposis,False
+PSs,population spikes,Population Spike,False
+SCH,spinal cord homogenate,"SCH stands for ""serum-derived homogenate"" in this context. The",False
+MAO-A,monoamine oxidase,Monoamine Oxidase A,False
+PEA,palmitoylethanolamide,Palmitoylethanolamide (PEA) of aea the ability,False
+LI,lacunar infarction,Lymphocytes,False
+HAF,human amniotic fluid,HAF stands for Hematopoietic Adult Fibroblasts. In,False
+ST,sterigmatocystin,"The abbreviation ""ST"" refers to ""staphylococcal penic",False
+BII,billroth ii,"BII refers to the Bi method or the BII method, and in this",False
+LCL,lymphoblastoid cells,LCL refers to Lymphoblastoid Cell Line. In the given context,False
+NOX,nadh oxidase,"NOX stands for NADPH oxidase. In the given context, it",False
+ANS,autonomic nervous system,"ANS refers to the Autonomic Nervous System, which plays a role",False
+SF-36,medical outcomes study item shortform health survey,"The SF-36, or Short Form 36, is a health",False
+CN,cochlear nucleus,The house mouse in the canines (CN) of the rufous hors,False
+MICs,activities,Minimum Inhibitory Concentrations,False
+DMPC,dimyristoyl,DMPC stands for Dimyristoylphosphatidylcholine,False
+SCID,cb scidscid,"Severe Combined Immunodeficiency (SCID) is a group of rare,",False
+Hh,hedgehog,sonic Hedgehog (Hh) acts as a proliferation factor in development. The,False
+LSS,laminar shear stress,Low Shear Stress,False
+PF4,platelet factor,"PF4 refers to Platelet Factor 4, a protein involved in the formation",False
+RP,retained placenta,Retinal Pigment Epithelium Tumor of the Spinal,False
+LA,low altitude,"LA in this context stands for ""large areas"" or ""local areas,"" depending",False
+SM,scala media,The volume of the smooth muscle (SM) significantly decreased by h after. To,False
+MDA-LDL,lowdensity lipoprotein,MDA-LDL cholesterol ldlc is one of,False
+VFs,visual fields,Visual Fields,True
+CD,colloidal dispersion,"CD refers to ""commercially derived"" in this context. The sentence should read",False
+CABG,coronary bypass,Coronary Artery Bypass Graft,False
+RFS,relapsefree survival,Recurrence-Free Survival,False
+CS,completed stroke,The examination showed the prevalence of Cervical Spinal to be per eighty-seven,False
+AS,asparagine synthetase,The regulation of the as (aerobactin synthetase) gene,False
+PCS,premature centromere separation,"PCS stands for ""pulmonary capillary hemangiomatosis"" in",False
+MVA,mevalonate,"MVA refers to Mevalonate Kinase Deficiency, a rare genetic",False
+SCID,severe combined immunodeficient mice,"SCID stands for Severe Combined Immunodeficiency. In the context provided,",False
+ST,stsegment depression,"The abbreviation ""ST"" in this context likely refers to ""studies"" or",False
+Btk,brutons tyrosine kinase,Btk is an abbreviation for Bruton's Tyrosine Kinase. In,False
+GFD,growth factor domain,Gastrointestinal Fluid Distribution,False
+IHNV,infectious haematopoietic necrosis virus,Infectious Hematopoietic Necrosis Virus,False
+TCA,tricyclic,"TCA stands for ""tricarboxylic acid"". In this context",False
+DN,double negative,The level of DN (double negative) thymocytes gradually increased with age.,False
+SF-36,functioning,"The abbreviation SF-36 in this context refers to the ""Short Form Health",False
+PDL,polydlysine,PDL stands for Polydiallyldimethylammonium chloride. In,False
+NI,neurologically impaired,Non-Imaginative,False
+FAM,famotidine,FAM mg and mg cimetidine as a treatment for peptic ulcer disease,False
+IG,intervention group,to ideal levels in the Ideal Group (IG) cholesterol mg/dL triglycer,False
+DRS,diffuse reflectance spectroscopy,"DRS stands for diffuse reflectance spectroscopy. In the given context, it",False
+SSH,suppression subtractive hybridization,we used Suppression Subtractive Hybridization (SSH) and oligonucleotide,False
+DM,differentiation medium,"DM in this context stands for ""dorsal root ganglia"" (DR",False
+IPV,intimate partner violence,"IPV stands for Inactivated Polio Vaccine. In this context, it is",False
+HH,hypoxic hypoxia,Hypothalamic Hormone (HH) produced an increase in neurohypoph,False
+PPO,polyphenoloxidase,PPO refers to peroxidase in this context. The sentence suggests that there,False
+DM,defined medium,"DM refers to ""defined medium"" in this context. The sentence is discussing carbon",False
+MI,mutual information,"The abbreviation ""MI"" in this context stands for ""mean intensity."" The phrase",False
+RII,regulatory,Regulatory Influx Ion Channel,False
+IVM,vitro maturation,In Vitro Maturation,False
+I-1,protein phosphatase inhibitor,It acts as a potent inhibitor-1 and in its phosphorylated form. The,False
+MMG,mechanomyographic,Mechanical Muscle Grading,False
+HCP,health care provider,of the human nature no Healthcare Provider despite the mastery of their,False
+SRF,repetitive firing,All three toxins induced spontaneous serum response factor (SRF) expression/the activation of,False
+HVC,high vocal center,"The abbreviation HVC refers to the nucleus robustus archistriatalis,",False
+SPR,sp receptor,Substance P Receptor Antagonism,False
+CUS,cranial ultrasound,CUS = Computed Ultrasound,False
+EHEC,enterohemorrhagic escherichia coli,Enterohemorrhagic Escherichia coli,True
+HIT,highintensity interval training,"HIT stands for High-Intensity Interval Training. In the given context, ""re",False
+RCs,replication complexes,RNA replication complexes,False
+LL,lesion load,"LL in this context stands for ""Longitudinal Course"" or ""Longitud",False
+PN,pontine nuclei,PN stands for Peristriate Nucleus. The sentence would be:,False
+SN,sensory neuron,of Nerve Plexus and disorders of the Sensory Nerve our findings are,False
+HSCT,hematopoietic stem cell transplant,HSCT stands for Hematopoietic Stem Cell Transplantation. In,False
+MA,methylamine,MA stands for *methoxamine* in this context. Methoxamine is,False
+ST,septal thickness,ST segment,False
+NTx,telopeptides,"NTx refers to N-telopeptide, a biomarker used to measure bone",False
+ACL,adenocarcinoma of the lung,Anterior Cruciate Ligament,False
+GC,glucocorticosteroids,GC refers to Glucocorticoids. The sentence means that the safety of,False
+MNA,mini nutritional assessment,MNA stands for Mini-Nutritional Assessment. It is a tool used to,False
+PB,pulmonary blastoma,PB stands for Pleomorphic B-cell tumor. It is a rare type of lymph,False
+UI,urinary iodine,"The context suggests that ""UI"" stands for ""concentration."" Therefore, the",False
+DI,days of incubation,Direct Injection,False
+PNS,primary nephrotic syndrome,Peripheral Nerve System,False
+PWS,paternal,Positive findings were observed in the cells affected by Prader-Willi Syndrome (,False
+IVP,intravenous pyelography,"IVP stands for Intravenous Pyelogram. In the given context, """,False
+IS,immunosuppressed,"IS refers to immunodeficient mice. In this context, ""IS"" stands",False
+AF,anchoring fibrils,Atrial Fibrillation,False
+AWD,alive with disease,"AWD stands for ""Alive With Disease."" In the given context, it means",False
+OC,organ culture,"OC stands for ""ovary"" in this context. The sentence suggests that antibodies",False
+Emax,contractility index,The Emax peak arterial pressure endsystolic volume ratio refers to the maximum effect,False
+PI,pancreatic insufficiency,Principal Investigator,False
+BPb,blood lead levels,BPb refers to Blood Lead Levels (micrograms per deciliter) in,False
+HRG,heregulin,"Human Growth Factor (HRG) The context indicates that ""HRG"" stands",False
+SCT,spiral ct,SCT = Spiral Computerized Tomography,False
+NAs,nursing assistants,"NAs in this context refer to ""Neurotransmitters"". The full sentence",False
+MWM,morris water maze,The abbreviation MWM stands for Morris Water Maze. It is a behavioral task used,False
+EDV,endotheliumdependent vasodilation,Endothelium-dependent vasodilation,True
+5-ASA,aminosalicylate,5-ASA stands for 5-Aminosalicylic Acid. It,False
+MA,metastatic adenocarcinoma,"The context suggests that ""MA"" likely stands for ""Multiple Adenomas.""",False
+CaP,calponin,"CaP stands for calcium phosphate. In the given context, it refers to calcium",False
+3D-CRT,threedimensional conformal radiotherapy,3D-CRT stands for Three-Dimensional Conformal Radiation Therapy.,False
+ST,heatstable toxin,"In the intestinal colonization model (CM), the ST (serotype) produced by",False
+PCI,prophylactic cranial irradiation,Percutaneous Coronary Intervention,False
+GPS,global positioning system,Global Positioning System,True
+CG,ciliary ganglion,Ganglion Cell Layer,False
+CWA,chemical warfare agents,"CWA stands for Chemical Warfare Agent. In this context, it refers to substances",False
+IL,intraluminal,"IL stands for Interstitial, and in this context, it likely refers to inter",False
+TG,thyroid gland,a rare disease because the triglycerides are remarkably resistant to infection,False
+t-PA,tissuetype plasminogen,t-PA stands for Tissue Plasminogen Activator. It is,False
+IS,ischemic stroke,"Ischemic Stroke (IS) The abbreviation ""IS"" in the given context",False
+NK,natural killing,"NK refers to Natural Killer cells, which have IFN-related and IFN-non",False
+EDR,endotheliumdependent relaxation,"EDR stands for ""Endplate Depolarization Response."" This response is observed",False
+SC,seroconversion,Serum Concentration,False
+p.o.,oral gavage,by mouth,False
+FLIM,fluorescence lifetime imaging,Fluorescence Lifetime Imaging Microscopy (FLIM) is a technique used to,False
+RI,regular insulin,"and LA insulin are different in their respective rates of insulin absorption, with LA insulin",False
+DP,double product,Diastolic Pressure,False
+APB,abductor pollicis brevis,Abductor Pollicis Brevis,True
+CC,cholangiocarcinomas,Cholangiocarcinoma,False
+TB,tumorbearing,Tuberculosis,False
+SW,stroke work,"SW in this context stands for ""work."" The full sentence would be: """,False
+DD,developmental dyslexia,Common types of Dysarthria (DD) include slurred speech due to muscle,False
+ERG,etheragogorelated gene,ERG refers to human HERG (Human Ether-α-Go-go Related,False
+LOD,logarithm of odds,"LOD stands for ""Logarithm of Odds"" in the context of statistical analysis",False
+AT,assistive technology,switches are a form of Assistive Technology (AT) which includes any device that,False
+PS,symptoms,presenting symptoms,False
+RPB1,largest subunit,RPB1 stands for RNA Polymerase IIA and IIB. In the,False
+GER,granular endoplasmic reticulum,Gastric Ectopic Residuals,False
+IVM,intravital microscopy,"In Vitro Maturation The context provided indicates that the abbreviation ""IVM""",False
+DH,dermatitis herpetiformis,Dermatohistologic,False
+IVDA,intravenous drug abuse,Intravenous Drug Abuse,True
+HT,headtotail,The cyHV (Cytomegalovirus Human Herpesvirus),False
+OPC,oropharyngeal candidiasis,The predominant infecting organism in Oral Candidiasis (OPC) yeasts,False
+SAM,activity monitor,"SAM stands for ""Single Arm Maneuvers"" in this context, referring to",False
+RSPs,restriction site polymorphisms,Restriction Fragment Length Polymorphisms,False
+DBMC,bone marrow cell,"DBMC stands for ""Doubly Negative Bone Marrow Cells."" This refers",False
+NTA,nitrilotriacetate,"NTA stands for ""Nitrilotriacetic Acid"". In this context",False
+CD,cumulative dose,"CD stands for ""Concentration Distribution"" in this context. The sentence can be",False
+UL,upper limb,Upper Limb,True
+SRF,repetitive firing,"SRF refers to Smooth Muscle Myosin Heavy Chain, which is involved in",False
+TE,toxoplasmic encephalitis,"Toxoplasmosis, specifically Tachyzoite (TE)",False
+CE,cycle ergometer,"CE refers to ""characteristic echo"" in the context of ultrasound imaging, specifically",False
+HT,hormone therapy,"HT in this context stands for ""Hormone Therapy."" The sentence suggests that",False
+ADF,actin depolymerizing factor,Actin Disassembling Factor,False
+IT,information transfer,"IT stands for ""interoperability of the technology"" in the given context.",False
+LF,low flow,"Low Frequency (range 1-300 Hz) The abbreviation ""LF",False
+PC,proprotein convertase,suggest use of ezetimibe and proprotein convertase subtilisin/k,False
+TI,threshold intensity,"The context suggests that ""TI"" stands for ""transmission index,"" which is",False
+Bb,borrelia burgdorferi,"The abbreviation ""Bb"" in this context refers to a specific type of DNA",False
+SS,supraspinatus,"The abbreviation ""SS"" in this context refers to ""supraspinatus,""",False
+QA,quaternary ammonium,"Quality Assurance (QA) The given context does not provide a specific meaning for """,False
+IFG,impaired fasting glucose,Impaired Fasting Glucose,True
+HPD,high protein diet,High-Poverty Diet (HPD) is a dietary approach that emphasizes high,False
+TP,total p,Total Phosphorus,False
+TKs,tachykinins,TKs stands for Tyrosine Kinases. The sentence is discussing the assessment,False
+AI,adequate intake,"For a healthy status, the absorption index (AI) of microelements is vital",False
+Ox,oxandrolone,distal thigh subcutaneous fat with Oxidative enzymes were different than with,False
+RFs,rheumatoid factors,Age-related functional declines (RFs) were not detectable in any of the,False
+NAP,neutrophil alkaline phosphatase,"NAP stands for Neurological Assessment Profile. In this context, the sentence suggests",False
+CREB,response elementbinding,cAMP (cyclic adenosine monophosphate) regulated element binding protein,False
+PG,pyogenic granuloma,"PG refers to a nonneoplastic (not cancerous) lesion, which",False
+DD,dysthymic disorder,Course and Outcome of Congenital Diaphragmatic Hernia,False
+THI,traumatic head injury,"Transient Hypoxia-Ischemia (THI) The abbreviation """,False
+NF,normal fibroblasts,Normal Fibroblasts,True
+PAS,peripheral anterior synechiae,"PAS refers to Pigmentary Aqueductal Stenosis, a condition that",False
+LCM,lymphocytic choriomeningitis,LCM stands for Lymphocytic Choriomeningitis Virus. In,False
+TM,thrombotic microangiopathy,"TM tma (tenosynovial giant cell tumor, type 1",False
+RS,repeated sequences,Regions of Interest,False
+IDD,insulindependent diabetes,In the therapy of human Intervertebral Disc Degeneration (IDD) The,False
+MO,medulla oblongata,"In the given context, the abbreviation ""MO"" likely stands for ""medial",False
+RAM,random access memory,"Our devices possess excellent resistance to Random Access Memory (RAM) radiation, further enhanced",False
+CS,cold storage,"Conventional Surgical (procedures or techniques) The abbreviation ""CS"" in this",False
+PCs,plasma cells,Peripheral Blood Cells,False
+LPA,left pulmonary artery,Lumen Plus Aneurysm,False
+IE,infective endocarditis,The patient was diagnosed with Infective Endocarditis (IE) and treated with,False
+ISC,indian subcontinent,Islet Cell Sarcoma,False
+Rb,robertsonian,"Rb refers to ""robin"" in this context, which is a genetic",False
+TTP,time to progression,Time to Progression (TTP) is a measure of how long a patient,False
+PRs,proteases,The role of various protein receptors (PRs) in mineralized tissues in health,False
+LD,leishmania donovani,ka is generally caused by liver damage (LD) organic pentavalent antimonials,False
+LF,low fat,"compared to rats fed the low fat control diet, the weight change further",False
+CDI,color doppler imaging,The context refers to the use of Contrast-Enhanced Doppler Imaging (CD,False
+SU,surface glycoprotein,CD receptor is a cell surface unit which mediates many physiological and,False
+NIC,nicorandil,the short ICM insults adenosine Nucleoside Triphosphate (,False
+CA,cerebral atrophy,"CA in this context stands for ""cerebral atrophy."" The sentence suggests",False
+AP,apatite,"AP stands for apatite, a type of calcium phosphate mineral that forms on",False
+MSR,monosynaptic reflex,of the cisdioxolane-induced inhibition of methionine sulfoxide,False
+FPA,family planning association,"The abbreviation ""FPA"" in this context likely stands for ""Family Planning Association",False
+i.v.,intravenous administration,intravenous,False
+SO,styrene oxide,of the rat enzyme using sucrose as substrate like the purified,False
+NSF,nethylmaleimidesensitive factor,"A cellular target for NSF attachment protein receptor To resolve the biomedical abbreviation ""NSF",False
+SL,sodium lactate,"SL refers to ""saturated lipid"" in the given context. The sentence suggests",False
+IP,ipriflavone,The cultured cells treated with IntraPeritoneal (IP) route were positively,False
+FMN,flavin mononucleotide,"FMN refers to Flavin Mononucleotide, which is a coenzyme",False
+EB,electron beam,Endothelial Bridge,False
+PCU,unawareness,"PCU stands for ""Patient-Controlled Analgesia."" In the given context",False
+CHD,congenital heart diseases,Congenital Heart Disease,False
+RM,repetition maximum,RM refers to Repetition Maximum in the context of assessing peak elbow flexor,False
+CTC,chlortetracycline,Cationic Transporter Complex,False
+RP,retained placenta,Retinitis Pigmentosa (RP) causing a delayed Prolonged,False
+CpG,dinucleotide,CpG refers to a cytosine-phosphate-guanine sequence found in,False
+RR,relative recovery,"The abbreviation ""RR"" in this context stands for ""relative risk."" The sentence",False
+HPS,hispurkinje system,"HPS likely stands for ""His-Purkinje System"" in this context",False
+TIC,ticarcillin,"TIC stands for ""Ticarcillin"" in this context. Ticarc",False
+GS,grip strength,"The abbreviation ""GS"" in this context likely stands for ""Goniometry Score",False
+Pr,prealbumin,Protein,False
+IOL,intraocular lenses,Intraocular lens,False
+ADM,acellular dermal matrix,An Adjuvant Drug Mix (ADM) is applied to the patient's primary,False
+TCD,transcranial doppler,Transcranial Doppler (TCD) is a non-invasive diagnostic tool,False
+LNCaP,androgensensitive,LNCaP stands for Laboratory-Named Castration-Resistant Prostate,False
+LM,leptomeningeal metastases,"LM stands for ""lesion metastasis"" in this context. The sentence is",False
+MR,median raphe,Magnetic Resonance,False
+HK,heatkilled,The sera were adsorbed with Histoplasma blastospores to remove,False
+MPD,multiple personality disorder,The observation revealed the presence of Male-to-Female (transsexualism) and,False
+Kw,weighted kappa,"By a goniometer, the quadratic Kw statistics was very good for",False
+CP,cholestasis of pregnancy,"CP in this context stands for ""Cerebral Palsy."" The sentence is",False
+TOS,toxic oil syndrome,To those seen in the Thoracic Outlet Syndrome in addition the heated anilides,False
+FPLC,fast protein liquid chromatography,FPLC stands for Fast Protein Liquid Chromatography. In the given context,False
+in,inulin,of the functional drink containing in menthol and pyridoxine is associated,False
+PJ,pancreaticojejunostomy,Pancreatic duct,False
+CPP,perfusion pressures,Cerebral Perfusion Pressure,False
+CMRO2,cerebral metabolic rate,CMRO2 stands for cerebral metabolic rate of oxygen. The context is discussing the,False
+RANKL,receptor activator of nfkappab ligand,RANKL (Receptor Activator of Nuclear Factor κB Ligand),False
+EVAR,endovascular aneurysm repair,Endovascular Aneurysm Repair,True
+5-ASA,aminosalicylate,5-ASA stands for 5-Aminosalicylic Acid. It,False
+mu,murine,The distribution of tam in microsomes (mu) and human pulmonary tissue (,False
+APD,automated peritoneal dialysis,"APD stands for ""Amino Acid Peritoneal Dialysis"" in the",False
+HTLV-III,human tlymphotropic virus,"Human T-cell lymphotropic virus type III, also known as Human Immunodeficiency",False
+NT,normotension,Needed in order to obtain Norepinephrine for this reason please notify a,False
+RCP,radiochemical purity,Retention Compound Peak,False
+CD,color doppler,CD flow imaging cdfi is an ultrasound technique that visualizes blood flow in,False
+MSI,magnetic source imaging,Microsatellite Instability age-related changes in spatiotemporal brain dynamics,False
+MPA,main pulmonary artery,"MPA stands for Mean Power Absorption. In this context, it is referring",False
+DAP,diaminopropane,Dopamine Apparent Homologs,False
+NAT,nucleic acid testing,NAT is the major method used for nucleic acid testing in clinical diagnostics. NAT,False
+UAE,urinary albumin excretion,Urothelial Abnormality Evidence,False
+WBS,whole blood serum,Whole Body Surface,False
+VAs,volatile anesthetics,Venae Azygos,False
+IFA,immunofluorescence analysis,Immunofluorescence Assay,False
+SSA,subsaharan africa,SSA refers to Sub-Saharan Africa. The context indicates that the abbreviation is used in,False
+EBRT,external beam radiation therapy,External Beam Radiation Therapy,True
+STC,serum total cholesterol,Standard Error of the Mean,False
+PG,serum pepsinogen,"The context refers to the use of the ""PG"" in the context of a",False
+AO,acridine orange,Alizarin Orange,False
+SAR,seasonal allergic rhinitis,Subcutaneous Absorption Rate,False
+CIV,continuous intravenous,"CIV stands for ""childhood"" in this context. The full phrase is",False
+CW,coconut water,The dark and supplemented with Carbon Water (CW) the results indicate that c,False
+MH,muellerhinton,Those of other bacteria on Mueller-Hinton (MH) agar,False
+CA,catheter ablation,"CA in this context stands for ""radiofrequency ablation of intravascular throm",False
+dP/dt,rate of left ventricular pressure rise,"The abbreviation ""dP/dt"" in the context of ECG (Elect",False
+SSP,inhibitor staurosporine,"The unaffected potent protein kinase, known as SSP (Specific Sensitization Protein),",False
+SG,subtotal gastrectomy,Subcutaneous Graft,False
+Dmax,maximum dose,The minimum lethal dose (MLD) was compared to the dose at which maximum,False
+PBDEs,polybrominated diphenyl ethers,"PBDEs refer to Polybrominated Diphenyl Ether compounds, which",False
+DMP,dimethyl phthalate,"DMP stands for diethyl phthalate, a type of plasticizer used",False
+SM,memory,that the duration of this structural motif (SM) span is considerably shorter in,False
+RCTs,randomized controlled clinical trials,RCTs (Randomized Controlled Trials) from the gold standard of RCT,False
+GBS,group b streptococcus,"GBS stands for Group B Streptococcus, which is a type of",False
+IVM,vitro maturation,In Vitro Maturation,False
+IVP,intravesical pressure,"IVP stands for Intravenous Pyelogram. In the given context, it",False
+WL,white light,Whole Body Luminescence,False
+MVD,multivessel disease,Microvascular Density,False
+BP,biphenyl,"The mutagenicity of AN (anthranilic acid) derivatives, BP",False
+MMT,mixed mullerian tumors,"The context suggests that ""MMT"" refers to ""means fmol mg protein",False
+RCV,red cell volume,RCV stands for Retrospective Correction Volume. The sentence suggests that a Ret,False
+BL,bronchial lavage,Biopsy (BL) specimens,False
+rha,lrhamnose,"The abbreviation ""rha"" in this context stands for ""ribose,"" which",False
+EM,esophageal manometry,Endoscopy is important to perform in patients with non obstructive dysphag,False
+PVS,venous sampling,PVS stands for Prolonged Ventricular Standstill. In the given,False
+SM,syringomyelia,"SM in this context stands for ""sleep apnea."" The full sentence would be",False
+LM,longitudinal muscle,"LM refers to the length of the muscle. In this context, it is describing",False
+HSG,hysterosalpingography,HSG stands for Hysterosalpingography. Hysterosalping,False
+EIT,electrical impedance tomography,"EIT refers to electrical impedance tomography, a non-invasive imaging technique that",False
+PFS,progressionfree,Progression-Free Survival,False
+ST,shortterm,"ST segment The abbreviation ""ST"" in this context refers to ""ST segment,""",False
+MON,moniliformin,The feed produced micrograms of monensin per gram on cracked corn.,False
+AS,angiosarcoma,Including the clinical variants of Ankylosing Spondylitis of face and scalp,False
+AS,active,Others are generally less aggressive **Angiogenesis** or **Stromal Invasion,False
+TD,travelers diarrhea,"TD refers to Toxic Delirium. In the given context, the sentence suggests",False
+SW,forced swimming,In immobility duration in the Swim Test (SW) but failed to affect,False
+PASAT,paced auditory serial addition test,PASAT stands for Symbol Digit Modalities Test. It is a neuropsychological,False
+FS,former smokers,were compared to never smokers Former Smokers (FS) and experimental or non-d,False
+XN,night blindness,"XN stands for ""neutrophil."" The context refers to Schub",False
+IHS,international headache society,International Headache Society,True
+HIV+,hivinfected,HIV+ refers to individuals who are infected with the Human Immunodeficiency Virus.,False
+VEE,venezuelan equine encephalitis,VEE stands for eastern equine encephalitis. The abbreviation is used,False
+SB,southern blot,"SB in this context refers to ""SBP"" which stands for ""Self-",False
+FPs,fluorescent proteins,Fluorescent Proteins,True
+CR,cajalretzius,"CR refers to calbindin, a protein that is expressed in certain brain layers",False
+PVDF,polyvinylidene fluoride,Polyvinylidene Fluoride,True
+SD,selfdirectedness,"SD likely stands for ""standard deviation"" in this context, as it is often",False
+ND,nocodazole,Nebd (Nebulized Drug Delivery) and the microtubule,False
+or,odorant receptor,"in mice approximately 20,000 to 25,0",False
+LOAD,lateonset ad,"LOAD stands for Late-Onset Alzheimer's Disease. In this context, the sentence",False
+TAT,thrombinantithrombin,TAT refers to Transactivating transcription factor alpha (TNÎ±) in,False
+AAD,acute aortic dissection,"Acute Aortic Dissection (AAD) The abbreviation ""AAD"" in the",False
+AD,autosomal dominant,"With Adams-Oliver syndrome, there is an AD malformation syndrome that mim",False
+LOS,lipooligosaccharide,Lipopolysaccharide O-antigen,False
+AE,allylestrenol,Adverse Event,False
+IUP,intrauterine pregnancy,Intrauterine Pregnancy (IUP) of amenorrhea later a surviving,False
+VES,ventricular extrasystoles,"VES in this context refers to ""ventricular premature contractions,"" which are",False
+MIBI,tcm sestamibi,MIBI stands for thallium-201 or technetium,False
+OCR,ocular counterrolling,Oxygen Consumption Rate,False
+AGT,average generation time,"Between the groups studied, the Angiotensin Converting Enzyme (",False
+IMF,intermaxillary fixation,IMF stands for Intermittent Functional Muscle Mobilization. In the given context,False
+ACD,anterior cervical discectomy,"ACD stands for ""acupuncture corpuscular density."" The sentence is referring to",False
+SW,forced swimming,"The abbreviation ""SW"" in this context refers to the ""Swimming Wheel""",False
+PA,abscess,Periappendiceal Abscess,False
+PT,physiotherapy,Physical Therapy,False
+S2,second heart sound,"The abbreviation ""S2"" in this context refers to a component or structure that",False
+SSF,soluble suppressor factor,SSF refers to seaweed extract. The context suggests that seakem carr,False
+AV3V,anteroventral third ventricular,AV3V refers to the anterior ventral third ventricular region in the brain,False
+CU,cuprophan,"The abbreviation ""CU"" in this context stands for ""cubic units,"" which",False
+PGA,polyglycolic acid,Percutaneous Coronary Intervention (PCI) Graft Arterialization,False
+SA,sulfanilamide,"SA stands for sulfapyridine. In the given context, e coli in",False
+GFA,glial fibrillary acidic,Glial Fibrillary Acidic Protein (GFAP) Antibody,False
+PV,pravastatin,The sample has more plasma than that of peripheral blood (PV).,False
+HIV-,hivnegative,values similar to those in HIV-uninfected patients vs respectively p,False
+IAN,inferior alveolar nerve,"The abbreviation ""IAN"" in this context stands for ""Inferior Alve",False
+BMC,bone mass,vitamin k micrograms menakinon on BMC the first year after lung,False
+PB,prussian blue,"PB stands for ""pigment blue."" In this context, it refers to a",False
+USI,urinary stress incontinence,Unicompartmental Knee Arthroplasty,False
+ID,inhibitor of differentiation,the helix-loop-helix protein identification and DNA binding identification is,False
+BR,benzamide riboside,"The abbreviation ""BR"" in this context refers to ""branched"" or",False
+CD,color doppler,"In the context provided, the abbreviation ""CD"" likely stands for ""Color Dop",False
+SEF,supplementary eye fields,"Supplementary Motor Area (SMA) The abbreviation ""SEF"" in the given",False
+OU,ornsteinuhlenbeck,"The abbreviation ""OU"" in this context stands for ""Ornstein-Uhlen",False
+mACh,muscarinic acetylcholine,"The context refers to muscarinic acetylcholine receptors. Therefore, the",False
+NFL,nerve fiber layer,"Neurofibromatosis Lesion The abbreviation ""NFL"" in this context refers",False
+AAR,rejection,The study aimed to determine the Acceptance-Related Aversion Thresholds (A,False
+IEM,immunoelectron microscopic,IEM stands for Immunoelectron microscopy. The sentence indicates that the researchers performed,False
+HPV,hypoxic pulmonary vasoconstriction,concluded that diltiazem obviously attenuated human papillomavirus (HP,False
+HP,haematoporphyrin,"HP in this context refers to ""hexanoic acid propionate,"" which is",False
+MHV-A59,mouse hepatitis virus,MHV-A59 stands for Murine Hepatitis Virus strain A59,False
+SA,sarcoidosis,"The abbreviation ""SA"" in this context likely refers to ""Systemic Arthritis",False
+CCF,crosscorrelation function,CCF stands for Consensus Clustering Framework. The sentence suggests that a Cons,False
+IVP,vitro embryo production,Intrauterine Growth Velocity (IVG) and Intrauterine Volume,False
+tPA,tissue type,tPA stands for tissue Plasminogen Activator. In the given context,False
+QA,electron acceptor,of nitrate as the terminal quinone acceptor a thioredoxin,False
+NCC,cytotoxic cell,"NCC stands for Necroptosis Cell Count. In the given context,",False
+CAS,coronary artery spasm,Cerebellar Ataxia Syndrome,False
+HT,hormonal therapy,High Throughput,False
+AM,amniotic membrane,a trial of living Amniotic Mesenchymal Stem Cells (AMSC,False
+BF,blister fluid,Blood Flow,False
+MLR,multiple logistic regression,MLR stands for Multivariate Logistic Regression. The sentence suggests that a statistical analysis,False
+MA,mitotic apparatus,The third cleavage plane and major axis (MA) orientation we discuss how mechanisms,False
+lev,levamisole,"lev - leucovorin The given context suggests that ""decaris",False
+PT,patellar tendon,Physical Therapy,False
+EC50,relaxation,The EC50 value indicates the concentration of chloride ions at which half of the,False
+PET,polyethyleneterephthalate,"PET refers to Polyethylene terephthalate, a type of plastic used",False
+CA,highly polymorphic,"CA in this context stands for ""cystic fibrosis transmembrane conduct",False
+SOM,soil organic matter,interact with piacceptor sites in serotonin (SOM) including aromatic rings with,False
+Ta,air temperatures,"Temperature at which a biological process occurs or is measured. In this context, Ta",False
+TIMPs,tissue inhibitors of metalloproteinase,The context refers to tissue inhibitors of metalloproteinase (TIMPs). In,False
+PCA,protocatechuic acid,PCA stands for **Phenylalanine-caffeic acid conjugate**,False
+UB,urinary bladder,"UB stands for ""uterine blastoma"". The sentence can be expanded to:",False
+PB,protein breakdown,to a decrease in muscle protein balance (PB) as protein synthesis was unchanged,False
+Hc,histoplasma capsulatum,"The context refers to the effect of ""Hc"" on yeast cells compared to",False
+Pb,plasmodium berghei,Lead (Pb) based on the differential expression,False
+SX,sympathectomized,"SX stands for ""surgical"" in this context, referring to rats that have",False
+BA,benzoic acid,Bile Acid,False
+RC,respiratory chain,Respiratory Chain,True
+EB,endometrial biopsy,Endometrial Biopsy,True
+MDA,methylenedianiline,MDA (Myeloperoxidase-Derived Diamine Products,False
+SD,stable disease,Stable Disease,True
+TDR,transmural dispersion of repolarization,TDR stands for Transient Dye Redistribution. The sentence suggests that there is,False
+AD,alzheimers disease patients,Alzheimer's Disease,False
+ION,ischemic optic neuropathy,Iontophoresis,False
+TP,thymopoietin,TP refers to tyrosine protein in the context of radioimmunossay,False
+ED,deprivation,Endurance Development,False
+PPV,porcine parvovirus,"PPV stands for porcine pneumonia virus. However, in the context of",False
+gpt,guanine phosphoribosyltransferase,"The abbreviation ""gpt"" refers to the coding region of the hypoxanth",False
+CR,complete regression,CR = Cancer Remission,False
+DD,density dependence,Distribution Delay,False
+Dol-P,dolichyl phosphate,"Dol-P refers to Dolichyl Phosphate, which is involved in the formation",False
+SE,stress echocardiography,"SE stands for ""Sinus Ectopicus"" in this context. It",False
+ECoG,electrocortical,"Electroencephalographic activity recorded directly from the surface of the brain, typically",False
+NT,nuchal translucency,"NT refers to Nuchal Translucency, which is a measurement used",False
+ML,myeloid leukemia,In acute myeloid leukemia (AML) aml receptor internal molecular target kinase,False
+EV,esophageal varices,"EV in this context stands for ""caput medusae,"" which refers to",False
+po,polyolefin,treatment on continuous carbon fiber reinforced polymer composite (CFCR-P) To resolve,False
+CXR,chest roentgenogram,"Chest X-ray (CXR) The abbreviation ""CXR"" in the given",False
+SI,sacroiliitis,Sacroiliac,False
+Gm,membrane conductance,"Gm refers to the membrane conductance of the leak potassium channel, which increases",False
+Lp,lipoprotein particles,Lp refers to Lipoprotein. The context suggests that there is a block,False
+ET,estrogen therapy,Electrical Stimulation,False
+MG,methylguanidine,The abbreviation MG in this context stands for \(\gamma\)-guanid,False
+GS,glomerular sclerosis,Glomerulonephritis of diverse etiologies is characterized,False
+Tx,kidney transplants,Treatment,False
+Rubisco,ribulose bisphosphate carboxylase,"Ribulose-1,5-bisphosphate carboxylase/o",False
+MH,malignant histiocytosis,"MH refers to Histiocytosis X, a rare group of disorders characterized",False
+PVA,polyvinylalcohol,Polyvinyl Alcohol,False
+rb,rabbit,"The abbreviation ""rb"" in this context likely stands for ""receptor binding,""",False
+CMRO2,cerebral metabolic rate,CMRO2 stands for Cerebral Metabolic Rate of Oxygen Utilization.,False
+T/N,normal tissue,"The abbreviation ""T/N"" in this context refers to ""Tumor/Non",False
+DOPE,dioleoylphosphatidylethanolamine,"DOPE stands for DOP-Ester, which is a type of lipid used",False
+RT,relaxation training,"The context refers to ""RT"" as ""Radiation Therapy."" So, the",False
+MR,medial rectus,"MRI (Magnetic Resonance Imaging) The abbreviation ""MR"" in the",False
+AC,anterior chamber,Antigen into the anterior chamber (AC) ac IC injection of a,False
+dGA,days gestation,"dGA stands for ""days gestational age"" in the given context. The",False
+TOC,tocopherol,The Total Organic Carbon (TOC) is consumed by oxidation as,False
+CT,counseling and testing,"The biomedical abbreviation ""CT"" in the given context likely stands for ""Cases of",False
+MI,first meiotic division,"The abbreviation ""MI"" in this context refers to ""meiosis I,"" which",False
+Pa,pregnancyassociated,"Pa refers to partial pressure of arterial blood. In this context, ""Pa""",False
+FS,fibrous sheath,A polyclonal antibody to the Fasciola hepatica surface proteins showed strong cross,False
+HCs,healthy controls,"HCs refers to ""healthy controls"" in the context of comparing the expression of",False
+Vmax,maximal rate,"The term ""Vmax"" in this context refers to the maximum rate of transport",False
+V2,antidiuretic,On the action of vasopressin 2 receptor has been studied in,False
+pQCT,peripheral quantitative computed tomography,pQCT = peripheral Quantitative Computed Tomography,False
+WT,wavelet transform,"WT in this context stands for ""Wavelet Transform."" The electrocardiogram",False
+ES,emotional stress,"ES stands for ""ethical standards"" in the given context. The sentence suggests that",False
+Hly,haemolysin,Hly refers to a gene associated with the El Tor biotype of Vibrio,False
+LD,patients with limited disease,Lymphocytic Leukemia,False
+DEXA,dualenergy xray absorptiometry,"DEXA stands for Dual-Energy X-ray Absorptiometry,",False
+RP,relative potency,The Retinopathy of Prematurity (RP) of substance p substance k refers,False
+IST,insulin stress test,Insulin-Stimulated Test (IST) The abbreviation IST in the given context,False
+RVD,renovascular disease,"Renal Vascular Disease (RVD) The abbreviation ""RVD"" in",False
+DMFT,caries prevalence,"DMFT stands for Decayed, Missing, and Filled Teeth. It is",False
+HLP,hyperlipoproteinemias,High Low Pressure,False
+phox,phagocyte nadph oxidase,species ros produced by the phox nox are required for microbial,False
+PTP,protein tyrosine phosphorylation,Protein Tyrosine Phosphatase,False
+IPP,isopentenyl diphosphate,Isopentenyl diphosphate,True
+ID,identifier,ProteomExChange identifier,False
+AT,achilles tendon,Anterior Tibialis,False
+RVD,renovascular disease,Right Ventricular Dysfunction,False
+PFB,pentafluorobenzyl,PFB stands for pentafluorobenzyl. The text is discussing,False
+FT,fat thickness,Fetal Trachea,False
+PC12,rat pheochromocytoma,PC12 refers to a clonal cell line derived from the adrenal phe,False
+CN,cerebellar nuclei,unable to invade the deep cranial nerve but numerous aberrant recurrent collaterals,False
+MZ,marginal zone,"MZ refers to Marginal Zone Lymphoma, a type of non-H",False
+CML,carboxymethyllysine,"CML refers to ""chronic myeloid leukemia"" in this context.",False
+HT,hyperthyroidism,Hypertension,False
+pCR,complete remission,"pCR stands for pathological complete response. In the given context, it refers to",False
+CM,membranes,Cytochrome m (CM) is a component of the electron transport chain in,False
+HMG,high mobility group proteins,"HMG refers to ""hydroxy-methyl-glutaryl"" which serves as",False
+MM,mirror movements,"MM refers to myometrial contractions, which are involuntary contractions of the",False
+CE,catechol estrogens,"CE refers to the corpus luteum. In the context provided, ""CE",False
+NT,normotensive subjects,"NT refers to ""normal tissue"" in this context. The sentence suggests that there",False
+HAM,human alveolar macrophages,HAM refers to the Hypothalamic Area Medial. In the given,False
+IAP,ciodoantipyrine,Intra-Arterial Pressure,False
+EC,european commission,European Commission,True
+CG,cardiac glycosides,The main industrial source of Cholesterol (CG) steroidal metabolites derived from,False
+FFM,fivefactor model,Five Factor Model of personality,False
+RDD,rosaidorfman disease,Revision of the Diagnosis to RDD (Revised Diagnostic Decision) a diagnosis further confirmed,False
+EC,enterochromaffin,"EC stands for Enterochromaffin, which are cells in the gastrointestinal tract",False
+sg,staggerer,"The abbreviation ""sg"" in this context refers to ""mutants"" or specifically",False
+MC,meningeal carcinomatosis,Multiple Cerebrovascular Disease,False
+MFP,myofascial pain,"The abbreviation ""MFP"" in this context refers to ""Myofascial",False
+CIT,citalopram,"CIT stands for Citrate. In this context, it is likely referring to potassium",False
+ENA-78,neutrophilactivating peptide,ENA-78 is a member of the interleukin-8 (,False
+DHA,dehydroascorbate,DHA reductase,False
+MMT,mixed mullerian tumors,Malignant Mixed Mullerian Tumors (MMT) are composed,False
+RCA,retrochiasmatic area,"RCA stands for Right Coronary Artery. In the given context, it refers",False
+FP,follicular phase,"The context suggests that ""FP"" likely refers to a ""functional response"" or",False
+LET,linear energy transfer,Linear Energy Transfer (LET) is a measure used in radiation biology to describe the,False
+HOS,human osteogenic sarcoma,"HOS stands for Human Ovarian Surface Tumor. In this context,",False
+SG,stellate ganglion,SG - subgaleal,False
+PC,pancreatic carcinoma,Palliative Care,False
+LAM,pulmonary lymphangiomyomatosis,"LAM stands for Lymphangioleiomyomatosis, a rare lung",False
+CF,crevicular fluid,"CF stands for ""concentration factor"" in this context. The sentence refers to",False
+AK,acanthamoeba keratitis,Allergies to Keratometry,False
+NM,nuclear matrix,"The abbreviation ""NM"" in this context likely stands for ""nanometer,"" which",False
+IO,intraosseous,"Intraorbital (pressure) The abbreviation ""IO"" in the given context",False
+DSE,dobutamine stress echocardiography,DSE refers to Dobutamine Stress Echocardiography. In the,False
+SDA,stepwise discriminant analysis,Incidence of stroke according to the surface lead derivation of the electrocardiogram,False
+GalNAc,nacetylgalactosamine,"GalNAc refers to N-acetylgalactosamine, which is",False
+QM,quality management,cqi loosely synonymous with total quality management (TQM) TQM was designed,False
+IVT,ventricle,The hypothalamus from the third IntraVenous Thrombosis (,False
+CCR,chemokine receptors,CCR stands for Chemokine (C-C motif) Receptor. In,False
+or,open repair,for aortic aneurysms indications for open repair have become more specific and,False
+NTR,neurotensin receptor,NTR (Neurotransmitter Release) is a process in which neurotransmitters,False
+IEF,isoelectrofocusing,Isoelectric Focusing,False
+PZA,pyrazinamide,"PZA stands for Pyrazinamide, a first-line anti-tuberculosis",False
+AF,abdominal fat,The small intestine hours and **atrial fibrillation** stomach and C1 intestine,False
+pCR,complete remission,Pathological Complete Response,False
+VAS,visual analogue,Visual Analog Scale,False
+JA,jasmonic acid,Jasmonic Acid,True
+DN,dibucaine number,The blood for cholinesterase activity determination and fluoride number was carried out.,False
+ID,inhibitor of differentiation,In the presence of retinal pigment epithelium-derived factor (RPE6,False
+DD,diverticular disease,districts histological examination revealed diffuse **dysplasia** complicated by perforation,False
+IPA,isopropyl alcohol,to methyl ethyl ketone or Isopropyl alcohol at low concentration is,False
+DMG,dimethylglycine,"DMG refers to betaine (N,N-dimethylglycine),",False
+HG,hyperglycemia,HG refers to Hypoxia-Inducible Factor. In the context provided,False
+MF,membrane filtration,Microfiltration,False
+SS,supraspinatus,Symphysis Pubis,False
+PDBu,phorbol ester,"Following UV-A irradiation, the addition of PDBu, which is a",False
+EUS,endoscopic ultrasonography,Endoscopic Ultrasound,False
+HAE,hereditary angioedema,"HAE stands for Hereditary Angioedema. In this context, it",False
+IF,immunofixation,Immunofluorescence,False
+AMH,antimullerian hormone,Anti-Müllerian Hormone,False
+TBAR,thiobarbituric acid reactive substances,"TBAR stands for Thiobarbituric Acid Reactive Substances, which are",False
+SPs,stress proteins,"To intestinal inflammation or to T cells, although the typical v delta",False
+MFS,mossy fiber sprouting,Myofibrillar Fragmentation Syndrome,False
+Hg0,mercury vapor,In workers exposed to metallic mercury (Hg0) in a chlorine alkali,False
+ETV,endoscopic third ventriculostomy,Endoscopic Transventricular,False
+IS,ischemic stroke,"In the context provided, the abbreviation ""IS"" likely stands for ""Inflamm",False
+DRSP,drospirenone,Drug Resistance-Related Serine Peptidase (DRSP) is involved,False
+MP,myosin phosphatase,"MP in this context stands for ""fatty acids."" The full sentence would read",False
+PEG,pegylated,"The abbreviation PEG in this context stands for Polyethylene Glycol, which is",False
+HAF,human amniotic fluid,"HAF haf refers to Human Aqueous Humor Fraction, which is",False
+RN,red nucleus,Reticular Nucleus,False
+OD,oocyte donation,"For clinical outcome in our Optometry (OD) program. In this context,",False
+DR,diameter reduction,"In this study, the incidence of diabetic retinopathy (DR) was higher",False
+tPA,alteplase,"tPA stands for tissue plasminogen activator, which is used for",False
+MS,mainstream smoke,hday dayswk for wk to Multiple Sclerosis (MS) at or mg,False
+YAP,yesassociated protein,"YAP stands for Yes-associated protein. In the given context, YAP refers",False
+QTc,corrected qt,QTc intervals,False
+ANT,anthracene,"The abbreviation ANT in this context refers to an anthranilic moiety,",False
+TA,tonic accommodation,"The abbreviation ""TA"" in this context stands for ""dark focus"" or """,False
+P0,protein zero,"By mutations of the myelin protein P0 gene, there demonstrates considerable phenotypical",False
+VES,ventricular extrasystoles,VES refers to ventricular premature complexes. The sentence suggests that there is an,False
+RRP,radical retropubic prostatectomy,RRP refers to Repetitive Element-Associated RNA Polymerase Polypeptide,False
+BS,blood serum,Blood Sugar,False
+MDR,multifactor dimensionality reduction,Multi-Drug Resistance,False
+VEGFR,vascular endothelial growth factor receptor,Vascular Endothelial Growth Factor Receptor,True
+SH,small hydrophobic,Cell surface heparan sulfate proteoglycans (HSPGs),False
+SFE,surface free energy,Surface-Film Equivalent thickness,False
+EB,energy balance,"EB stands for Endocardial Bridge. In the context provided, it refers to",False
+HF,hydrofluoric,Hydrofluoric acid,False
+w/o/w,emulsion,water/oil/water system,False
+V3,third variable domain,V3 refers to a specific region of the envelope (env) gene of HIV,False
+LE,leukocyte elastase,Leukocyte Elastase (LE) is a type of leukocyte that,False
+TSA,thyroidstimulating activity,"TSA refers to ""Tetanus Toxoid Antigen"" in the context",False
+MMM,metastatic malignant melanoma,"MMM refers to Medulloblastoma, a highly malignant form of brain cancer",False
+sigma,surface charge density,appeared which depended on the sigma bulk concentration and confinement in,False
+NIDDM,diabetes mellitus type ii,"NIDDM stands for ""Non-Insulin Dependent Diabetes Mellitus"".",False
+HES,hospital episode statistics,"HES refers to Hospital Episode Statistics, which is a database that contains information on",False
+T1,spinlattice relaxation,T1 refers to the relaxation time constant in nuclear magnetic resonance (NMR),False
+RP,reversephase,samples were chromatographed on a Reverse-Phase (RP) column the minimum quant,False
+5-HTT,serotonin ht transporter,5-HTT stands for Serotonin Transporter. The context refers to a,False
+CCCP,carbonylcyanidemchlorophenylhydrazone,Carbonyl cyanide m-chlorophenylhydrazone (CC,False
+Az,areas,"Az refers to Azheimer's, a type of dementia that affects memory, thinking",False
+IDA,iminodiacetic acid,Iron-Deficiency Anemia,False
+ENA,ace inhibitor enalapril,ENA refers to angiotensin-converting enzyme. The text mentions doses,False
+CTC,computed tomographic colonography,CTC stands for Computer Tomography and Computerized Tomography. CTC is,False
+DRS,diffuse reflectance spectroscopy,UV-Visible Diffuse Reflectance Spectroscopy,False
+VWM,white matter,VWM refers to White Matter Lesions in the context of optic neuritis (,False
+ABP,ambulatory bp,Arterial Blood Pressure,False
+FBS,fetal blood sampling,Fasting Blood Sugar,False
+GLM,general linear models,General Linear Model,False
+AC,anticoagulant,"AC stands for ""Alternating Current"" in this context. The statement is referring",False
+CA,condyloma acuminatum,CA stands for Cervical Cancer. CA is frequently associated with sexually transmitted infections,False
+SpA,spondyloarthritides,"SpA stands for Spondyloarthritis. In the given context,",False
+DHF,dihydrofolate,"DHF stands for ""dihydrofolate reductase"" in this",False
+SCO,subcommissural organ,"The abbreviation SCO in this context stands for ""Specific Clinical Outcome."" It refers to",False
+PMO,postmenopausal osteoporosis,"The abbreviation PMO stands for ""Pulmonary Mycobacterium Infection",False
+SK,small conductance caactivated k,CF the role of the SK (sodium-calcium exchanger) in,False
+RPE,rapid palatal expansion,RPE stands for Retrusion Protrusion Elevation. In the context,False
+IMSS,mexican institute of social security,"IMSS stands for Instituto Mexicano del Seguro Social, which is the",False
+V1,vasopressor,to functionally identify rostral ventral lateral entorhinal cortex (v,False
+PP,pancreatic polypeptide,"TM are chromogranin a, b, PP, human chorionic gon",False
+VT,ventilation tube,"VT stands for Ventricular Tachycardia. In this context, it",False
+EF,eosinophilic fasciitis,Ejection Fraction,False
+ICM,ischemic cardiomyopathy,Intrauterine Cardiac Monitoring,False
+BB,biceps brachii,"The abbreviation ""BB"" in this context refers to the ""Biceps Brach",False
+HPT,human proximal tubule,HPT stands for Hypoxia-Polymer-Triggered. The context,False
+PWT,posterior wall thickness,In left ventricular mass and left ventricular wall thickness (PWT) in,False
+GC,gas chromatographic,Gas Chromatography,False
+ANA,nuclear antigens,"ANA refers to Antinuclear Antibodies. In the given context, it",False
+NP,neuropsychiatric,can clinically induce similar adverse neurological reactions in the present T0,False
+Bi,bismuth,Based on tumor location for Bi types III and IV hepatectomy,False
+dsDNA,doublestranded,Double-stranded DNA,False
+MA,dmethamphetamine,"The abbreviation ""MA"" in this context likely stands for ""wake-promoting tau",False
+DS,dermatan sulphate,Decreased affinity for heparin lysine aspartic acid or arginine,False
+in,indium,"The context refers to the ion ""in"" as an ion that coordinates with a",False
+CF,cardiac failure,"CF likely stands for ""congenital heart failure"" in this context. The",False
+TRAM,transverse rectus abdominis musculocutaneous,Transverse Rectus Abdominis Flap,False
+CSD,distribution,Cerebrospinal fluid distribution was estimated from the cerebrospinal fluid,False
+TIR,tollinterleukin receptor,TIR (Toll/Interleukin-1 Receptor) domain,False
+PVs,papillomaviruses,Papillomas Viruses,False
+SUDs,singleuse devices,SUDs (Substance Use Disorders) that emit aerosols from a,False
+PPS,parapharyngeal space,Post-Pyloric Sphincter,False
+TTD,time to detection,"The abbreviation TTD in this context stands for ""Time to Diagnosis."" The sentence",False
+ERT,emergency room thoracotomy,"ERT refers to Enzyme Replacement Therapy. In the given context, it",False
+LVs,left ventricles,Left Ventricles,True
+pH,hydrogen ion concentration,"The abbreviation ""pH"" refers to the potential of hydrogen, which is a",False
+RAPD,relative afferent pupillary defect,Leber's Hereditary Optic Atrophy (LHON) and decreased,False
+E2,dihydrolipoyl transacetylase,E2 refers to the azurin protein in Azotobacter vineland,False
+PHC,primary health care,Primary Health Care (PHC) in industrialized countries faces major challenges. PH,False
+ART,antiretroviral treatment,"ART refers to Antiretroviral Therapy. In the given context, it",False
+BC,biventer cervicis,Biopsies of Chick Bicep Muscles and Mouse Hemidiaphragm,False
+VIQ,verbal iq,"VIQ stands for Verbal Intelligence Quotient. In this context, it",False
+SCC,spinal cord compression,Squamous Cell Carcinoma,False
+PCL,polycaprolactone,Potency of Fppea based on Poly(ε-caprolactone),False
+TRPC,transient receptor potential channel,"TRPC stands for Transient Receptor Potential Cation Channels, specifically referring to",False
+ST,saturation transfer,Spin-Tech (or Spin-Time) relaxation measurement involving the exchange of hydrogen pro,False
+DH,diuretic hormone,Developmental Hormone,False
+CRCs,colorectal carcinomas,Colorectal cancers,False
+LDH,lumbar disc herniation,LDH stands for Lumbar Disc Herniation. The context suggests that there are,False
+m/z,masstocharge,The molecular ion m/z ratio of the dod (dodecane) molecule,False
+FAs,focal adhesions,FAs refer to focal adhesions. The sentence can be expanded to:,False
+MBL,menstrual blood loss,"MBL stands for Median Bone Loss. The sentence can be expanded to: """,False
+AMP,allosteric activator,"Requires NAG (N-Acetylglucosamine), an essential Ad",False
+NDO,naphthalene dioxygenase,NDO refers to toluene monooxygenase. In the context provided,False
+RCTs,randomized clinical trials,"RCTs refer to Randomized Controlled Trials. The sentence ""awaits the",False
+NCM,nitrocellulose membrane,"NCM stands for Neutrophil Circulating Macrophages. However,",False
+PMO,postmenopausal osteoporosis,Bone Morphogenetic Protein-Activating Protein Mediated Osteogenesis,False
+DCVs,densecored vesicles,Dense Core Vesicles,False
+BRCA1,cancer susceptibility gene,"Breast Cancer 1, early onset (BRCA1) The abbreviation ""BR",False
+NT,neutralization,"NT stands for ""neopterin"" in this context. Neopterin is",False
+SEL,socioeconomic level,"SEL in this context stands for ""serum ellagic acid level."" The sentence",False
+RDI,respiratory disturbance index,"RDI refers to respiratory drive index. In this context, ""RDI""",False
+VMs,vascular malformations,Vasomotor symptoms,False
+MIL,milrinone,Myometrial +dP/dt inhibitors of phosphodiesterase Myof,False
+PT,primary thrombocythemia,"The abbreviation ""PT"" in this context refers to ""MRC PT,"" which",False
+PCA,pchloroamphetamine,"PCA refers to Pinopod Cell Acid, which in this context is likely referring",False
+NR,neutral red,Based on microscopic observations of Neutral Red (NR) dye and the second one.,False
+LLO,listeriolysin o,"LLO refers to listeriolysin O, which is a protein encoded",False
+WHO,grade iii,World Health Organization,False
+SD,splice donor,"The abbreviation ""SD"" in this context stands for ""single nucleotide difference""",False
+AHL,nacyl homoserine lactone,Acoustic Absorbing Layer,False
+RET,receptor tyrosine kinase,Resolved abbreviation: Retinoic Acid Receptor-Related Tyrosine Kin,False
+ARDS,acute respiratory failure,Acute Respiratory Distress Syndrome,False
+SF-36,shortform,The quality of life was assessed using the Short Form Health Survey (SF-3,False
+ST,sequence type,"ST likely stands for ""stomatognathic"" in this context, referring",False
+AE,aqueous extract,"The antimetastatic potential of apigenin, an isolated flavonoid",False
+RV,rheumatoid vasculitis,Right Ventricle,False
+PE,postexposure,Pneumococcal Vaccine,False
+PTD,percutaneous transhepatic drainage,"PTD stands for Preterm Delivery. The sentence can be expanded to: """,False
+HSA,human chromosome,Six cDNA clones from Human Serum Albumin (HSA) have been mapped,False
+FBS,fasting blood sugar,"FBS stands for Fasting Blood Sugar. In the context of controlling diabetes,",False
+PB,polar body,Peripheral Blood,False
+thal,betathalassemia,thalassemia,False
+MLSS,maximal lactate steady state,"The abbreviation MLSS in this context stands for ""Maximum Lactate Steady",False
+AHP,acute hemorrhagic pancreatitis,Abbreviation: AHP,False
+GSV,greater saphenous vein,GSV - Great Saphenous Vein,False
+ER,endoscopic resection,"ER refers to ""Estrogen Receptor"". The context suggests that the treatment being",False
+IM,intrahepatic metastasis,Intramuscular,False
+GM,galactomannan,"GM refers to Glucan, a beta-glucan antigen secreted by",False
+GAS,group a streptococci,Group A Streptococcus,False
+KF,klenow fragment,KF refers to the Klenow fragment of E. coli DNA polymerase,False
+MA,middleaged,Middle-aged,True
+OND,patients with other neurological disorders,"OND stands for ""Orbital Nerve Dystrophy""",False
+Ki-67,proliferation marker,The increased expression of FB (fibroblast) Ki-67 also indicates,False
+GS,gramicidin s,mode of antibacterial action by Gram-Stain gs a detailed experiment on,False
+LMT,left main trunk,Left Main Trunk,True
+rGM-CSF,granulocytemacrophage colony stimulating factor,"The abbreviation ""rGM-CSF"" stands for ""recombinant Gran",False
+DD,diastolic dysfunction,DD = Diabetes Diabetic dyslipidemia (DD) is frequently present in,False
+ISF,interstitial fluid,Intracardiac Subarachnoid Fluid,False
+TTP,thrombotic thrombocytopenic purpura,TTP refers to Thrombotic Thromocytopenic Purp,False
+HAI,hepatic arterial infusion,HAI stands for Hyperthermic Intraperitoneal Chemotherapy. In the,False
+RFI,relative fluorescence intensity,"The biomedical abbreviation ""RFI"" in this context stands for ""relationship"" or",False
+PTM,posttranslational modification,Post-translational modification or fine tuning that regulates,False
+BT,modified blalocktaussig,Between and consecutive Bilateral Temporal (BT) shunts were performed on,False
+MTV,mammary tumor virus,cu substitution within the mouse major tissue-specific transcriptional (MTV) promoter one,False
+PCA,portacaval anastomosis,The brains of rats following peptide ligands that are endogenous to the PCA (,False
+CoNS,coagulasenegative staphylococcus,"CoNS stands for ""Coagulase-Negative Staphylococ",False
+CCr,cyclocreatine,Creatinine Clearance,False
+RA,rheumatoid arthritis patients,Rheumatoid Arthritis,False
+EHDP,diphosphonate,EHDP stands for Ethylhexamethylene Diphosphonate. The,False
+DMD,dm digestibility,"DMD refers to ""distance from mesenteric edge"" in this context.",False
+AA,arachidonic,On the relative content of Arachidonic Acid (AA) acid and its,False
+AO,arterial occlusion,Aneurysm-Occluding device,False
+CaP,calponin,"CaP is a protein that binds to actin and tropomyosin,",False
+D2,extended lymphadenectomy,"The abbreviation ""D2"" in this context likely refers to a modified version of",False
+MPT,mitochondrial permeability transition,Mitochondrial Permeability Transition,True
+BHA,butylated hydroxyanisole,BHA stands for Butylated Hydroxyanisole. In this context,False
+QEEG,quantitative eeg,Quantitative Electroencephalography,False
+TP,tooth pulp,of electric stimulation of the tectopontine region and/or periaqu,False
+WR,western reserve,"WR likely stands for ""wild-type"" in this context, referring to wild-type",False
+sigma,standard deviation,A subsample of subjects had their mean concentrations of plasma beta-carotene and,False
+cya,adenyl cyclase,The AP (likely referring to an enzyme or a process) drastically reduced the cy,False
+CDD,cardiodilatin,Carboxy-terminal domain of death (CDD) The context provided indicates that,False
+EE,expressed emotion,to families characterized by high emotional expressiveness (EE) and emotional availability (EA,False
+SPS,simple partial seizures,SPS stands for Subpial Seizure Foci. The sentence suggests,False
+PE,physical examination,Physical Examination,True
+OD,ocular dominance,Optical Density,False
+CE,collection efficiency,The expected steady-state currents (CE) depend on the impedance of the IDA,False
+ROM,range of movement,Range of Motion,False
+AR,atrophic rhinitis,"AR in this context stands for ""allergic rhinitis."" The sentence is",False
+Tc,transition temperatures,Technetium,False
+PPB,positive pressure breathing,Pulmonary Perfusion Balance,False
+AEs,adverse experiences,Adverse Events,False
+IVM,maturation in vitro,In vitro maturation (IVM) is a technique used to mature oocytes,False
+LDA,lowdose aspirin,LDA refers to Late Dose Administration in the given context. The sentence is,False
+CNSs,conserved noncoding sequences,"CNSs refers to ""conserved non-coding sequences"" in the given context",False
+CDO,duodenal obstruction,"CDO stands for ""Congenital Diaphragmatic Hernia"" in this",False
+[Cl-]i,intracellular cl,[Cl-]i refers to intracellular chloride concentration. Lead to higher levels,False

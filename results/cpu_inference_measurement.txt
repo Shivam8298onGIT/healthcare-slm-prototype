@@ -1,0 +1,9 @@
+CPU Inference Measurement
+Model: Qwen2.5-1.5B-Instruct with fine-tuned LoRA adapter
+Generated tokens: 32
+Generation time: 20.42 seconds
+CPU generation speed: 1.57 tokens/second
+Process RAM before generation: 6.47 GiB
+Process RAM after generation: 6.47 GiB
+Memory caveat: sampled process RAM, not peak RAM
+Output note: Correctly advises contacting a pharmacist or doctor about an unclear label; output also contains an unexpected A/B answer format.
