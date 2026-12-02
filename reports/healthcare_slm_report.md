@@ -116,3 +116,26 @@ No real patient records or identifiable patient information were intentionally u
 Wen, Z., Lu, X. H., and Reddy, S. (2020). MeDAL: Medical Abbreviation Disambiguation Dataset for Natural Language Understanding Pretraining. Proceedings of the 3rd Clinical Natural Language Processing Workshop, 130–135. https://doi.org/10.18653/v1/2020.clinicalnlp-1.15
 
 MeDAL Zenodo record: https://doi.org/10.5281/zenodo.4482922
+
+
+
+## Hardware and Runtime Measurements
+
+GPU evaluation could not be completed because Google Colab GPU resources
+were unavailable during the experiment. Therefore, peak GPU memory usage
+was not measured, and compliance with the assignment's GPU memory limit
+(8 GB at 4-bit/8-bit precision) cannot be verified.
+
+CPU inference measurement:
+- Model: Qwen2.5-1.5B with the trained LoRA adapter
+- Generated tokens: 32
+- Elapsed time: 20.42 seconds
+- Throughput: approximately 1.57 tokens/second
+- Process RAM observed before and after inference: 6.47 GiB
+
+The RAM figure is a before/after observation, not a peak-memory
+measurement. The CPU throughput is a single recorded inference run
+and should not be interpreted as a benchmark.
+
+These limitations are reported transparently rather than estimating
+or claiming unmeasured GPU performance.

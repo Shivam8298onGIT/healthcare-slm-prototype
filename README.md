@@ -79,3 +79,15 @@ The final adapter is stored at:
 ## Safety
 
 Outputs require qualified human review. This prototype must not be used for patient-care decisions.
+
+
+
+### Hardware measurement limitation
+
+Colab GPU resources were unavailable during evaluation, so peak GPU
+memory was not measured. Compliance with the 8 GB GPU memory target
+could therefore not be verified.
+
+A CPU inference run generated 32 tokens in 20.42 seconds
+(approximately 1.57 tokens/second). Process RAM was observed at
+6.47 GiB before and after inference; this is not a peak RAM measurement.
