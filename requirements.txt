@@ -1,0 +1,11 @@
+torch
+transformers
+peft
+accelerate
+bitsandbytes
+datasets
+trl
+pandas
+numpy
+scikit-learn
+sentencepiece
