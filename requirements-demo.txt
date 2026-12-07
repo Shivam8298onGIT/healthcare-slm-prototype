@@ -1,0 +1,9 @@
+# Minimal dependencies for the Kaggle GPU inference demo.
+# Kaggle already provides a CUDA-enabled PyTorch build; do not replace it here.
+transformers==5.20.2
+peft==0.22.0
+accelerate==1.16.0
+bitsandbytes==0.50.2
+safetensors==0.8.0
+gradio>=5.0,<7.0
+huggingface_hub>=0.30.0
