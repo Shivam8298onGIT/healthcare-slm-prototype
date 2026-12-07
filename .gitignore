@@ -9,3 +9,9 @@ data/t2_*.json
 eval/audit_sample.csv
 .virtual_documents/
 .virtual_documents/
+hub/
+hub_restore/
+.cache/
+*.safetensors
+data/t2_*.json
+eval/audit_sample.csv

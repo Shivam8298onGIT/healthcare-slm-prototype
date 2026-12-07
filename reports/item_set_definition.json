@@ -1,0 +1,11 @@
+{
+  "rules": "see notebook markdown for CELL 05",
+  "K": 10,
+  "MIN_CANDS": 2,
+  "MAX_CANDS": 10,
+  "MIN_CAND_COUNT": 5,
+  "WINDOW_WORDS": 100,
+  "n_abbreviations_kept": 3139,
+  "n_abbreviations_total": 5731,
+  "train_abstracts_scanned": 294286
+}

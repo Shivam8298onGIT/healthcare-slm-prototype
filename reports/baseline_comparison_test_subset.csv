@@ -1,0 +1,7 @@
+system,closed_acc,open_world_acc
+most_frequent,0.4084,0.388
+tfidf_lr,0.4814,0.4573
+base_1.5B_zeroshot,0.7228,0.6867
+slm_qlora_1order,0.8947,0.85
+slm_qlora_3orders,0.8968,0.852
+qwen7b_zeroshot,0.8014,0.7613

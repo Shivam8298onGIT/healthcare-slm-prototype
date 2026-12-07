@@ -1,0 +1,3 @@
+split,items_before,abstract_id_overlap,abstract_hash_overlap,ngram13_overlap,removed_total,items_after
+valid,3000,136,136,25,137,2863
+test,5000,177,177,49,185,4815
