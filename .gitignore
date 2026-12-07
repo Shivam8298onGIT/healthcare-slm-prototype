@@ -8,3 +8,4 @@ hub/
 data/t2_*.json
 eval/audit_sample.csv
 .virtual_documents/
+.virtual_documents/
