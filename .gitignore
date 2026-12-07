@@ -7,3 +7,4 @@ hub/
 *.safetensors
 data/t2_*.json
 eval/audit_sample.csv
+.virtual_documents/
