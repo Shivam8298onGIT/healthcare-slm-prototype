@@ -3,3 +3,7 @@ merged_fp16/
 __pycache__/
 *.pt
 data/*.jsonl.gz
+hub/
+*.safetensors
+data/t2_*.json
+eval/audit_sample.csv
