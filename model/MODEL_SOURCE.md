@@ -1,0 +1,1 @@
+# Model artifact mirror\n\nSource: https://huggingface.co/ShivamKumar8298/healthcare-qwen25-3b\n\nThis directory mirrors the QLoRA adapter files from the Hugging Face repository. The base model weights are not included; load the adapter on top of the exact base model specified in MODEL_CARD.md.\n

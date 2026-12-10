@@ -1,0 +1,101 @@
+id,abbr,n_opts,freq,in_cands,gold,gen,conf,ok,omit,hall,rank_ok,rank_pred
+in0,BD,4,0,True,twice daily,twice daily,0.9971417314484612,True,False,False,True,twice daily
+in1,OD,4,0,True,once daily,once daily,0.983129991996941,True,False,False,True,once daily
+in2,OD,4,0,True,right eye,each eye,0.3421421692552113,False,False,True,True,right eye
+in3,TDS,4,0,True,three times daily,three times daily,0.998419409637013,True,False,False,True,three times daily
+in4,QID,4,0,True,four times daily,four times daily,0.99929698974084,True,False,False,True,four times daily
+in5,HS,4,0,True,at bedtime,at bedtime,0.999142438202799,True,False,False,True,at bedtime
+in6,SOS,4,0,True,if required,if required,0.9465242613390071,True,False,False,True,if required
+in7,PRN,4,0,True,as needed,as needed,0.99775550736914,True,False,False,True,as needed
+in8,STAT,4,0,True,immediately,immediately,0.9949287914433151,True,False,False,True,immediately
+in9,c/o,4,0,True,complains of,complains of,0.9990336009058771,True,False,False,True,complains of
+in10,h/o,4,0,True,history of,history of,0.9976326789415172,True,False,False,True,history of
+in11,k/c/o,4,0,True,known case of,known case of,0.9863094221403131,True,False,False,True,known case of
+in12,r/v,4,0,True,review,review,0.9969587663730867,True,False,False,True,review
+in13,T.,4,0,True,Tablet,tiotropium,0.024895013691425945,False,False,True,True,Tablet
+in14,Inj.,4,0,True,Injection,injection,0.9807618905467785,True,False,False,True,Injection
+in15,Syp.,4,0,True,Syrup,sodium cromoglicate,0.037799474621541526,False,False,True,False,Syphilis
+in16,PT,4,0,True,prothrombin time,prothrombin time,0.9263392775340739,True,False,False,True,prothrombin time
+in17,PT,4,0,True,physical therapy,physical therapy,0.9502055647679881,True,False,False,True,physical therapy
+in18,RA,4,0,True,rheumatoid arthritis,rheumatoid arthritis,0.9921503463559463,True,False,False,True,rheumatoid arthritis
+in19,RA,4,0,True,room air,room air,0.9723532051645346,True,False,False,True,room air
+in20,RA,4,0,True,right atrium,right atrium,0.992627711069254,True,False,False,True,right atrium
+in21,MS,4,0,True,mitral stenosis,mitral stenosis,0.9851608859170404,True,False,False,True,mitral stenosis
+in22,MS,4,0,True,multiple sclerosis,multiple sclerosis,0.9411133108014869,True,False,False,True,multiple sclerosis
+in23,MS,4,0,True,morphine sulfate,methadone,0.22139704259700183,False,False,True,True,morphine sulfate
+in24,MI,4,0,True,myocardial infarction,myocardial infarction,0.9447456031561436,True,False,False,True,myocardial infarction
+in25,MI,4,0,True,mitral insufficiency,myocardial infarction,0.5925149254367401,False,False,False,False,myocardial infarction
+in26,CP,4,0,True,chest pain,chest pain,0.49581890534479495,True,False,False,True,chest pain
+in27,CP,4,0,True,cerebral palsy,cerebral palsy,0.9765395026404993,True,False,False,True,cerebral palsy
+in28,AS,4,0,True,ankylosing spondylitis,ankylosing spondylitis,0.8957630591911316,True,False,False,True,ankylosing spondylitis
+in29,AS,4,0,True,aortic stenosis,aortic stenosis,0.9820764847503314,True,False,False,True,aortic stenosis
+in30,LFT,4,0,True,liver function tests,liver function tests,0.4859394764764041,True,False,False,True,liver function tests
+in31,UTI,4,0,True,urinary tract infection,urinary tract infection,0.9790281527014151,True,False,False,True,urinary tract infection
+in32,NPO,4,0,True,nothing by mouth,fasting,0.525660043686599,False,False,True,True,nothing by mouth
+in33,BP,4,0,True,blood pressure,blood pressure,0.9988010160710484,True,False,False,True,blood pressure
+in34,ATT,4,0,True,antitubercular treatment,antitubercular treatment,0.32331952172795314,True,False,False,True,antitubercular treatment
+in35,ATS,4,0,True,anti tetanus serum,antitetanus serum,0.3861220665601881,False,False,True,True,anti tetanus serum
+in36,DM,4,0,True,diabetes mellitus,diabetes mellitus,0.9384421606620146,True,False,False,True,diabetes mellitus
+in37,DM,4,0,True,dermatomyositis,diabetes mellitus,0.4198911054859714,False,False,False,False,diabetes mellitus
+in38,HTN,4,0,True,hypertension,hypertension,0.6856169095979525,True,False,False,True,hypertension
+in39,SL,4,0,True,sublingual,sublingually,0.8511942430293202,False,False,True,True,sublingual
+in40,IM,4,0,True,intramuscular,intramuscularly,0.551526415372846,False,False,True,True,intramuscular
+in41,NS,4,0,True,normal saline,normal saline,0.9837549081663434,True,False,False,True,normal saline
+in42,NS,4,0,True,nephrotic syndrome,nephrotic syndrome,0.9733979838868945,True,False,False,True,nephrotic syndrome
+in43,LMP,4,0,True,last menstrual period,last menstrual period,0.9472575941040621,True,False,False,True,last menstrual period
+in44,LSCS,4,0,True,lower segment caesarean section,laparoscopic sleeve gastrectomy,0.36744776717326705,False,False,True,True,lower segment caesarean section
+in45,TB,4,0,True,tuberculosis,tuberculosis,0.9677488872309413,True,False,False,True,tuberculosis
+in46,CKD,4,0,True,chronic kidney disease,chronic kidney disease,0.997905628262118,True,False,False,True,chronic kidney disease
+in47,FBS,4,0,True,fasting blood sugar,fasting blood sugar,0.9960291398106093,True,False,False,True,fasting blood sugar
+in48,SOB,4,0,True,shortness of breath,shortness of breath,0.34830030796892597,True,False,False,True,shortness of breath
+in49,AC,4,0,True,before meals,ascorbic acid,0.5300860485001981,False,False,True,False,as needed
+in50,PC,4,0,True,after meals,three times daily,0.5581888987562144,False,False,True,False,once daily
+in51,PO,4,0,True,by mouth,orally,0.6156128826033548,False,False,True,True,by mouth
+in52,IV,4,0,True,intravenously,intravenously,0.9539241592273777,True,False,False,True,intravenously
+in53,IM,4,0,True,intramuscularly,intramuscularly,0.8483273258868075,True,False,False,True,intramuscularly
+in54,TOP,4,0,True,topically,topically,0.9478349051179136,True,False,False,True,topically
+in55,NPO,4,0,True,nothing by mouth,nil per os,0.3322859194620534,False,False,True,True,nothing by mouth
+in56,RBS,4,0,True,random blood sugar,respiratory brainstem,0.02127137773898446,False,False,True,False,red blood cell sedimentation
+in57,BSL,4,0,True,blood sugar level,blood sugar level,0.9223000768899424,True,False,False,True,blood sugar level
+in58,HbA1c,4,0,True,glycated haemoglobin,hemoglobin ac,0.5562500261124301,False,False,True,True,glycated haemoglobin
+in59,CBC,4,0,True,complete blood count,complete blood count,0.9783865872204741,True,False,False,True,complete blood count
+in60,ECG,4,0,True,electrocardiogram,electrocardiogram,0.8381924923995038,True,False,False,True,electrocardiogram
+in61,CXR,4,0,True,chest X-ray,chest radiograph,0.48821260754546486,False,False,True,False,computed tomography
+in62,USG,4,0,True,ultrasonography,sonogram,0.6368866975951084,False,False,True,True,ultrasonography
+in63,CT,4,0,True,computed tomography,computed tomography,0.41389189705718865,True,False,False,True,computed tomography
+in64,MRI,4,0,True,magnetic resonance imaging,magnetic resonance imaging,0.9291215605220446,True,False,False,True,magnetic resonance imaging
+in65,GCS,4,0,True,Glasgow Coma Scale,glasgow coma scale score,0.6050125382304132,False,False,True,True,Glasgow Coma Scale
+in66,HR,4,0,True,heart rate,heart rate,0.9956894988851681,True,False,False,True,heart rate
+in67,RR,4,0,True,respiratory rate,rate,0.9283051302944035,False,False,True,True,respiratory rate
+in68,SpO2,4,0,True,peripheral oxygen saturation,oxygen saturation,0.5099979285462634,False,False,True,True,peripheral oxygen saturation
+in69,I/O,4,0,True,intake and output,intake and output,0.8788399735842123,True,False,False,True,intake and output
+in70,UO,4,0,True,urine output,urine output,0.8471812005272154,True,False,False,True,urine output
+in71,IVF,4,0,True,intravenous fluids,intravenous fluid,0.572468977364333,True,False,False,True,intravenous fluids
+in72,DKA,4,0,True,diabetic ketoacidosis,ketoacidosis,0.8202543768760855,False,False,True,True,diabetic ketoacidosis
+in73,CVA,4,0,True,cerebrovascular accident,cerebrovascular accident,0.6398521236451805,True,False,False,True,cerebrovascular accident
+in74,COPD,4,0,True,chronic obstructive pulmonary disease,chronic obstructive pulmonary disease,0.9283443006711232,True,False,False,True,chronic obstructive pulmonary disease
+in75,CHF,4,0,True,congestive heart failure,congestive heart failure,0.9581777748304742,True,False,False,True,congestive heart failure
+in76,CAD,4,0,True,coronary artery disease,coronary artery disease,0.8993719210260962,True,False,False,True,coronary artery disease
+in77,PVD,4,0,True,peripheral vascular disease,peripheral vascular disease,0.9348901984743965,True,False,False,True,peripheral vascular disease
+in78,AGE,4,0,True,acute gastroenteritis,acute glomerulonephritis,0.6143035314643535,False,False,True,True,acute gastroenteritis
+in79,PPH,4,0,True,postpartum haemorrhage,postpartum haemorrhage,0.5123261524780574,True,False,False,True,postpartum haemorrhage
+in80,ANC,4,0,True,antenatal care,antenatal care,0.7236383154424598,True,False,False,True,antenatal care
+in81,PNC,4,0,True,postnatal care,postnatal care,0.9483663613178878,True,False,False,True,postnatal care
+in82,G2P1,4,0,True,"gravida 2, para 1","gravida two, parity one",0.168842277424087,False,False,True,True,"gravida 2, para 1"
+in83,LAMA,4,0,True,left against medical advice,language acquisition method,0.0308750778795709,False,False,True,True,left against medical advice
+in84,DAMA,4,0,True,discharge against medical advice,against medical advice,0.9616775262131081,False,False,True,True,discharge against medical advice
+in85,ICU,4,0,True,intensive care unit,intensive care unit,0.9993396368652779,True,False,False,True,intensive care unit
+in86,OPD,4,0,True,outpatient department,outpatient department,0.589151599692782,True,False,False,True,outpatient department
+in87,ER,4,0,True,emergency room,emergency room,0.7323899863694519,True,False,False,True,emergency room
+in88,ENT,4,0,True,"ear, nose and throat",ear nose and throat,0.8214909726413839,True,False,False,True,"ear, nose and throat"
+in89,O&G,4,0,True,obstetrics and gynaecology,obstetrics and gynecology,0.6501228776700541,False,False,True,True,obstetrics and gynaecology
+in90,B/L,4,0,True,bilateral,bilateral,0.9793885075550522,True,False,False,True,bilateral
+in91,RIF,4,0,True,right iliac fossa,right iliac fossa,0.85998185445291,True,False,False,True,right iliac fossa
+in92,LUQ,4,0,True,left upper quadrant,left upper quadrant,0.6075267335940754,True,False,False,True,left upper quadrant
+in93,P/A,4,0,True,per abdomen,physical,0.7346331829389171,False,False,True,True,per abdomen
+in94,SOS,4,0,True,if required,if required,0.5331633254830697,True,False,False,True,if required
+in95,QID,4,0,True,four times daily,four times daily,0.9975111307385746,True,False,False,True,four times daily
+in96,TDS,4,0,True,three times daily,take one tablet three times daily,0.2729737060822463,False,False,True,True,three times daily
+in97,BD,4,0,True,twice daily,brand name,0.3775650684228771,False,False,True,True,twice daily
+in98,PRN,4,0,True,as needed,as needed,0.8711857266846793,True,False,False,True,as needed
+in99,F/U,4,0,True,follow-up,followup,0.9337466742309776,False,False,True,True,follow-up

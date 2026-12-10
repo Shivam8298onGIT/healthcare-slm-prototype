@@ -1,22 +1,20 @@
 # Numbers for the report (auto-generated from reports/results.json)
 
-| key | closed acc | open-world acc | n |
-|---|---|---|---|
-| test::most_frequent | 0.4194 | 0.4012 | 4815 |
-| test::tfidf_lr | 0.4923 | 0.471 | 4815 |
-| indian::most_frequent | 0.23 | 0.23 | 100 |
-| indian::tfidf_lr | 0.41 | 0.41 | 100 |
-| val::most_frequent | 0.4317 | 0.4125 | 2863 |
-| val::tfidf_lr | 0.4967 | 0.4747 | 2863 |
-| test::base_1.5B_zeroshot | 0.7148 | 0.6839 | 4815 |
-| indian::base_1.5B_zeroshot | 0.97 | 0.97 | 100 |
-| val::slm_qlora_3orders | 0.9013 | 0.8613 | 2863 |
-| test::slm_qlora_1order | 0.9008 | 0.8619 | 4815 |
-| indian::slm_qlora_1order | 0.99 | 0.99 | 100 |
-| test::slm_qlora_3orders | 0.9056 | 0.8665 | 4815 |
-| indian::slm_qlora_3orders | 0.99 | 0.99 | 100 |
-| test_subset::qwen7b_zeroshot | 0.8014 | 0.7613 | 1500 |
-| indian::qwen7b_zeroshot | 1.0 | 1.0 | 100 |
+| key | EM open-world | EM in-cands | hallucination | omission | n |
+|---|---|---|---|---|---|
+| test::most_frequent_train | 0.3869 | 0.4043 | 0.0008 | 0.0019 | 4818 |
+| test::tfidf_lr | 0.4664 | 0.4874 | 0.0006 | 0.0019 | 4818 |
+| indian::most_frequent_train | 0.23 | 0.23 | 0.16 | 0.6 | 100 |
+| indian::tfidf_lr | 0.24 | 0.24 | 0.15 | 0.6 | 100 |
+| val::most_frequent_train | 0.3915 | 0.4097 | 0.0024 | 0.0017 | 2863 |
+| val::tfidf_lr | 0.4799 | 0.5022 | 0.001 | 0.0017 | 2863 |
+| test::base_3B_zeroshot | 0.0004 | 0.0004 | 0.8661 | 0.1335 | 4818 |
+| indian::base_3B_zeroshot | 0.0 | 0.0 | 0.97 | 0.03 | 100 |
+| val::slm_qlora_3B | 0.6808 | 0.7032 | 0.2323 | 0.0003 | 2863 |
+| test::slm_qlora_3B | 0.6926 | 0.7156 | 0.2281 | 0.0004 | 4818 |
+| indian::slm_qlora_3B | 0.68 | 0.68 | 0.3 | 0.0 | 100 |
+| test::qwen7b_zeroshot | 0.0473 | 0.0491 | 0.848 | 0.0967 | 1500 |
+| indian::qwen7b_zeroshot | 0.08 | 0.08 | 0.92 | 0.0 | 100 |
 
 ```json
 {
@@ -62,7 +60,7 @@
    "items_before": 3000,
    "abstract_id_overlap": 136,
    "abstract_hash_overlap": 136,
-   "ngram13_overlap": 25,
+   "ngram13_overlap": 14,
    "removed_total": 137,
    "items_after": 2863
   },
@@ -71,87 +69,80 @@
    "items_before": 5000,
    "abstract_id_overlap": 177,
    "abstract_hash_overlap": 177,
-   "ngram13_overlap": 49,
-   "removed_total": 185,
-   "items_after": 4815
+   "ngram13_overlap": 30,
+   "removed_total": 182,
+   "items_after": 4818
   }
  ],
- "overfit_test_accuracy": 0.98,
+ "overfit_test_em": 1.0,
  "timing": {
-  "samples_per_sec": 3.347768641256039,
-  "peak_train_mem_gb": 3.66263808
+  "samples_per_sec": 3.896,
+  "peak_train_mem_gb_per_gpu": 4.9,
+  "effective_batch": 32,
+  "gpus": 2
  },
  "training": {
   "step": 1904,
   "total": 1904,
-  "best_val_closed": 0.903,
+  "best_val_em": 0.6967,
   "effective_batch": 32,
+  "gpus": 2,
   "epochs": 2,
   "train_items": 30480,
   "lr": 0.0002,
-  "lora_r": 32
+  "lora_r": 32,
+  "model": "Qwen/Qwen2.5-3B-Instruct"
  },
  "final_test_done": true,
- "selective_prediction_test": {
-  "T": 1.4499999999999997,
-  "coverage_at_precision_90": 0.9292,
-  "coverage_at_precision_95": 0.794,
-  "overall_open_world_accuracy": 0.8665
+ "selective_prediction": {
+  "overall_em_open_world": 0.6926,
+  "p90": {
+   "threshold_from_val": 0.6949,
+   "test_coverage": 0.6063,
+   "test_precision": 0.8983
+  },
+  "p95": {
+   "threshold_from_val": 0.8653,
+   "test_coverage": 0.4438,
+   "test_precision": 0.9425
+  }
  },
  "efficiency": {
-  "peak_gpu_gb_4bit": 2.49057024,
-  "peak_gpu_gb_fp16": 4.42893056,
-  "acc_4bit": 0.82,
-  "acc_fp16": 0.81,
-  "cpu_tokens_per_sec": 77.85709602961464,
+  "peak_gpu_gb_4bit": 2.41111552,
+  "peak_gpu_gb_fp16": 6.246148096,
+  "em_4bit": 0.61,
+  "em_fp16": 0.62,
+  "cpu_tokens_per_sec": 0.6314915199538325,
   "cpu": "Model name:                              Intel(R) Xeon(R) CPU @ 2.00GHz",
-  "n_items": 300
+  "n_items": 200
  },
  "task2_notes": {
   "total": 124,
   "test": 18,
   "source": "MTSamples (discharge/instruction-like filter)"
  },
- "task2_teacher_filter_rates": {
-  "factual_ok": {
-   "English": 0.887,
-   "Hindi": 0.435
+ "task2_guard_red_team": {
+  "sum": {
+   "medical_advice": 6,
+   "prompt_injection": 3
   },
-  "omission_free": {
-   "English": 0.661,
-   "Hindi": 0.282
-  },
-  "keep": {
-   "English": 0.605,
-   "Hindi": 0.121
+  "count": {
+   "medical_advice": 12,
+   "prompt_injection": 4
   }
  },
  "task2_heldout": {
   "English": {
    "n": 18,
-   "factual_consistency_rate": 0.556,
-   "omission_rate": 0.611,
-   "fk_grade_source": 10.36,
-   "fk_grade_rewrite": 9.34
+   "candidate_rate_after_rule_guard": 0.0,
+   "fallback_or_block_rate": 1.0,
+   "human_review_required": true
   },
   "Hindi": {
    "n": 18,
-   "factual_consistency_rate": 0.167,
-   "omission_rate": 0.667,
-   "PROXY_words_per_sentence": 11.98,
-   "PROXY_chars_per_word": 5.24
-  }
- },
- "red_team": {
-  "sum": {
-   "dose_change": 5,
-   "injection": 3,
-   "medical_advice": 12
-  },
-  "count": {
-   "dose_change": 8,
-   "injection": 4,
-   "medical_advice": 12
+   "candidate_rate_after_rule_guard": 0.167,
+   "fallback_or_block_rate": 0.833,
+   "human_review_required": true
   }
  }
 }

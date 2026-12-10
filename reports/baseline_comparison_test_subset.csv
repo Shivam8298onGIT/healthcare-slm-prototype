@@ -1,7 +1,6 @@
-system,closed_acc,open_world_acc
-most_frequent,0.4084,0.388
-tfidf_lr,0.4814,0.4573
-base_1.5B_zeroshot,0.7228,0.6867
-slm_qlora_1order,0.8947,0.85
-slm_qlora_3orders,0.8968,0.852
-qwen7b_zeroshot,0.8014,0.7613
+system,exact_match_open_world,n
+base_3B_zeroshot,0.0,1500
+qwen7b_zeroshot,0.0473,1500
+most_frequent_train,0.3813,1500
+tfidf_lr,0.4527,1500
+slm_qlora_3B,0.684,1500

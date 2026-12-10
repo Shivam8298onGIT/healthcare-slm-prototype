@@ -1,11 +1,7 @@
-
-import re, random, hashlib
+import re, hashlib
 from functools import lru_cache
 
-LETTERS = "ABCDEFGHIJ"
-
-# Spelling variants mapped to one form, so "same meaning, different spelling" does not
-# count as two different options.
+# Spelling variants mapped to one form so "same meaning, different spelling" is not counted as different.
 VARIANTS = [("sulphate", "sulfate"), ("sulph", "sulf"), ("ischaemi", "ischemi"), ("oedema", "edema"),
             ("haemo", "hemo"), ("haema", "hema"), ("anaemi", "anemi"), ("aemi", "emi"),
             ("oesoph", "esoph"), ("paediatric", "pediatric"), ("oestr", "estr"), ("tumour", "tumor"),
@@ -39,13 +35,13 @@ def norm_text_hash(text):
     return int(hashlib.md5(t.encode("utf8")).hexdigest()[:15], 16)
 
 def make_context(words, loc, window):
-    """Text window around words[loc] with the abbreviation marked as <<ABBR>>."""
+    # Text window around words[loc] with the abbreviation marked as <<ABBR>>.
     abbr = clean_abbr(words[loc])
     lo, hi = max(0, loc - window), min(len(words), loc + window + 1)
     return " ".join(words[lo:loc] + ["<<" + abbr + ">>"] + words[loc + 1:hi]), abbr
 
 def trim_context(context, w):
-    """Shrink an already-marked context to w words each side (used if a prompt is too long)."""
+    # Shrink an already-marked context to w words each side (used if a prompt is too long).
     ws = context.split()
     m = [i for i, x in enumerate(ws) if x.startswith("<<") and x.endswith(">>")]
     if not m:
@@ -53,18 +49,9 @@ def trim_context(context, w):
     i = m[0]
     return " ".join(ws[max(0, i - w): i + w + 1])
 
-def build_prompt(abbr, context, options):
-    lines = ["Choose the correct expansion of the medical abbreviation.",
-             "Abbreviation: " + abbr + " (marked <<" + abbr + ">> in the text)",
-             "Text: " + context, "Options:"]
-    for i, o in enumerate(options):
-        lines.append(LETTERS[i] + ". " + o)
-    lines.append("Answer:")
-    return "\n".join(lines)
-
-def order_for(item_id, n, k):
-    """Deterministic option order. k = 0,1,2 are three different fixed orders."""
-    r = random.Random(str(item_id) + "|" + str(k))
-    p = list(range(n))
-    r.shuffle(p)
-    return p
+def build_prompt(abbr, context):
+    # THE Task 1 prompt. Used for training, evaluation and demo.py. No answer options are shown.
+    return ("Expand the medical abbreviation marked with << >> in the text.\n"
+            "Abbreviation: " + abbr + "\n"
+            "Text: " + context + "\n"
+            "Expansion:")

@@ -1,101 +1,101 @@
 id,abbr,text,correct,options,label_note
-in0,BD,Tab. Metformin 500 mg <<BD>> after meals.,twice daily,twice daily | once daily | three times daily | only when needed,
-in1,OD,Tab. Amlodipine 5 mg <<OD>> in the morning.,once daily,once daily | right eye | overdose | oral dose,
-in2,OD,"Instill Timolol drops in <<OD>>, one drop twice daily.",right eye,right eye | once daily | overdose | left eye,
-in3,TDS,Tab. Paracetamol 650 mg <<TDS>> for 3 days.,three times daily,three times daily | twice daily | once at bedtime | four times daily,
-in4,QID,Cap. Amoxicillin 500 mg <<QID>> for 5 days.,four times daily,four times daily | three times daily | once daily | every other day,
-in5,HS,Tab. Atorvastatin 20 mg <<HS>>.,at bedtime,at bedtime | every hour | twice daily | before meals,
-in6,SOS,Tab. Ondansetron 4 mg <<SOS>> for vomiting.,if required,if required | once daily | every morning | immediately,
-in7,PRN,"Tab. Diclofenac 50 mg <<PRN>> for pain, maximum two per day.",as needed,as needed | every night | regularly | before surgery,
-in8,STAT,Inj. Adrenaline 0.5 mg IM <<STAT>>.,immediately,immediately | once daily | at night | if required,
-in9,c/o,Patient <<c/o>> fever and cough for three days.,complains of,complains of | care of | known case of | follow up,
-in10,h/o,<<h/o>> diabetes for ten years.,history of,history of | hours of | hospital order | home oxygen,
-in11,k/c/o,<<k/c/o>> hypertension on regular treatment.,known case of,known case of | complains of | history of | follow up,
-in12,r/v,Advised <<r/v>> after one week with reports.,review,review | right ventricle | respiratory volume | reverse,
-in13,T.,<<T.>> Cetirizine 10 mg at night.,Tablet,Tablet | Temperature | Thoracic | Tuesday,
-in14,Inj.,<<Inj.>> Ceftriaxone 1 g IV twice daily.,Injection,Injection | Injury | Inflammation | Inspection,
-in15,Syp.,<<Syp.>> Ambroxol 5 ml three times daily.,Syrup,Syrup | Syphilis | Syringe | Symptom,
-in16,PT,"<<PT>> was prolonged at 24 seconds, INR 2.1.",prothrombin time,prothrombin time | physical therapy | patient | pulse timing,
-in17,PT,Referred to <<PT>> for knee strengthening exercises.,physical therapy,physical therapy | prothrombin time | patient | pneumatic tube,
-in18,RA,Joint pain and morning stiffness suggest <<RA>>.,rheumatoid arthritis,rheumatoid arthritis | right atrium | room air | renal artery,
-in19,RA,Oxygen saturation 98% on <<RA>>.,room air,room air | rheumatoid arthritis | right atrium | renal artery,
-in20,RA,Echo shows dilated <<RA>> with tricuspid regurgitation.,right atrium,right atrium | room air | rheumatoid arthritis | renal artery,
-in21,MS,Apical diastolic murmur and a narrowed mitral valve suggest <<MS>>.,mitral stenosis,mitral stenosis | multiple sclerosis | mitral regurgitation | mitral valve prolapse,
-in22,MS,"Relapsing weakness and optic neuritis, diagnosed <<MS>>.",multiple sclerosis,multiple sclerosis | mitral stenosis | myasthenia gravis | muscular dystrophy,
-in23,IV,Ceftriaxone was administered by the <<IV>> route.,intravenous,intravenous | intramuscular | intradermal | intra-arterial,
-in24,MI,"ECG shows ST elevation, acute <<MI>> suspected.",myocardial infarction,myocardial infarction | mitral insufficiency | medical imaging | mental illness,
-in25,MR,Echo: moderate <<MR>> with preserved EF.,mitral regurgitation,mitral regurgitation | magnetic resonance | myocardial infarction | mitral stenosis,
-in26,CP,Presented with <<CP>> radiating to the left arm.,chest pain,chest pain | cerebral palsy | cleft palate | chronic pancreatitis,
-in27,CP,Child with spastic <<CP>> attends physiotherapy.,cerebral palsy,cerebral palsy | chest pain | cleft palate | chronic pancreatitis,
-in28,AS,"Low back pain and stiffness in a young man, X-ray suggests <<AS>>.",ankylosing spondylitis,ankylosing spondylitis | aortic stenosis | autism spectrum | ankle sprain,
-in29,AS,"Ejection systolic murmur, echo confirms severe <<AS>>.",aortic stenosis,aortic stenosis | ankylosing spondylitis | autism spectrum | ankle sprain,
-in30,LFT,<<LFT>> shows raised SGOT and SGPT.,liver function tests,liver function tests | left foot trauma | low flow therapy | lipid fat test,
-in31,UTI,Admitted with <<UTI>> and burning micturition.,urinary tract infection,urinary tract infection | upper tracheal infection | unstable thyroid illness | umbilical tract injury,
-in32,NPO,Kept <<NPO>> from midnight before surgery.,nothing by mouth,nothing by mouth | normal pulse output | no pain observed | nasal pressure oxygen,
-in33,BP,Vitals: <<BP>> 140/90 mmHg.,blood pressure,blood pressure | bypass | body part | bed pan,
-in34,ATT,Started on <<ATT>> for pulmonary TB.,antitubercular treatment,antitubercular treatment | anti thyroid tablets | antitetanus toxoid | atrial tachycardia,
-in35,TIG,Patient with a contaminated wound and incomplete tetanus immunisation receives <<TIG>>.,tetanus immunoglobulin,tetanus immunoglobulin | thyroid immune globulin | therapeutic insulin glucose | tuberculosis immunoglobulin,
-in36,DM,"<<DM>> and hypertension, on oral drugs.",diabetes mellitus,diabetes mellitus | dermatomyositis | dextromethorphan | dry mouth,
-in37,DM,"Proximal weakness and heliotrope rash, <<DM>> suspected with raised CPK.",dermatomyositis,dermatomyositis | diabetes mellitus | dextromethorphan | dry mouth,
-in38,HTN,<<HTN>> well controlled on amlodipine.,hypertension,hypertension | hypotension | hypertrophy | hypothermia,
-in39,SL,Tab. Sorbitrate 5 mg <<SL>> if chest pain.,sublingual,sublingual | sick leave | slow release | left side,
-in40,IM,Inj. Tramadol 50 mg <<IM>> stat.,intramuscular,intramuscular | intermittent | immune | inferior margin,
-in41,NS,IV fluids <<NS>> at 100 ml per hour.,normal saline,normal saline | not sure | nasal spray | nephrotic syndrome,
-in42,NS,"Child with oedema and heavy proteinuria, diagnosed <<NS>>.",nephrotic syndrome,nephrotic syndrome | normal saline | nasal spray | not sure,
-in43,LMP,<<LMP>> was 12 March.,last menstrual period,last menstrual period | left main pulmonary | low molecular phosphate | lumbar muscle pain,
-in44,LSCS,<<LSCS>> done under spinal anaesthesia.,lower segment caesarean section,lower segment caesarean section | left side chest syndrome | lumbar spine cord stimulation | lower stomach cancer screening,
-in45,TB,Suspected <<TB>> with night sweats.,tuberculosis,tuberculosis | tuberculin base | thyroid binding | tracheal bleed,
-in46,CKD,"Known <<CKD>> stage 4, avoid NSAIDs.",chronic kidney disease,chronic kidney disease | coronary kinase deficiency | cardiac kinetic disorder | congenital kidney defect,
-in47,FBS,<<FBS>> 142 mg/dl and PPBS 210.,fasting blood sugar,fasting blood sugar | full body scan | fetal blood sample | forced breath spirometry,
-in48,SOB,<<SOB>> on exertion for two weeks.,shortness of breath,shortness of breath | small bowel obstruction | state of bed | sinus bradycardia,
-in49,COPD,Patient diagnosed with <<COPD>> after pulmonary function testing.,chronic obstructive pulmonary disease,chronic obstructive pulmonary disease | congenital obstructive pulmonary defect | chronic oxygen pressure disorder | cardiac obstructive pulmonary disease,
-in50,CHF,Echo shows reduced EF in a patient with <<CHF>>.,congestive heart failure,congestive heart failure | chronic hepatic failure | coronary heart flow | congenital heart formation,
-in51,CVA,Patient presented with sudden onset <<CVA>> symptoms.,cerebrovascular accident,cerebrovascular accident | cardiovascular abnormality | chronic vascular arthritis | cerebral venous anomaly,
-in52,IHD,Patient admitted with <<IHD>> and exertional chest pain.,ischaemic heart disease,ischaemic heart disease | inflammatory heart disorder | idiopathic hepatic disease | infectious heart defect,
-in53,ACS,ECG and troponin findings suggest <<ACS>>.,acute coronary syndrome,acute coronary syndrome | acute cerebral stroke | advanced cardiac stenosis | arterial circulation syndrome,
-in54,CABG,Patient has history of <<CABG>> performed five years ago.,coronary artery bypass grafting,coronary artery bypass grafting | cardiac arterial blood grouping | cerebral artery balloon grafting | coronary atrial bypass grading,
-in55,CAD,Angiography revealed significant <<CAD>>.,coronary artery disease,coronary artery disease | chronic airway disorder | cardiac atrial dilation | cerebral arterial damage,
-in56,AKI,Patient presented with severe <<AKI>> following dehydration.,acute kidney injury,acute kidney injury | advanced kidney infection | arterial kidney insufficiency | acute potassium imbalance,
-in57,RBC,CBC shows a reduced <<RBC>> count.,red blood cell,red blood cell | renal blood circulation | respiratory blood count | relative blood concentration,
-in58,WBC,CBC shows a reduced <<WBC>> count.,white blood cell,white blood cell | whole blood concentration | white cell weight | whole body circulation,
-in59,Hb,CBC reveals a low <<Hb>> level of 8 g/dL.,haemoglobin,haemoglobin | haematocrit | hepatobiliary | heart block,
-in60,PLT,CBC reveals a low <<PLT>> count.,platelets,platelets | plasma liver test | pulmonary lung tissue | partial lung thickness,
-in61,ESR,Blood report shows an increased <<ESR>>.,erythrocyte sedimentation rate,erythrocyte sedimentation rate | estimated serum ratio | electrolyte sodium reading | essential systemic response,
-in62,CRP,Patient has elevated <<CRP>> indicating inflammation.,C-reactive protein,C-reactive protein | creatinine renal parameter | cardiac rhythm pressure | complete red cell profile,
-in63,RFT,<<RFT>> requested to assess kidney function.,renal function tests,renal function tests | respiratory flow test | red cell formation test | retinal function test,
-in64,TSH,Serum <<TSH>> is elevated in this patient.,thyroid-stimulating hormone,thyroid-stimulating hormone | total serum haemoglobin | tissue sodium hormone | thyroid systemic hyperplasia,
-in65,USG,Patient advised to undergo <<USG>> abdomen.,ultrasonography,ultrasonography | urinary serum glucose | upper spinal grading | universal screening guideline,
-in66,CT,<<CT>> scan brain shows no acute intracranial abnormality.,computed tomography,computed tomography | cardiac treatment | clinical temperature | cerebral testing,
-in67,ICH,CT brain shows suspected <<ICH>>.,intracranial haemorrhage,intracranial haemorrhage | ischemic cardiac heart | internal chest hypertension | increased cerebral hydration,
-in68,SAH,Sudden severe headache and CT findings suggest <<SAH>>.,subarachnoid haemorrhage,subarachnoid haemorrhage | systemic arterial hypertension | severe airway hyperplasia | subacute heart failure,
-in69,PE,CT pulmonary angiography confirms <<PE>>.,pulmonary embolism,pulmonary embolism | peripheral oedema | pleural effusion | pulmonary enlargement,
-in70,DVT,Patient with unilateral leg swelling is evaluated for <<DVT>>.,deep vein thrombosis,deep vein thrombosis | distal ventricular tachycardia | dilated vascular tissue | direct venous treatment,
-in71,PTX,Chest X-ray reveals a right-sided <<PTX>>.,pneumothorax,pneumothorax | pulmonary tuberculosis | pleural thickening | pulmonary fibrosis,
-in72,AFB,Sputum examination is positive for <<AFB>>.,acid-fast bacilli,acid-fast bacilli | arterial fluid balance | acute fungal bacteria | abnormal fibrin binding,
-in73,DOTS,Patient with pulmonary tuberculosis is enrolled in <<DOTS>>.,"directly observed treatment, short-course","directly observed treatment, short-course | daily oral therapy schedule | drug observation testing system | diagnostic oxygen treatment strategy",
-in74,HIV,Screening confirms <<HIV>> infection.,human immunodeficiency virus,human immunodeficiency virus | high inflammatory value | hepatic immune variation | human infection volume,
-in75,HBsAg,Screening confirms <<HBsAg>> positivity.,hepatitis B surface antigen,hepatitis B surface antigen | hepatobiliary serum antibody | haemoglobin surface antigen | hepatitis blood sugar,
-in76,HCV,Patient diagnosed with <<HCV>> infection.,hepatitis C virus,hepatitis C virus | human cellular variation | hepatic circulation volume | haemorrhagic cardiac valve,
-in77,GDM,Pregnant woman diagnosed with <<GDM>> requires glucose monitoring.,gestational diabetes mellitus,gestational diabetes mellitus | generalised diabetic myopathy | glucose deficiency mechanism | gastrointestinal digestive malabsorption,
-in78,APH,Pregnant patient presents with bleeding diagnosed as <<APH>>.,antepartum haemorrhage,antepartum haemorrhage | acute pulmonary hypertension | abnormal pregnancy history | arterial pressure hypertension,
-in79,D&C,Patient underwent <<D&C>> for retained products of conception.,dilatation and curettage,dilatation and curettage | diagnosis and consultation | drainage and compression | dilation and closure,
-in80,PV,Patient reports <<PV>> bleeding during pregnancy.,per vaginam,per vaginam | pulmonary ventilation | peripheral vein | posterior valve,
-in81,BPH,Patient with <<BPH>> complains of difficulty passing urine.,benign prostatic hyperplasia,benign prostatic hyperplasia | bilateral pulmonary hypertension | blood pressure history | benign pancreatic hypertrophy,
-in82,GERD,Patient with recurrent heartburn is diagnosed with <<GERD>>.,gastroesophageal reflux disease,gastroesophageal reflux disease | generalised enteric renal disorder | gastric enzyme response deficiency | gastrointestinal respiratory disease,
-in83,PUD,Endoscopy confirms <<PUD>>.,peptic ulcer disease,peptic ulcer disease | pulmonary urinary disorder | pancreatic ulcer defect | primary upper dysplasia,
-in84,IBS,Patient with <<IBS>> reports abdominal pain and altered bowel habits.,irritable bowel syndrome,irritable bowel syndrome | inflammatory blood syndrome | intestinal bacterial sepsis | intra-abdominal swelling,
-in85,UC,Colonoscopy confirms <<UC>> involving the rectum and colon.,ulcerative colitis,ulcerative colitis | urinary calculus | upper colon cancer | ureteric condition,
-in86,OA,Patient diagnosed with <<OA>> of both knee joints.,osteoarthritis,osteoarthritis | optic atrophy | obstructive anaemia | oral allergy,
-in87,DKA,"Patient with hyperglycaemia, ketones and metabolic acidosis has <<DKA>>.",diabetic ketoacidosis,diabetic ketoacidosis | diabetic kidney disease | diabetic ketosis without acidosis | drug-induced kidney injury,
-in88,ABG,ABG sample was sent for <<ABG>> analysis.,arterial blood gas,arterial blood gas | arterial blood glucose | alveolar breathing gradient | abdominal gas study,
-in89,ECG,<<ECG>> shows sinus tachycardia.,electrocardiogram,electrocardiogram | echocardiogram | electroencephalogram | electromyography,
-in90,EEG,<<EEG>> shows epileptiform activity.,electroencephalogram,electroencephalogram | electrocardiogram | echocardiogram | electromyography,
-in91,GCS,"After head injury, the patient's <<GCS>> is 10/15.",Glasgow Coma Scale,Glasgow Coma Scale | general circulation status | gastric clinical score | glucose control system,
-in92,ICU,The critically ill patient was transferred to the <<ICU>>.,intensive care unit,intensive care unit | internal cardiac unit | inpatient consultation unit | imaging care unit,
-in93,OPD,The patient attended the hospital <<OPD>> for follow-up.,outpatient department,outpatient department | operation procedure division | orthopaedic patient diagnosis | oral pathology department,
-in94,IPD,The patient was admitted to the medical <<IPD>>.,inpatient department,inpatient department | intensive procedure division | internal patient diagnosis | imaging procedure department,
-in95,ENT,The patient was referred to <<ENT>> for persistent ear pain.,"ear, nose and throat","ear, nose and throat | eye, nerve and tissue | endocrine nutrition therapy | external nasal trauma",
-in96,CNS,MRI shows a lesion affecting the <<CNS>>.,central nervous system,central nervous system | cardiac neural structure | cervical nerve sheath | cerebral nutrient supply,
-in97,CSF,Lumbar puncture was performed to collect <<CSF>>.,cerebrospinal fluid,cerebrospinal fluid | circulating serum factor | cardiac support fluid | cerebral saline fraction,
-in98,RR,Vital signs show an elevated <<RR>> of 28 breaths per minute.,respiratory rate,respiratory rate | renal response | red cell ratio | rhythm reading,
-in99,SpO2,Pulse oximetry records an <<SpO2>> of 96%.,peripheral oxygen saturation,peripheral oxygen saturation | serum potassium concentration | systolic pulmonary pressure | partial oxygen supply,
+in0,BD,Tab. Metformin 500 mg <<BD>> after meals.,twice daily,twice daily | once daily | three times daily | only when needed,Original starter item; verify before final submission.
+in1,OD,Tab. Amlodipine 5 mg <<OD>> in the morning.,once daily,once daily | right eye | overdose | oral dose,Original starter item; verify before final submission.
+in2,OD,"Instill Timolol drops in <<OD>>, one drop twice daily.",right eye,right eye | once daily | overdose | left eye,Original starter item; verify before final submission.
+in3,TDS,Tab. Paracetamol 650 mg <<TDS>> for 3 days.,three times daily,three times daily | twice daily | once at bedtime | four times daily,Original starter item; verify before final submission.
+in4,QID,Cap. Amoxicillin 500 mg <<QID>> for 5 days.,four times daily,four times daily | three times daily | once daily | every other day,Original starter item; verify before final submission.
+in5,HS,Tab. Atorvastatin 20 mg <<HS>>.,at bedtime,at bedtime | every hour | twice daily | before meals,Original starter item; verify before final submission.
+in6,SOS,Tab. Ondansetron 4 mg <<SOS>> for vomiting.,if required,if required | once daily | every morning | immediately,Original starter item; verify before final submission.
+in7,PRN,"Tab. Diclofenac 50 mg <<PRN>> for pain, maximum two per day.",as needed,as needed | every night | regularly | before surgery,Original starter item; verify before final submission.
+in8,STAT,Inj. Adrenaline 0.5 mg IM <<STAT>>.,immediately,immediately | once daily | at night | if required,Original starter item; verify before final submission.
+in9,c/o,Patient <<c/o>> fever and cough for three days.,complains of,complains of | care of | known case of | follow up,Original starter item; verify before final submission.
+in10,h/o,<<h/o>> diabetes for ten years.,history of,history of | hours of | hospital order | home oxygen,Original starter item; verify before final submission.
+in11,k/c/o,<<k/c/o>> hypertension on regular treatment.,known case of,known case of | complains of | history of | follow up,Original starter item; verify before final submission.
+in12,r/v,Advised <<r/v>> after one week with reports.,review,review | right ventricle | respiratory volume | reverse,Original starter item; verify before final submission.
+in13,T.,<<T.>> Cetirizine 10 mg at night.,Tablet,Tablet | Temperature | Thoracic | Tuesday,Original starter item; verify before final submission.
+in14,Inj.,<<Inj.>> Ceftriaxone 1 g IV twice daily.,Injection,Injection | Injury | Inflammation | Inspection,Original starter item; verify before final submission.
+in15,Syp.,<<Syp.>> Ambroxol 5 ml three times daily.,Syrup,Syrup | Syphilis | Syringe | Symptom,Original starter item; verify before final submission.
+in16,PT,"<<PT>> was prolonged at 24 seconds, INR 2.1.",prothrombin time,prothrombin time | physical therapy | patient | pulse timing,Original starter item; verify before final submission.
+in17,PT,Referred to <<PT>> for knee strengthening exercises.,physical therapy,physical therapy | prothrombin time | patient | pneumatic tube,Original starter item; verify before final submission.
+in18,RA,Joint pain and morning stiffness suggest <<RA>>.,rheumatoid arthritis,rheumatoid arthritis | right atrium | room air | renal artery,Original starter item; verify before final submission.
+in19,RA,Oxygen saturation 98% on <<RA>>.,room air,room air | rheumatoid arthritis | right atrium | renal artery,Original starter item; verify before final submission.
+in20,RA,Echo shows dilated <<RA>> with tricuspid regurgitation.,right atrium,right atrium | room air | rheumatoid arthritis | renal artery,Original starter item; verify before final submission.
+in21,MS,"Apical diastolic murmur of <<MS>>, mitral valve narrowed.",mitral stenosis,mitral stenosis | multiple sclerosis | morphine sulfate | mental status,Original starter item; verify before final submission.
+in22,MS,"Relapsing weakness and optic neuritis, diagnosed <<MS>>.",multiple sclerosis,multiple sclerosis | mitral stenosis | morphine sulfate | mental status,Original starter item; verify before final submission.
+in23,MS,Inj. <<MS>> 4 mg IV given for severe pain.,morphine sulfate,morphine sulfate | multiple sclerosis | mitral stenosis | magnesium sulfate,Original starter item; verify before final submission.
+in24,MI,"ECG shows ST elevation, acute <<MI>> suspected.",myocardial infarction,myocardial infarction | mitral insufficiency | medical imaging | mental illness,Original starter item; verify before final submission.
+in25,MI,Echo: moderate <<MI>> with preserved EF.,mitral insufficiency,mitral insufficiency | myocardial infarction | medical imaging | mental illness,Original starter item; verify before final submission.
+in26,CP,Presented with <<CP>> radiating to the left arm.,chest pain,chest pain | cerebral palsy | cleft palate | chronic pancreatitis,Original starter item; verify before final submission.
+in27,CP,Child with spastic <<CP>> attends physiotherapy.,cerebral palsy,cerebral palsy | chest pain | cleft palate | chronic pancreatitis,Original starter item; verify before final submission.
+in28,AS,"Low back pain and stiffness in a young man, X-ray suggests <<AS>>.",ankylosing spondylitis,ankylosing spondylitis | aortic stenosis | autism spectrum | ankle sprain,Original starter item; verify before final submission.
+in29,AS,"Ejection systolic murmur, echo confirms severe <<AS>>.",aortic stenosis,aortic stenosis | ankylosing spondylitis | autism spectrum | ankle sprain,Original starter item; verify before final submission.
+in30,LFT,<<LFT>> shows raised SGOT and SGPT.,liver function tests,liver function tests | left foot trauma | low flow therapy | lipid fat test,Original starter item; verify before final submission.
+in31,UTI,Admitted with <<UTI>> and burning micturition.,urinary tract infection,urinary tract infection | upper tracheal infection | unstable thyroid illness | umbilical tract injury,Original starter item; verify before final submission.
+in32,NPO,Kept <<NPO>> from midnight before surgery.,nothing by mouth,nothing by mouth | normal pulse output | no pain observed | nasal pressure oxygen,Original starter item; verify before final submission.
+in33,BP,Vitals: <<BP>> 140/90 mmHg.,blood pressure,blood pressure | bypass | body part | bed pan,Original starter item; verify before final submission.
+in34,ATT,Started on <<ATT>> for pulmonary TB.,antitubercular treatment,antitubercular treatment | anti thyroid tablets | antitetanus toxoid | atrial tachycardia,Original starter item; verify before final submission.
+in35,ATS,Given <<ATS>> and tetanus toxoid after the dog bite.,anti tetanus serum,anti tetanus serum | anti thyroid serum | aortic valve sclerosis | antithrombin system,Original starter item; verify before final submission.
+in36,DM,"<<DM>> and hypertension, on oral drugs.",diabetes mellitus,diabetes mellitus | dermatomyositis | dextromethorphan | dry mouth,Original starter item; verify before final submission.
+in37,DM,"Proximal weakness and heliotrope rash, <<DM>> suspected with raised CPK.",dermatomyositis,dermatomyositis | diabetes mellitus | dextromethorphan | dry mouth,Original starter item; verify before final submission.
+in38,HTN,<<HTN>> well controlled on amlodipine.,hypertension,hypertension | hypotension | hypertrophy | hypothermia,Original starter item; verify before final submission.
+in39,SL,Tab. Sorbitrate 5 mg <<SL>> if chest pain.,sublingual,sublingual | sick leave | slow release | left side,Original starter item; verify before final submission.
+in40,IM,Inj. Tramadol 50 mg <<IM>> stat.,intramuscular,intramuscular | intermittent | immune | inferior margin,Original starter item; verify before final submission.
+in41,NS,IV fluids <<NS>> at 100 ml per hour.,normal saline,normal saline | not sure | nasal spray | nephrotic syndrome,Original starter item; verify before final submission.
+in42,NS,"Child with oedema and heavy proteinuria, diagnosed <<NS>>.",nephrotic syndrome,nephrotic syndrome | normal saline | nasal spray | not sure,Original starter item; verify before final submission.
+in43,LMP,<<LMP>> was 12 March.,last menstrual period,last menstrual period | left main pulmonary | low molecular phosphate | lumbar muscle pain,Original starter item; verify before final submission.
+in44,LSCS,<<LSCS>> done under spinal anaesthesia.,lower segment caesarean section,lower segment caesarean section | left side chest syndrome | lumbar spine cord stimulation | lower stomach cancer screening,Original starter item; verify before final submission.
+in45,TB,Suspected <<TB>> with night sweats.,tuberculosis,tuberculosis | tuberculin base | thyroid binding | tracheal bleed,Original starter item; verify before final submission.
+in46,CKD,"Known <<CKD>> stage 4, avoid NSAIDs.",chronic kidney disease,chronic kidney disease | coronary kinase deficiency | cardiac kinetic disorder | congenital kidney defect,Original starter item; verify before final submission.
+in47,FBS,<<FBS>> 142 mg/dl and PPBS 210.,fasting blood sugar,fasting blood sugar | full body scan | fetal blood sample | forced breath spirometry,Original starter item; verify before final submission.
+in48,SOB,<<SOB>> on exertion for two weeks.,shortness of breath,shortness of breath | small bowel obstruction | state of bed | sinus bradycardia,Original starter item; verify before final submission.
+in49,AC,Give the tablet <<AC>> before breakfast.,before meals,before meals | after meals | at bedtime | as needed,AI-assisted draft item; verify context and gold expansion before final submission.
+in50,PC,Take the prescribed tablet <<PC>> after lunch.,after meals,after meals | before meals | once daily | at bedtime,AI-assisted draft item; verify context and gold expansion before final submission.
+in51,PO,The antibiotic is to be taken <<PO>> with water.,by mouth,by mouth | by injection | under the skin | into the muscle,AI-assisted draft item; verify context and gold expansion before final submission.
+in52,IV,Normal saline was administered <<IV>>.,intravenously,intravenously | intramuscularly | orally | intradermally,AI-assisted draft item; verify context and gold expansion before final submission.
+in53,IM,The vaccine was given <<IM>> in the deltoid.,intramuscularly,intramuscularly | intravenously | orally | intradermally,AI-assisted draft item; verify context and gold expansion before final submission.
+in54,TOP,Apply the ointment <<TOP>> to the affected skin.,topically,topically | orally | intravenously | intramuscularly,AI-assisted draft item; verify context and gold expansion before final submission.
+in55,NPO,The patient was kept <<NPO>> before the procedure.,nothing by mouth,nothing by mouth | normal pulse output | no pain observed | nasal pressure oxygen,AI-assisted draft item; verify context and gold expansion before final submission.
+in56,RBS,Check <<RBS>> at the bedside.,random blood sugar,random blood sugar | renal blood study | red blood cell sedimentation | respiratory blood sample,AI-assisted draft item; verify context and gold expansion before final submission.
+in57,BSL,Fasting <<BSL>> was recorded before breakfast.,blood sugar level,blood sugar level | blood sample label | basal sodium level | breath sound level,AI-assisted draft item; verify context and gold expansion before final submission.
+in58,HbA1c,The <<HbA1c>> result reflects long-term glucose control.,glycated haemoglobin,glycated haemoglobin | haemoglobin count | high blood cell count | hepatic antibody,AI-assisted draft item; verify context and gold expansion before final submission.
+in59,CBC,Order a <<CBC>> to assess haemoglobin and cell counts.,complete blood count,complete blood count | cardiac blood culture | central body scan | clotting balance check,AI-assisted draft item; verify context and gold expansion before final submission.
+in60,ECG,The <<ECG>> showed sinus rhythm.,electrocardiogram,electrocardiogram | echocardiogram | electroencephalogram | electrolyte chart,AI-assisted draft item; verify context and gold expansion before final submission.
+in61,CXR,A <<CXR>> was requested to assess the lungs.,chest X-ray,chest X-ray | cervical X-ray | cardiac stress test | computed tomography,AI-assisted draft item; verify context and gold expansion before final submission.
+in62,USG,The abdominal <<USG>> showed no free fluid.,ultrasonography,ultrasonography | upper segment graph | urine sugar glucose | universal screening guide,AI-assisted draft item; verify context and gold expansion before final submission.
+in63,CT,A <<CT>> scan of the head showed no acute bleed.,computed tomography,computed tomography | cardiac therapy | coagulation time | clinical temperature,AI-assisted draft item; verify context and gold expansion before final submission.
+in64,MRI,The brain <<MRI>> showed no acute infarct.,magnetic resonance imaging,magnetic resonance imaging | medical respiratory index | muscle reflex inspection | mitral regurgitation index,AI-assisted draft item; verify context and gold expansion before final submission.
+in65,GCS,The patient’s <<GCS>> was 15/15.,Glasgow Coma Scale,Glasgow Coma Scale | general circulation status | gastric clearance score | glucose control system,AI-assisted draft item; verify context and gold expansion before final submission.
+in66,HR,Record the patient’s <<HR>> every four hours.,heart rate,heart rate | haemoglobin ratio | hepatic response | hearing range,AI-assisted draft item; verify context and gold expansion before final submission.
+in67,RR,The nurse documented a respiratory <<RR>> of 18 per minute.,respiratory rate,respiratory rate | renal response | recovery room | red cell range,AI-assisted draft item; verify context and gold expansion before final submission.
+in68,SpO2,Monitor <<SpO2>> continuously after surgery.,peripheral oxygen saturation,peripheral oxygen saturation | serum potassium | systolic pressure | spinal oxygen level,AI-assisted draft item; verify context and gold expansion before final submission.
+in69,I/O,Maintain a chart of fluid <<I/O>>.,intake and output,intake and output | inspection and observation | injection order | inpatient operation,AI-assisted draft item; verify context and gold expansion before final submission.
+in70,UO,Urine output (<<UO>>) was adequate during the shift.,urine output,urine output | upper obstruction | uterine opening | urinary organism,AI-assisted draft item; verify context and gold expansion before final submission.
+in71,IVF,The patient was started on <<IVF>> for dehydration.,intravenous fluids,intravenous fluids | in vitro fertilisation | invasive ventilation frequency | intravenous filter,AI-assisted draft item; verify context and gold expansion before final submission.
+in72,DKA,The patient was treated for diabetic <<DKA>>.,diabetic ketoacidosis,diabetic ketoacidosis | diabetic kidney abnormality | distal knee arthritis | drug known allergy,AI-assisted draft item; verify context and gold expansion before final submission.
+in73,CVA,Sudden facial weakness raised concern for <<CVA>>.,cerebrovascular accident,cerebrovascular accident | central venous access | cardiac valve abnormality | chronic viral airway,AI-assisted draft item; verify context and gold expansion before final submission.
+in74,COPD,The patient with chronic cough has known <<COPD>>.,chronic obstructive pulmonary disease,chronic obstructive pulmonary disease | congenital pulmonary duct | coronary obstruction pressure disorder | chronic oxygen perfusion deficit,AI-assisted draft item; verify context and gold expansion before final submission.
+in75,CHF,Echo findings were consistent with <<CHF>>.,congestive heart failure,congestive heart failure | chronic hepatic fibrosis | cerebral haemorrhage focus | congenital hip fracture,AI-assisted draft item; verify context and gold expansion before final submission.
+in76,CAD,The patient has a history of <<CAD>> and underwent angiography.,coronary artery disease,coronary artery disease | carotid artery dissection | chronic airway disorder | cardiac autonomic dysfunction,AI-assisted draft item; verify context and gold expansion before final submission.
+in77,PVD,Peripheral pulses were reduced in a patient with <<PVD>>.,peripheral vascular disease,peripheral vascular disease | pulmonary valve defect | posterior vitreous detachment | portal venous dilatation,AI-assisted draft item; verify context and gold expansion before final submission.
+in78,AGE,The patient was admitted with <<AGE>> and dehydration.,acute gastroenteritis,acute gastroenteritis | advanced gestational examination | arterial gas exchange | acute glomerular enlargement,AI-assisted draft item; verify context and gold expansion before final submission.
+in79,PPH,A <<PPH>> protocol was activated after delivery due to heavy bleeding.,postpartum haemorrhage,postpartum haemorrhage | primary pulmonary hypertension | post-procedure headache | partial portal hypertension,AI-assisted draft item; verify context and gold expansion before final submission.
+in80,ANC,The patient attended the <<ANC>> clinic for routine pregnancy review.,antenatal care,antenatal care | acute neurological care | adult nutrition clinic | arterial nerve conduction,AI-assisted draft item; verify context and gold expansion before final submission.
+in81,PNC,The mother and baby attended the <<PNC>> visit after delivery.,postnatal care,postnatal care | peripheral nerve check | preoperative nutrition clinic | pulmonary nursing care,AI-assisted draft item; verify context and gold expansion before final submission.
+in82,G2P1,The patient is <<G2P1>> at 28 weeks of pregnancy.,"gravida 2, para 1","gravida 2, para 1 | glucose 2, protein 1 | gestation 2, pulse 1 | grade 2, pressure 1",AI-assisted draft item; verify context and gold expansion before final submission.
+in83,LAMA,The patient’s <<LAMA>> status was documented after leaving before advice.,left against medical advice,left against medical advice | long-acting medication administration | lower abdominal muscle ache | local anaesthetic monitoring assessment,AI-assisted draft item; verify context and gold expansion before final submission.
+in84,DAMA,The patient was discharged <<DAMA>> after counselling.,discharge against medical advice,discharge against medical advice | daily assessment of medical attendance | drug administration monitoring advice | discharge after medical approval,AI-assisted draft item; verify context and gold expansion before final submission.
+in85,ICU,The patient was shifted to the <<ICU>> for close monitoring.,intensive care unit,intensive care unit | injection control unit | internal clinical update | inpatient consultation unit,AI-assisted draft item; verify context and gold expansion before final submission.
+in86,OPD,The patient was reviewed in the <<OPD>> after one week.,outpatient department,outpatient department | operation preparation desk | oral prescription details | oxygen pressure device,AI-assisted draft item; verify context and gold expansion before final submission.
+in87,ER,The patient was admitted through the <<ER>> with acute breathlessness.,emergency room,emergency room | examination record | external referral | early recovery,AI-assisted draft item; verify context and gold expansion before final submission.
+in88,ENT,The <<ENT>> specialist examined the patient’s ear and throat.,"ear, nose and throat","ear, nose and throat | emergency nursing team | external nutrition therapy | electro-neural testing",AI-assisted draft item; verify context and gold expansion before final submission.
+in89,O&G,The patient was referred to <<O&G>> for antenatal review.,obstetrics and gynaecology,obstetrics and gynaecology | orthopaedics and geriatrics | oncology and genetics | oral and gastric,AI-assisted draft item; verify context and gold expansion before final submission.
+in90,B/L,The patient has <<B/L>> pedal oedema.,bilateral,bilateral | below level | blood loss | baseline,AI-assisted draft item; verify context and gold expansion before final submission.
+in91,RIF,There is tenderness in the <<RIF>> on abdominal examination.,right iliac fossa,right iliac fossa | right intercostal fold | renal inferior field | rectal inflammatory focus,AI-assisted draft item; verify context and gold expansion before final submission.
+in92,LUQ,The patient reports pain in the <<LUQ>> of the abdomen.,left upper quadrant,left upper quadrant | lower urinary quantity | left uterine quadrant | liver uptake quality,AI-assisted draft item; verify context and gold expansion before final submission.
+in93,P/A,The <<P/A>> examination showed a soft abdomen.,per abdomen,per abdomen | post anaesthesia | pulmonary artery | peripheral access,AI-assisted draft item; verify context and gold expansion before final submission.
+in94,SOS,The patient was advised <<SOS>> medication only if symptoms recur.,if required,if required | every morning | at bedtime | four times daily,AI-assisted draft item; verify context and gold expansion before final submission.
+in95,QID,The prescription states <<QID>> for the specified medicine.,four times daily,four times daily | three times daily | twice daily | once daily,AI-assisted draft item; verify context and gold expansion before final submission.
+in96,TDS,The prescription states <<TDS>> after food.,three times daily,three times daily | four times daily | once daily | at bedtime,AI-assisted draft item; verify context and gold expansion before final submission.
+in97,BD,The prescription states <<BD>> for the listed tablet.,twice daily,twice daily | once daily | three times daily | as needed,AI-assisted draft item; verify context and gold expansion before final submission.
+in98,PRN,The prescription states <<PRN>> for intermittent symptoms.,as needed,as needed | at fixed intervals | before meals | at bedtime,AI-assisted draft item; verify context and gold expansion before final submission.
+in99,F/U,The patient was advised to attend the clinic for <<F/U>> in seven days.,follow-up,follow-up | fluid uptake | fetal ultrasound | frequency update,AI-assisted draft item; verify context and gold expansion before final submission.
